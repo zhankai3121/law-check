@@ -1,0 +1,168 @@
+[
+  {
+    "id": "rule-food-implicit-metaphor-2026",
+    "name": "食品／保健品高風險影射詞與隱喻（2026.05 輔導指引）",
+    "law_domain": "food_safety_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "FDA 企字第 1151201169 號（2026 年 5 月輔導指引）",
+    "category": "IMPLICIT_METAPHOR_OR_TYPO",
+    "severity": "RED",
+    "patterns": [
+      "疏通管路",
+      "清管路",
+      "管路暢通",
+      "壞東西",
+      "紅變黑",
+      "紅字變黑字",
+      "小蚊子飛來飛去",
+      "一堆小蚊子",
+      "微血管動畫",
+      "視力檢查表",
+      "排除體內毒素",
+      "體內排毒",
+      "全身排毒",
+      "排毒",
+      "改變體態",
+      "用喝的美白針",
+      "瘦身減脂"
+    ],
+    "legal_articles": [
+      "食品安全衛生管理法第 28 條第 1、2 項"
+    ],
+    "penalty_hint": "誇大處 4 萬–400 萬元；宣稱醫療效能處 60 萬–500 萬元",
+    "explanation": "依 2026 年 5 月食藥署《食品廣告合規輔導指引》（FDA 企字第 1151201169 號），食品以「管路」暗指血管、「壞東西」影射病菌、「小蚊子」影射飛蚊症、檢驗數字「紅變黑」或微血管／視力表動畫影射改善，依整體表現皆屬違法。",
+    "safe_alternatives": [
+      "移除影射詞與器官動畫「{hit}」，改採食品廣告認定準則附件二容許詞句（如「營養補給、健康維持、調節生理機能」）。"
+    ]
+  },
+  {
+    "id": "rule-food-medical-efficacy-disease",
+    "name": "一般食品嚴禁宣稱預防／治療疾病或改變生理病理數值",
+    "law_domain": "food_safety_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "食品及相關產品標示宣傳廣告認定準則第 4、5 條",
+    "category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "severity": "RED",
+    "patterns": [
+      "視網膜退化",
+      "白內障",
+      "飛蚊症",
+      "眼壓",
+      "降三高",
+      "清血管",
+      "抗癌",
+      "防癌",
+      "消炎殺菌",
+      "改善牙周病",
+      "治療牙周病",
+      "視力直接變超清晰",
+      "改善視力",
+      "降血壓",
+      "降血糖",
+      "降血脂",
+      "Anti-inflammatory",
+      "Antibacterial",
+      "Antiviral",
+      "Cure",
+      "Heal",
+      "Treat Disease",
+      "Prevent Cancer",
+      "Prevent Cataracts",
+      "Lower Blood Pressure",
+      "Lower Blood Sugar",
+      "Lower Cholesterol",
+      "Detox",
+      "Medical Grade",
+      "Clinically Proven to Cure"
+    ],
+    "legal_articles": [
+      "食品安全衛生管理法第 28 條第 1、2 項"
+    ],
+    "penalty_hint": "宣稱醫療效能處 NT$ 60 萬 – 500 萬元",
+    "explanation": "一般食品非屬藥品，嚴禁提及疾病名稱（如白內障、視網膜退化、牙周病）、病理生理數值（如眼壓、血壓、血糖）或誇張宣稱特定天數改善視力清晰度。",
+    "safe_alternatives": [
+      "全面刪除「{hit}」等疾病與病理數值描述，改以現代族群日常飲食營養補給與健康維持情境切入（一般食品之合法團購價差資訊可保留）。"
+    ]
+  },
+  {
+    "id": "rule-food-patent-check",
+    "name": "食品廣告引用「專利」須查核有效證書佐證",
+    "law_domain": "food_safety_act",
+    "rule_type": "conditional",
+    "status": "active",
+    "ruling_no": "FDA 企字第 1151201169 號（2026 年 5 月輔導指引）",
+    "category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "severity": "YELLOW",
+    "patterns": [
+      "專利"
+    ],
+    "legal_articles": [
+      "食品安全衛生管理法第 28 條"
+    ],
+    "penalty_hint": "NT$ 4 萬 – 400 萬元（未具佐證或暗示療效）",
+    "explanation": "依 2026 年 5 月食藥署《食品廣告合規輔導指引》，食品宣稱「專利」須具備效期內專利證書佐證，且須明確限定於原料萃取製程，不得藉專利名義暗示成品具醫療效能。",
+    "safe_alternatives": [
+      "針對「{hit}」：請人工確認原廠原料專利證書仍在有效期限內，並標註僅指原料製程技術，避免與效能宣稱並置。"
+    ]
+  },
+  {
+    "id": "rule-food-tcm-forbidden-2026",
+    "name": "食品禁用中藥材效能詞（2026.05 輔導指引）",
+    "law_domain": "food_safety_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "FDA 企字第 1151201169 號（2026 年 5 月輔導指引）",
+    "category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "severity": "RED",
+    "patterns": [
+      "補腎",
+      "健脾",
+      "清肺",
+      "疏肝",
+      "益氣補血",
+      "活血化瘀",
+      "清熱解毒",
+      "消腫止痛",
+      "固齒強腎"
+    ],
+    "legal_articles": [
+      "食品安全衛生管理法第 28 條"
+    ],
+    "penalty_hint": "NT$ 4 萬 – 400 萬元（涉醫療效能最高 500 萬元）",
+    "explanation": "2026 年 5 月食藥署《食品廣告合規輔導指引》明列中藥材效能用語（補腎、健脾、清肺、疏肝、活血化瘀等）屬中藥醫療效能詞，食品與保健品一律禁用。",
+    "safe_alternatives": [
+      "刪除中藥效能詞「{hit}」，改以「日常保養、滋補強身、增強體力、健康維持」等一般食品容許詞句替代。"
+    ]
+  },
+  {
+    "id": "rule-food-whitecoat-endorsement",
+    "name": "醫師／營養師穿白袍見證食品或過度引用文獻風險",
+    "law_domain": "food_safety_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "FDA 企字第 1151201169 號（2026 年 5 月輔導指引）",
+    "category": "KOL_OR_UNAUTHORIZED_PUBLISHER",
+    "severity": "RED",
+    "patterns": [
+      "白袍",
+      "醫師掛保證",
+      "牙醫師推薦吃",
+      "臨床實驗證實治癒",
+      "專利證實有效治療",
+      "醫學期刊證實治好",
+      "Doctor Recommended",
+      "Dentist Recommended",
+      "Doctor Approved"
+    ],
+    "legal_articles": [
+      "食品安全衛生管理法第 28 條"
+    ],
+    "penalty_hint": "NT$ 4 萬 – 400 萬元",
+    "explanation": "2026 年食藥署輔導指引明確警示，醫師或營養師穿白袍替食品背書、或不當摘錄論文暗示成品具醫療效能，極易構成醫療效能誤導。",
+    "safe_alternatives": [
+      "移除「{hit}」白袍背書畫面或醫療專業保證語句，改以一般日常飲食生活情境呈現營養補給。"
+    ]
+  }
+]

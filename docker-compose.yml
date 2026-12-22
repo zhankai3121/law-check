@@ -1,0 +1,32 @@
+services:
+  dentguard:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: dentguard-tw:latest
+    container_name: dentguard-tw
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:3000"
+    # 明確鎖定非 root UID/GID 與容器核心安全防線
+    user: "1001:1001"
+    read_only: true
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    # 不掛載任何主機磁碟 Volume，僅提供不可執行之記憶體 tmpfs 供暫存使用
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    pids_limit: 128
+    mem_limit: 512m
+    environment:
+      NODE_ENV: production
+      HOSTNAME: 0.0.0.0
+      PORT: "3000"
+      HISTORY_FILE_PATH: /tmp/audit-history.json
+      # 執行期才由外部環境注入密鑰（請勿寫死於 compose 或映像內）
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_FLASH_MODEL: ${GEMINI_FLASH_MODEL:-gemini-2.5-flash}
+      GEMINI_PRO_MODEL: ${GEMINI_PRO_MODEL:-gemini-2.5-pro}
+      ADMIN_API_TOKEN: ${ADMIN_API_TOKEN:?請設定 ADMIN_API_TOKEN 以保護管理端點}

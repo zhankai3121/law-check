@@ -1,0 +1,457 @@
+[
+  {
+    "id": "med-law-9-definition",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 9 條（醫療廣告法定用詞定義）",
+    "ruling_no": "全國法規資料庫 PCode=L0020021 第 9 條",
+    "title": "「醫療廣告」法定定義（切勿以日常白話狹義猜測）",
+    "summary": "依《醫療法》第 9 條，本法所稱「醫療廣告」，係指利用傳播媒體或其他方法，宣傳醫療業務，以達招徠患者醫療為目的之行為。法律定義遠比日常認知更廣：不論透過官網、IG／Threads／Reels、Google 商家、LINE 官方帳號群發或封閉社團私訊，只要具招徠患者就醫之目的，即屬法定醫療廣告，不因自稱「衛教分享」或「非付費貼文」而免受規範。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "effective_from": "2004-04-28",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020021 第 9 條（核心用詞定義條款）",
+    "penalty_range": "屬定義條款；落入本條定義且違反第 84、85、86 條者，依第 103／104 條處 5 萬–25 萬元罰鍰",
+    "categories": [
+      "PROMOTION_INDUCEMENT",
+      "KOL_OR_UNAUTHORIZED_PUBLISHER",
+      "EXAGGERATION_SUPERLATIVE",
+      "BEFORE_AFTER_IMAGE"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "醫療廣告",
+      "招徠",
+      "衛教",
+      "私訊",
+      "群發",
+      "分享",
+      "LINE",
+      "Threads",
+      "IG",
+      "定義"
+    ]
+  },
+  {
+    "id": "med-law-61-0940203047",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 61 條第 1 項",
+    "ruling_no": "衛署醫字第 0940203047 號公告（94 年 3 月 17 日）",
+    "title": "禁止之不正當方法招攬病人（分期／優惠／贈品／免費）",
+    "summary": "醫療機構不得以中央主管機關公告禁止之不正當方法招攬病人。依 94 年 3 月 17 日衛署醫字第 0940203047 號公告禁止四類行為：1. 公開宣稱就醫即贈送各種形式之禮品、折扣、彩券、健康禮券、醫療服務，或於慶祝活動贈送免費兌換券；2. 以多層次傳銷或仲介方式招攬；3. 未報備擅自派員外出辦理義診、巡迴醫療或健檢；4. 宣傳優惠付款方式（如無息貸款、分期付款、低自備款、治療完成後再繳費等）。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2005-03-17",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020021 及 94 年衛署醫字第 0940203047 號公告",
+    "penalty_range": "新臺幣 5 萬元以上 25 萬元以下罰鍰（醫療法第 103 條）",
+    "categories": [
+      "PROMOTION_INDUCEMENT"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script",
+      "clinic_offline"
+    ],
+    "keywords": [
+      "分期",
+      "零利率",
+      "無卡分期",
+      "免費諮詢",
+      "免費",
+      "優惠",
+      "折扣",
+      "贈送",
+      "打卡送",
+      "買一送一",
+      "團購",
+      "折價券",
+      "月付"
+    ]
+  },
+  {
+    "id": "med-law-84-2026",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 84 條（2026 年 9 月 23 日修正公布）",
+    "ruling_no": "112 年憲判字第 17 號／2026 年 9 月 23 日修正公布",
+    "title": "醫療廣告主體限制（執業醫師個人解禁、KOL 與非醫療機構仍禁止）",
+    "summary": "非醫療機構或醫師，不得為醫療廣告；前項醫師以為其執業登記之醫療機構廣告為限，且所屬醫療機構負專業及監督責任。非醫療機構、一般商業公司、行銷仲介與未具醫師資格之網紅 KOL 仍不得為醫療廣告。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2026-09-23",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實 2026 年 8 月 25 日立法院三讀通過、9 月 23 日修正公布條文",
+    "penalty_range": "新臺幣 5 萬元以上 25 萬元以下罰鍰（醫療法第 104 條／第 103 條）",
+    "categories": [
+      "KOL_OR_UNAUTHORIZED_PUBLISHER"
+    ],
+    "applies_to_roles": [
+      "registered_dentist",
+      "kol_or_agency",
+      "clinic_official"
+    ],
+    "applies_to_channels": [
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "short_video_script",
+      "clinic_website",
+      "google_business"
+    ],
+    "keywords": [
+      "網紅",
+      "KOL",
+      "業配",
+      "團主",
+      "體驗分享",
+      "診所推薦",
+      "醫師個人帳號",
+      "執業登記",
+      "非醫療機構"
+    ]
+  },
+  {
+    "id": "med-law-85-1031660048",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 85 條第 1 項",
+    "ruling_no": "衛部醫字第 1031660048 號公告（103 年 1 月 24 日）",
+    "title": "醫療廣告內容正面表列與容許登載事項",
+    "summary": "醫療廣告內容採正面表列，原則以醫療機構名稱、開業執照字號、地址、電話及交通路線；醫師姓名、學經歷及專科醫師證書字號；健保特約字樣；診療科別與時間為限。依 103 年 1 月 24 日衛部醫字第 1031660048 號公告，另容許登載疾病名稱、診療項目、檢查及檢驗項目、醫療儀器及經完成人體試驗之醫療技術、醫療費用等事項。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2014-01-24",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020021 及 103 年衛部醫字第 1031660048 號公告",
+    "penalty_range": "新臺幣 5 萬元以上 25 萬元以下罰鍰",
+    "categories": [
+      "EXAGGERATION_SUPERLATIVE",
+      "TFDA_OFF_LABEL",
+      "MISSING_DISCLOSURE"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist"
+    ],
+    "applies_to_channels": [
+      "paid_ad",
+      "social_organic",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "正面表列",
+      "廣告內容",
+      "專科醫師",
+      "診療科別",
+      "容許登載事項"
+    ]
+  },
+  {
+    "id": "med-law-86-1051667434",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 86 條第 1 至 7 款",
+    "ruling_no": "衛部醫字第 1051667434 號令（105 年 11 月 17 日）",
+    "title": "禁止不當方式為醫療廣告（12 項禁止宣傳態樣）",
+    "summary": "醫療廣告不得假借他人名義、藉採訪報導或以其他不正當方式宣傳。依 105 年 11 月 17 日衛部醫字第 1051667434 號令核釋 12 項禁止態樣，重點涵蓋：虛偽誇張、最高級與排名聳動用語（第一、唯一、最專業、保證、完全根治）、誇大醫療效能（一勞永逸、永不復發、回春）、文章未完整揭示醫療風險（適應症、禁忌症、副作用）、無法積極證明為真實、非屬衛教而使用手術或治療前後比較影像（BA 照）、非親身體驗或未充分揭露之代言推薦，以及優惠、團購、預付費用、贈送療程促銷。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2016-11-17",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020021 及 105 年衛部醫字第 1051667434 號令",
+    "penalty_range": "新臺幣 5 萬元以上 25 萬元以下罰鍰",
+    "categories": [
+      "EXAGGERATION_SUPERLATIVE",
+      "BEFORE_AFTER_IMAGE",
+      "KOL_OR_UNAUTHORIZED_PUBLISHER",
+      "TFDA_OFF_LABEL"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "第一",
+      "唯一",
+      "最權威",
+      "無痛",
+      "永久",
+      "保固",
+      "保證",
+      "百分百",
+      "一勞永逸",
+      "根治",
+      "術前術後",
+      "對比照",
+      "BA照",
+      "假借他人",
+      "見證"
+    ]
+  },
+  {
+    "id": "med-law-103",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療法",
+    "article": "第 103 條第 1、2 項及第 104 條",
+    "ruling_no": "醫療法第 103 條、第 104 條",
+    "title": "違規罰鍰與一年累犯三次停業／吊銷執照處分",
+    "summary": "違反第 61 條第 1 項、第 85 條或第 86 條規定者，依第 103 條處 5 萬至 25 萬元罰鍰；違反第 84 條（非醫療機構或非執業登記醫師為醫療廣告）者，依第 104 條處 5 萬至 25 萬元罰鍰。醫療廣告內容虛偽、誇張、歪曲事實或有傷風化，或「一年內已受處罰三次」者，依第 103 條第 2 項得處 1 個月以上 1 年以下停業處分或廢止開業執照，並由中央主管機關吊銷負責醫師之醫師證書 1 年。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020021",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2004-04-28",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020021",
+    "penalty_range": "5 萬–25 萬元；累犯三次或情節重大可處停業 1 個月–1 年並吊銷醫師證書 1 年",
+    "categories": [
+      "PROMOTION_INDUCEMENT",
+      "EXAGGERATION_SUPERLATIVE",
+      "BEFORE_AFTER_IMAGE",
+      "KOL_OR_UNAUTHORIZED_PUBLISHER"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "停業",
+      "吊銷執照",
+      "負責醫師",
+      "一年三次",
+      "累犯"
+    ]
+  },
+  {
+    "id": "internet-info-mgmt-104",
+    "law_domain": "medical_care_act",
+    "law_name": "醫療機構網際網路資訊管理辦法",
+    "article": "第 3、4、6、7 條（註：第 5 條已刪除）",
+    "ruling_no": "民國 104 年 11 月 3 日修正發布",
+    "title": "診所官網報備查、首頁禁止轉錄聲明、正確性責任與更新日期文獻義務",
+    "summary": "依 104 年 11 月 3 日修正之現行條文：第 3 條規定網域名稱、網址及主要點閱項目應報所在地主管機關備查，且不得登載非同一醫療體系或他業資訊；第 4 條規定首頁應以明顯文字聲明「禁止任何網際網路服務業者轉錄其網路資訊之內容供人點閱」；第 6 條規定醫療機構應負責網路資訊正確性，不得有與事實不符或無法積極證明為真實之內容；第 7 條規定醫療或健康知識應標示「製作或更新日期」並加註「內容來源或主要科學文獻依據」。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020165",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2015-11-03",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已逐條核實全國法規資料庫 PCode=L0020165（已修正舊版誤引已刪除第 5 條之問題）",
+    "penalty_range": "逾越網路衛教範疇屬醫療廣告並適用醫療法第 85、86 條規範，違者依第 103 條處 5 萬–25 萬元罰鍰",
+    "categories": [
+      "MISSING_DISCLOSURE",
+      "BEFORE_AFTER_IMAGE"
+    ],
+    "applies_to_roles": [
+      "clinic_official"
+    ],
+    "applies_to_channels": [
+      "clinic_website"
+    ],
+    "keywords": [
+      "官網",
+      "更新日期",
+      "文獻來源",
+      "禁止轉錄",
+      "適應症",
+      "禁忌症",
+      "副作用",
+      "衛教",
+      "報備查"
+    ]
+  },
+  {
+    "id": "regen-med-2026",
+    "law_domain": "medical_care_act",
+    "law_name": "再生醫療法",
+    "article": "第 13、27、28 條（再生醫療廣告核准與罰則）",
+    "ruling_no": "再生醫療法（PCode=L0020238）",
+    "title": "再生醫療廣告嚴管與高額罰則",
+    "summary": "再生醫療廣告限由經主管機關核准執行再生醫療之醫療機構刊播，且須事先審查核准。非醫療機構擅自執行再生醫療或為再生醫療廣告者，處新臺幣 200 萬元以上 2,000 萬元以下罰鍰；醫療機構未經核准刊登或誇大外泌體、幹細胞、細胞治療療效亦面臨重罰。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020238",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2026-01-01",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020238",
+    "penalty_range": "醫療機構違規廣告最高罰 20 萬–200 萬元；非醫療機構違法執行或宣傳處 200 萬–2,000 萬元",
+    "categories": [
+      "REGENERATIVE_MEDICINE",
+      "TFDA_OFF_LABEL"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "外泌體",
+      "幹細胞",
+      "再生醫療",
+      "細胞治療",
+      "抗衰老",
+      "回春",
+      "PRP",
+      "PRF",
+      "CGF",
+      "牙髓幹細胞"
+    ]
+  },
+  {
+    "id": "physicians-act-28",
+    "law_domain": "medical_care_act",
+    "law_name": "醫師法",
+    "article": "第 28 條（密醫罪—刑事責任）",
+    "ruling_no": "全國法規資料庫 PCode=L0020001 第 28 條",
+    "title": "未具醫師資格執行醫療業務之刑事責任（牙助／諮詢師／美容師／美齒師不得執行口內醫療行為）",
+    "summary": "未取得合法醫師資格，執行醫療業務者，處 6 個月以上 5 年以下有期徒刑，得併科新臺幣 30 萬元以上 150 萬元以下罰金（屬刑事罰金，會留下前科；但書例外共四款：實習醫學生、醫師指示下之護理／醫事人員、第 11 條第 1 項但書及臨時施行急救）。牙科實務中，口內印模、3D 口掃、冷光美白藥劑施作、洗牙、拔牙、拆線及操作牙科 X 光（另涉《醫事放射師法》）皆須由具法定資格之醫事人員執行，診所文案絕不可宣傳由牙助、諮詢師、美容師或美齒師親自操作。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020001",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "effective_from": "2002-01-16",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020001 第 28 條（刑事罰則：有期徒刑，得併科罰金）",
+    "penalty_range": "刑事 6 個月以上 5 年以下有期徒刑，得併科新臺幣 30 萬–150 萬元罰金",
+    "categories": [
+      "UNLICENSED_MEDICAL_PRACTICE"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script",
+      "clinic_offline"
+    ],
+    "keywords": [
+      "牙助",
+      "牙醫助理",
+      "諮詢師",
+      "美容師",
+      "美齒師",
+      "美牙師",
+      "密醫",
+      "印模",
+      "口掃",
+      "拍X光",
+      "冷光美白",
+      "拆線",
+      "洗牙"
+    ]
+  },
+  {
+    "id": "dental-tech-act-12",
+    "law_domain": "medical_care_act",
+    "law_name": "牙體技術師法",
+    "article": "第 12 條、第 16 條、第 31 條",
+    "ruling_no": "全國法規資料庫 PCode=L0020150 第 12、16、31 條",
+    "title": "牙體技術師業務邊界（僅限口腔外製作修理加工，第 16 條嚴禁於口腔內印模、試裝或調整）",
+    "summary": "依《牙體技術師法》第 12 條，牙體技術師應依牙醫師或鑲牙生開具之書面文件從事「口腔外」牙冠、牙橋、嵌體、矯正裝置、義齒之製作、修理或加工業務；並依第 16 條明文規定，不得於口腔內執行印模、咬合採模、試裝、裝置或其他醫療業務。違反第 12 條第 1 項或第 16 條者，依第 31 條處新臺幣 2 萬元以上 10 萬元以下罰鍰，情節重大者並處 1 個月以上 1 年以下停業、廢止執業執照或證書；若涉執行醫療業務，另觸犯《醫師法》第 28 條密醫罪刑事責任。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0020150",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "effective_from": "2009-01-23",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0020150 第 12、16、31 條（行政罰鍰與停業／廢照，涉醫療業務另涉醫師法第 28 條刑責）",
+    "penalty_range": "依第 31 條處 2 萬–10 萬元罰鍰及停業／廢照；涉醫療業務另觸犯《醫師法》第 28 條（6 月–5 年有期徒刑，得併科 30 萬–150 萬元罰金）",
+    "categories": [
+      "UNLICENSED_MEDICAL_PRACTICE"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script",
+      "clinic_offline"
+    ],
+    "keywords": [
+      "牙技師",
+      "牙體技術師",
+      "駐院技師",
+      "齒模師",
+      "口內印模",
+      "口內試戴",
+      "口內試裝",
+      "口內調整",
+      "調整假牙",
+      "調咬合"
+    ]
+  }
+]

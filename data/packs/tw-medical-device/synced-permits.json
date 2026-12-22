@@ -1,0 +1,1101 @@
+{
+  "dataset": "TFDA Open Data Dataset 68（醫療器材許可證資料集）",
+  "source_url": "https://data.fda.gov.tw/opendata/exportDataList.do?method=ExportData&InfoId=68&logType=5",
+  "synced_at": "2026-12-12T06:29:20.290Z",
+  "total_source_records": 105388,
+  "unique_active_records": 36094,
+  "products_matched": 25,
+  "total_permits_stored": 104,
+  "by_product_id": {
+    "aesthetic-picosecond-laser": [
+      {
+        "permit_no": "衛部醫器輸字第035383號",
+        "official_name_zh": "“沃泰克”皮秒雷射系統",
+        "official_name_en": "“WON TECH” PICOCAREMAJESTY Laser System",
+        "applicant": "科舉顧問股份有限公司",
+        "valid_until": "2032/04/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第035184號",
+        "official_name_zh": "“富多拿”星皮秒雷射系統",
+        "official_name_en": "“Fotona” StarWalker PQX Laser System",
+        "applicant": "曜亞國際股份有限公司",
+        "valid_until": "2032/01/17",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第035063號",
+        "official_name_zh": "“沃泰克”皮秒雷射系統",
+        "official_name_en": "“WON TECH” Picocare 450 Laser System",
+        "applicant": "科舉顧問股份有限公司",
+        "valid_until": "2031/11/21",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038876號",
+        "official_name_zh": "皮秒露釹雅鉻雷射儀",
+        "official_name_en": "PICO RU Nd:YAG Surgical Laser",
+        "applicant": "美佳美帝國際企業有限公司",
+        "valid_until": "2031/06/05",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第034556號",
+        "official_name_zh": "“希洛尼克”皮秒雷射系統",
+        "official_name_en": "“Hironic” PICOHI Nd:YAG Laser System",
+        "applicant": "膠原科技股份有限公司",
+        "valid_until": "2031/05/17",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-invisalign": [
+      {
+        "permit_no": "衛部醫器輸字第029376號",
+        "official_name_zh": "“愛齊”隱適美矯正系統",
+        "official_name_en": "“Align” Invisalign System Orthodontic Appliance",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2032/04/07",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037810號",
+        "official_name_zh": "“愛齊”隱適美上顎擴張系統",
+        "official_name_en": "“Align” Invisalign Palatal Expander System",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2030/09/02",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第030383號",
+        "official_name_zh": "“愛齊”隱適美矯正系統",
+        "official_name_en": "“Align” Invisalign System Orthodontic Appliance",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2027/11/07",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-spark": [
+      {
+        "permit_no": "衛部醫器輸字第035721號",
+        "official_name_zh": "“奧美科” 精耀透明矯正系統",
+        "official_name_en": "“Ormco” Spark Clear Aligner System",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2027/08/01",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-angelalign": [
+      {
+        "permit_no": "衛部醫器陸輸字第001604號",
+        "official_name_zh": "“時代天使”透明矯正牙套系統",
+        "official_name_en": "“Wuxi EA” Clear Aligner",
+        "applicant": "醫信國際有限公司",
+        "valid_until": "2029/08/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第000910號",
+        "official_name_zh": "“時代天使”透明矯正牙套系統",
+        "official_name_en": "“Wuxi EA” Clear Aligner",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2028/02/27",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-straumann": [
+      {
+        "permit_no": "衛部醫器輸字第035358號",
+        "official_name_zh": "“士卓曼”牙科植體",
+        "official_name_en": "“Straumann” BLX implant SLA Roxolid",
+        "applicant": "台灣士卓曼醫療器械有限公司",
+        "valid_until": "2032/03/23",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029342號",
+        "official_name_zh": "“史得勞曼”純鈦洛新骨內植體(組織高度)",
+        "official_name_en": "“Straumann” Titanium SLA Dental Implant with Loxim (Tissue Level)",
+        "applicant": "台灣士卓曼醫療器械有限公司",
+        "valid_until": "2032/01/13",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029250號",
+        "official_name_zh": "“史得勞曼”純鈦洛新骨內植體(骨高度)",
+        "official_name_en": "“Straumann” Titanium SLA Dental Implant with Loxim (Bone Level)",
+        "applicant": "台灣士卓曼醫療器械有限公司",
+        "valid_until": "2032/01/06",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029237號",
+        "official_name_zh": "“史得勞曼”希瑞連接體",
+        "official_name_en": "“Straumann” Variobase for C",
+        "applicant": "台灣士卓曼醫療器械有限公司",
+        "valid_until": "2031/12/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第017638號",
+        "official_name_zh": "\"史得勞曼\"人工植牙系統",
+        "official_name_en": "\"Straumann\"Dental Implant System",
+        "applicant": "台灣士卓曼醫療器械有限公司",
+        "valid_until": "2031/12/27",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-nobel": [
+      {
+        "permit_no": "衛部醫器輸字第035276號",
+        "official_name_zh": "“諾保科”恩萬植體",
+        "official_name_en": "Nobel Biocare N1 TiUltra TCC Implants",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2032/02/25",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第023137號",
+        "official_name_zh": "“諾保科”易配牙科植體",
+        "official_name_en": "“NOBEL” Replace Select Tapered Dental Implant",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2031/12/22",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第022764號",
+        "official_name_zh": "“諾保科”易配牙科植體",
+        "official_name_en": "“NOBEL” Replace Select TC Dental Implant",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2031/08/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第028742號",
+        "official_name_zh": "“諾保科”諾保活力植體",
+        "official_name_en": "“NOBEL” NobelActive WP Implant",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2031/08/19",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第017006號",
+        "official_name_zh": "\"諾保科\"速定植體",
+        "official_name_en": "\"NOBEL\"NOBELSPEEDY DENTAL IMPLANT SYSTEM",
+        "applicant": "台灣諾保科股份有限公司",
+        "valid_until": "2031/08/16",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-osstem": [
+      {
+        "permit_no": "衛部醫器輸字第029086號",
+        "official_name_zh": "“歐詩汀”美斯植體系統",
+        "official_name_en": "“Osstem” MS SA Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2031/11/28",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第034814號",
+        "official_name_zh": "“歐詩汀”美斯牙科植體系統",
+        "official_name_en": "“Osstem” MS RBM Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2031/08/11",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第034130號",
+        "official_name_zh": "“歐詩汀”新泰斯牙科植體系統",
+        "official_name_en": "“Osstem” TS SA Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2030/12/21",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038569號",
+        "official_name_zh": "“歐詩汀”迪斯支柱系統",
+        "official_name_en": "“Osstem” DR Abutment System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2030/12/11",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038340號",
+        "official_name_zh": "“歐詩汀”泰斯支柱系統",
+        "official_name_en": "“Osstem” TS Abutment System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2030/09/26",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-hiossen": [
+      {
+        "permit_no": "衛部醫器輸字第037855號",
+        "official_name_zh": "“海爾森”醫可牙科植體系統",
+        "official_name_en": "“Hiossen” EK Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2030/02/10",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第031670號",
+        "official_name_zh": "“海爾森”諾爾牙科植體系統",
+        "official_name_en": "“Hiossen” ET III NH Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2028/10/09",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第035382號",
+        "official_name_zh": "“海爾森”醫特牙科植體系統",
+        "official_name_en": "“Hiossen” ET SA Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2027/04/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第023378號",
+        "official_name_zh": "“海爾森”醫特牙科植體系統",
+        "official_name_en": "“Hiossen” ET III SA Implant System",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2027/03/19",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-megagen": [
+      {
+        "permit_no": "衛部醫器輸字第038781號",
+        "official_name_zh": "“美佳”藍鑽牙科植體系統",
+        "official_name_en": "“MegaGen” BLUEDIAMOND Implant System",
+        "applicant": "美格真台灣有限公司",
+        "valid_until": "2031/04/17",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第027497號",
+        "official_name_zh": "“美佳”億旺牙科植體系統",
+        "official_name_en": "“MegaGen” AnyOne Dental Implant System",
+        "applicant": "美格真台灣有限公司",
+        "valid_until": "2030/07/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037816號",
+        "official_name_zh": "“美佳”艾瑞康牙科植體系統",
+        "official_name_en": "“MegaGen” ARi ExCon Implant System",
+        "applicant": "美格真台灣有限公司",
+        "valid_until": "2030/01/06",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第036015號",
+        "official_name_zh": "“美佳”睿智植體系統",
+        "official_name_en": "“MegaGen” AnyRidge Internal Implant System",
+        "applicant": "美格真台灣有限公司",
+        "valid_until": "2027/10/28",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029936號",
+        "official_name_zh": "“美佳”米茲牙科植體系統",
+        "official_name_en": "“MegaGen” MiNi Internal Implant System",
+        "applicant": "美格真台灣有限公司",
+        "valid_until": "2027/07/10",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-dentium": [
+      {
+        "permit_no": "衛署醫器輸字第022866號",
+        "official_name_zh": "“登騰”骨內植體",
+        "official_name_en": "“Dentium USA” Implantium Dental Implant system",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2031/09/30",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第022630號",
+        "official_name_zh": "“登騰”骨內植體",
+        "official_name_en": "“Dentium USA” SuperLine Dental Implant system",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2031/08/09",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第027624號",
+        "official_name_zh": "“登騰”使立耐牙科植體系統",
+        "official_name_en": "“Dentium” Slimline Implant System",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2030/08/07",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第020627號",
+        "official_name_zh": "“登騰”骨內植體",
+        "official_name_en": "“Dentium” Dental Implant system",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2030/03/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第026769號",
+        "official_name_zh": "“登騰”牙科植體",
+        "official_name_en": "“Dentium” Implantium Dental Implants",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2029/10/31",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-zimmer": [
+      {
+        "permit_no": "衛署醫器輸字第010304號",
+        "official_name_zh": "〝力美〞固安植體系統",
+        "official_name_en": "\"ZIMMER DENTAL\" IMPLANT SYSTEM",
+        "applicant": "奧生有限公司",
+        "valid_until": "2028/05/22",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第035748號",
+        "official_name_zh": "“力美”多孔鉭金屬人工牙根",
+        "official_name_en": "“Zimmer” Trabecular Metal Implant",
+        "applicant": "奧生有限公司",
+        "valid_until": "2027/08/18",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029926號",
+        "official_name_zh": "“力美”義齒泰牙科植體系統",
+        "official_name_en": "“Zimmer” Eztetic Implant System",
+        "applicant": "奧生有限公司",
+        "valid_until": "2027/07/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-biohorizons": [
+      {
+        "permit_no": "衛署醫器輸字第019542號",
+        "official_name_zh": "百好人工牙科植體系統",
+        "official_name_en": "BioHorizons Dental Implant System",
+        "applicant": "聯雄健康事業股份有限公司",
+        "valid_until": "2029/01/09",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第036718號",
+        "official_name_zh": "“拜歐森”美得樂迷你牙科植體",
+        "official_name_en": "“BIOHORIZONS” MDL Mini Dental Implant",
+        "applicant": "宏陽生物科技有限公司",
+        "valid_until": "2028/09/05",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第036719號",
+        "official_name_zh": "“拜歐森”美樂牙科植體",
+        "official_name_en": "“BIOHORIZONS” MILO Dental Implant",
+        "applicant": "宏陽生物科技有限公司",
+        "valid_until": "2028/09/05",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第036548號",
+        "official_name_zh": "“拜歐森”福森牙科植體",
+        "official_name_en": "“BIOHORIZONS” FUSION Dental Implant",
+        "applicant": "宏陽生物科技有限公司",
+        "valid_until": "2028/06/20",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第030591號",
+        "official_name_zh": "“百好”骨內植體用牙橋",
+        "official_name_en": "BioHorizons Dental Prosthetics",
+        "applicant": "聯雄健康事業股份有限公司",
+        "valid_until": "2027/12/12",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-implant-ankylos": [
+      {
+        "permit_no": "衛署醫器輸字第012554號",
+        "official_name_zh": "安可植牙系統",
+        "official_name_en": "ANKYLOS DENTAL IMPLANT SYSTEM",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2030/09/30",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第020485號",
+        "official_name_zh": "安可西勢植牙系統",
+        "official_name_en": "ANKYLOS C/X Implant System",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2029/12/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037144號",
+        "official_name_zh": "安可口內外焊接組件",
+        "official_name_en": "Ankylos Intraoral and Extraoral Welding Components",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2029/04/11",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第024657號",
+        "official_name_zh": "安可平衡式植牙支柱系統",
+        "official_name_en": "ANKYLOS Balance Abutment System",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2028/02/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-scanner-itero": [
+      {
+        "permit_no": "衛部醫器輸字第035087號",
+        "official_name_zh": "“愛齊”牙科齲蛀偵測數位掃描機",
+        "official_name_en": "“Align” iTero Element 5D Plus",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2031/12/10",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038103號",
+        "official_name_zh": "“愛齊”牙科齲蛀偵測數位掃描儀",
+        "official_name_en": "“Align” iTero Lumina Pro",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2030/06/09",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第032979號",
+        "official_name_zh": "“愛齊”牙科齲蛀偵測數位掃瞄機",
+        "official_name_en": "“Align” iTero Element 5D",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2030/02/20",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸壹登字第016944號",
+        "official_name_zh": "\"愛齊\" 牙科3D數位掃描機 (未滅菌)",
+        "official_name_en": "\"Align\" iTERO Element (Non-Sterile)",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2027/10/31",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸壹登字第a00162號",
+        "official_name_zh": "\"愛齊\" 牙科數位掃描機 (未滅菌)",
+        "official_name_en": "\"Align\"  iTero Lumina (Non-sterile)",
+        "applicant": "隱適美台灣有限公司",
+        "valid_until": "2027/10/31",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-cadcam-cerec": [
+      {
+        "permit_no": "衛部醫器輸字第034937號",
+        "official_name_zh": "“德古登”西瑞克泰絲莎瓷塊及其配件",
+        "official_name_en": "“Degudent” CEREC Tessera and Universal Spray Glaze",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2031/09/02",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038886號",
+        "official_name_zh": "德古登”西瑞塞康支台瓷塊",
+        "official_name_en": "“DeguDent” CEREC Cercon 4D Abutment Blocks",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2031/06/15",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第022261號",
+        "official_name_zh": "“義獲嘉偉瓦登特”義製特利歐喜瑞克取模用齒塊",
+        "official_name_en": "“Ivoclar Vivadent”TelioCAD for CEREC/inLab Blocks",
+        "applicant": "堡來顧問有限公司",
+        "valid_until": "2031/04/08",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038311號",
+        "official_name_zh": "“德古登”西瑞克泰絲莎支台瓷塊",
+        "official_name_en": "“DeguDent” CEREC Tessera Abutment Blocks",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2030/08/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第033187號",
+        "official_name_zh": "“義獲嘉偉瓦登特”義製德崔立喜瑞克取模用齒塊",
+        "official_name_en": "“Ivoclar Vivadent” Tetric CAD for CEREC/inLab Blocks",
+        "applicant": "堡來顧問有限公司",
+        "valid_until": "2030/02/08",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-ems-gbt": [
+      {
+        "permit_no": "衛部醫器輸字第035459號",
+        "official_name_zh": "“伊雷卓醫療系統” 超音波噴砂潔牙機",
+        "official_name_en": "“E.M.S.” AIRFLOW",
+        "applicant": "理工科技顧問股份有限公司",
+        "valid_until": "2027/04/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-cbct": [
+      {
+        "permit_no": "衛部醫器輸字第039130號",
+        "official_name_zh": "“捷納銳”牙科診斷用電腦斷層掃描X光系統",
+        "official_name_en": "“Genoray”Diagnostic Computed Tomography Limited View Filed X-ray system",
+        "applicant": "沛富健康有限公司",
+        "valid_until": "2031/09/23",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第001255號",
+        "official_name_zh": "“伯爵”牙科錐形束電腦斷層攝影設備",
+        "official_name_en": "“Bondream” Dental Cone-beam computed Tomography Imaging System",
+        "applicant": "汎亞國際醫療器材股份有限公司",
+        "valid_until": "2031/08/24",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第034809號",
+        "official_name_zh": "“超威特”牙科數位電腦斷層系統",
+        "official_name_en": "“Vatech” Computed Tomography X-ray System",
+        "applicant": "博泰醫療器材股份有限公司",
+        "valid_until": "2031/08/09",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第001974號",
+        "official_name_zh": "“八顆牙”牙科錐形束電腦斷層掃描系統",
+        "official_name_en": "“Eighteeth” Dental Cone-beam Computed Tomography System",
+        "applicant": "聯揚牙科器材有限公司",
+        "valid_until": "2031/07/20",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038966號",
+        "official_name_zh": "“博泰”牙科數位電腦斷層系統",
+        "official_name_en": "“Vatech” Computed Tomography X-ray System",
+        "applicant": "博泰醫療器材股份有限公司",
+        "valid_until": "2031/07/16",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-bps-denture": [
+      {
+        "permit_no": "衛部醫器陸輸字第001851號",
+        "official_name_zh": "“上海新世紀”義齒基托樹脂",
+        "official_name_en": "“Shanghai New Century” Denture Base Materials",
+        "applicant": "永昌石膏化工有限公司",
+        "valid_until": "2030/11/12",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第033175號",
+        "official_name_zh": "“義獲嘉偉瓦登特”義製義獲先義齒基底材",
+        "official_name_en": "“Ivoclar Vivadent”Ivotion Base",
+        "applicant": "堡來顧問有限公司",
+        "valid_until": "2030/01/20",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第026622號",
+        "official_name_zh": "“日本優齒”彈性義齒床用樹脂",
+        "official_name_en": "“DENKEN-HIGHDENTAL” Flexible Denture Base Resin",
+        "applicant": "崧達企業股份有限公司",
+        "valid_until": "2029/09/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第031912號",
+        "official_name_zh": "“日本優齒”百優特彈性活動義齒床樹脂",
+        "official_name_en": "“DENKEN-HIGHDENTAL” BIOPLAST Flexible Denture Base Resin",
+        "applicant": "崧達企業股份有限公司",
+        "valid_until": "2028/12/08",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第025516號",
+        "official_name_zh": "“迪思帝”義齒假牙",
+        "official_name_en": "“DSD” ENIGMA denture teeth",
+        "applicant": "崧達企業股份有限公司",
+        "valid_until": "2028/10/26",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-tscan-splint": [
+      {
+        "permit_no": "衛部醫器輸壹字第023218號",
+        "official_name_zh": "“登士柏西諾德” 牙齒咬合板(未滅菌)",
+        "official_name_en": "“Dentsply Sirona” Dual  Laminate (Non-Sterile)",
+        "applicant": "美商登士柏西諾德股份有限公司台灣分公司",
+        "valid_until": "2028/08/23",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第035587號",
+        "official_name_zh": "“系譜”咬合板設計軟體",
+        "official_name_en": "“3Shape” Splint Design",
+        "applicant": "科舉顧問股份有限公司",
+        "valid_until": "2027/06/24",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-ceramic-veneer": [
+      {
+        "permit_no": "衛部醫器陸輸字第001315號",
+        "official_name_zh": "“秦皇島傲丹特”全瓷義齒用氧化鋯瓷塊及染色液",
+        "official_name_en": "“Qinhuangdao Audental” Dental Zirconia Block for Full Ceramic Denture and Color Liquid",
+        "applicant": "香港商豐達牙材有限公司台灣分公司",
+        "valid_until": "2032/03/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸字第023371號",
+        "official_name_zh": "“而至”伊尼雪氧化鋯用瓷粉系列",
+        "official_name_en": "“GC” Initial Zr-FS",
+        "applicant": "台灣而至股份有限公司",
+        "valid_until": "2032/03/11",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器製字第005708號",
+        "official_name_zh": "鈦和氧化鋯齒模塊材",
+        "official_name_en": "Ti-Ho Zirconia Dental Blank",
+        "applicant": "鈦和健康科技股份有限公司中和廠",
+        "valid_until": "2032/03/03",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第029460號",
+        "official_name_zh": "“可樂麗則武”氧化鋯瓷塊",
+        "official_name_en": "“Kuraray Noritake” KATANA Zirconia",
+        "applicant": "荷茂生醫科技股份有限公司",
+        "valid_until": "2032/02/22",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第001258號",
+        "official_name_zh": "“滬鴿”氧化鋯瓷塊",
+        "official_name_en": "“Huge” Zirconia Block",
+        "applicant": "理維醫材有限公司",
+        "valid_until": "2031/10/21",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-waterlase": [
+      {
+        "permit_no": "衛部醫器製字第005694號",
+        "official_name_zh": "鐳鼎牙科雷射系統",
+        "official_name_en": "LightMed Dental Laser System",
+        "applicant": "鐳鼎科技股份有限公司",
+        "valid_until": "2032/01/19",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037863號",
+        "official_name_zh": "“碧陽”脈衝牙科雷射",
+        "official_name_en": "“Beyond” Inpulse Dental Laser",
+        "applicant": "禧恩股份有限公司",
+        "valid_until": "2030/02/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037380號",
+        "official_name_zh": "“登特萊”牙科雷射",
+        "official_name_en": "“DentLight” Ultrafast Dental Laser",
+        "applicant": "法蘭克福科技股份有限公司",
+        "valid_until": "2029/08/26",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第031177號",
+        "official_name_zh": "“萊特茵”牙科雷射系統",
+        "official_name_en": "“Light Instruments” Er: YAG dental laser system",
+        "applicant": "國華牙材股份有限公司",
+        "valid_until": "2028/06/08",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第030665號",
+        "official_name_zh": "“百雷射”牙科雷射系統",
+        "official_name_en": "“Biolase” Waterlase Express System",
+        "applicant": "博而美國際股份有限公司",
+        "valid_until": "2028/01/02",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-bone-graft-prf": [
+      {
+        "permit_no": "衛部醫器輸字第034690號",
+        "official_name_zh": "“玫帕”彭斯畢骨填補物",
+        "official_name_en": "”MedPark” Boss Bone Grafting Material",
+        "applicant": "椿月有限公司",
+        "valid_until": "2031/06/29",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038124號",
+        "official_name_zh": "“設計登”白爾骨填補物",
+        "official_name_en": "“Surgident” Bio-B Bone grafting materials",
+        "applicant": "力巨有限公司",
+        "valid_until": "2030/06/25",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器製字第008413號",
+        "official_name_zh": "“碩果”丹芙樂牙科膠原蛋白骨填補物",
+        "official_name_en": "“Socko” Dentfiller Dental Collagen Bone Graft",
+        "applicant": "碩果生醫科技有限公司",
+        "valid_until": "2029/12/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器製字第007738號",
+        "official_name_zh": "“瑞氏”骨填補材料",
+        "official_name_en": "“RAISE” Bone Substitute",
+        "applicant": "瑞誠生物科技股份有限公司",
+        "valid_until": "2028/03/10",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器製字第003979號",
+        "official_name_zh": "齦即安牙科膠原蛋白骨填補物",
+        "official_name_en": "GingivAid Collagen Dental Bone Graft",
+        "applicant": "和康生物科技股份有限公司",
+        "valid_until": "2028/02/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-sedation": [
+      {
+        "permit_no": "衛部醫器輸字第035308號",
+        "official_name_zh": "“特浦” 輸液幫浦",
+        "official_name_en": "“TOP” Infusion Pump",
+        "applicant": "台灣特浦股份有限公司",
+        "valid_until": "2032/02/16",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第002033號",
+        "official_name_zh": "“麥科田” 輸液幫浦",
+        "official_name_en": "“Medcaptain” Infusion Pump",
+        "applicant": "宏昱儀器有限公司",
+        "valid_until": "2031/10/01",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第028737號",
+        "official_name_zh": "“怡德”藍寶輸液幫浦",
+        "official_name_en": "“Eitan” Sapphire Infusion Pump",
+        "applicant": "亞博實業股份有限公司",
+        "valid_until": "2031/08/18",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第028696號",
+        "official_name_zh": "“艾希優”浦朗輸液幫浦",
+        "official_name_en": "“ICU” Infusor Plum 360",
+        "applicant": "荷蘭商艾希優醫療產品股份有限公司台灣分公司",
+        "valid_until": "2031/07/22",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第038925號",
+        "official_name_zh": "“米克爾” 賽銳娜攜帶式輸液幫浦系統及其附件",
+        "official_name_en": "“Micrel” Serena Pump Systems and Accessories",
+        "applicant": "德瑪凱股份有限公司",
+        "valid_until": "2031/06/27",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-micro-endo": [
+      {
+        "permit_no": "衛部醫器陸輸壹字第005430號",
+        "official_name_zh": "牙適美外科手術顯微鏡及其附件(未滅菌)",
+        "official_name_en": "Excemedi Surgical Microscope and Accessories (Non-Sterile)",
+        "applicant": "鈺將興業有限公司",
+        "valid_until": "2031/08/12",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸壹字第010622號",
+        "official_name_zh": "“高木精工”手術顯微鏡(未滅菌)",
+        "official_name_en": "“TAKAGI” Operating Microscope (Non-sterile)",
+        "applicant": "台灣展鑫醫療器材有限公司",
+        "valid_until": "2031/07/26",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸壹字第010377號",
+        "official_name_zh": "“醫納密”手術顯微鏡及其附件 (未滅菌)",
+        "official_name_en": "“Inami”Operating Microscope with Accessories (Non-sterile)",
+        "applicant": "永明儀器有限公司",
+        "valid_until": "2031/05/19",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器陸輸字第001215號",
+        "official_name_zh": "“蔡司”醫療手術顯微鏡",
+        "official_name_en": "“ZEISS” EXTARO Surgical Microscope",
+        "applicant": "卡爾蔡司股份有限公司台北分公司",
+        "valid_until": "2031/03/13",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛署醫器輸壹字第009407號",
+        "official_name_zh": "“拓普康”手術顯微鏡 (未滅菌)",
+        "official_name_en": "“TOPCON”Operation Microscope (Non-Sterile)",
+        "applicant": "裕達貿易股份有限公司",
+        "valid_until": "2030/10/25",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ],
+    "dental-fixed-ortho": [
+      {
+        "permit_no": "衛署醫器輸字第022355號",
+        "official_name_zh": "“歐姆可”戴蒙透明矯正托架",
+        "official_name_en": "“Ormco” Damon Clear Bracket System",
+        "applicant": "湧傑企業股份有限公司",
+        "valid_until": "2031/05/03",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第027158號",
+        "official_name_zh": "“歐姆可”第二代戴蒙透明矯正托架",
+        "official_name_en": "“Ormco” Damon Clear 2 Bracket System",
+        "applicant": "湧傑企業股份有限公司",
+        "valid_until": "2030/04/14",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第037608號",
+        "official_name_zh": "“歐詩汀”美捷特矯正托架",
+        "official_name_en": "“Osstem” Orthodontic Majesty Bracket",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2029/09/30",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      },
+      {
+        "permit_no": "衛部醫器輸字第032369號",
+        "official_name_zh": "“歐詩汀”牙科透明矯正托架",
+        "official_name_en": "“Osstem” Orthodontic Perfect Clear II Bracket",
+        "applicant": "奧齒泰有限公司",
+        "valid_until": "2029/04/04",
+        "is_expired": false,
+        "source": "TFDA Open Data Dataset 68（已去重、排除註銷與過期、限定對應醫療器材主類別）",
+        "synced_at": "2026-12-12T06:29:20.290Z"
+      }
+    ]
+  }
+}

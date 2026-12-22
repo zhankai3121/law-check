@@ -1,0 +1,141 @@
+[
+  {
+    "id": "food-act-28-1151201169",
+    "law_domain": "food_safety_act",
+    "law_name": "食品安全衛生管理法",
+    "article": "第 28 條第 1 項、第 2 項及《食品廣告合規輔導指引》",
+    "ruling_no": "FDA 企字第 1151201169 號（115 年 5 月 19 日公告）",
+    "title": "食品禁止不實誇張、醫療效能宣稱與行政輔導例示指引",
+    "summary": "依食安法第 28 條，食品標示、宣傳或廣告不得有不實、誇張、易生誤解之情形，亦不得為醫療效能之標示、宣傳或廣告。衛生福利部食藥署並於 115 年（2026 年）5 月 19 日以 FDA 企字第 1151201169 號依行政程序法第 165 條訂定《食品廣告合規輔導指引》（屬行政輔導例示性質，實際個案仍依整體廣告表現及消費者認知認定），針對影射詞（如管路、壞東西、紅變黑）、中藥效能詞、白袍見證、專利文獻引用及私訊群組廣告提供合規指引。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040001",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2026-05-19",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0040001 及 115 年 5 月 19 日 FDA 企字第 1151201169 號公告",
+    "penalty_range": "誇張易生誤解處 4 萬–400 萬元；宣稱醫療效能處 60 萬–500 萬元",
+    "categories": [
+      "FOOD_COSMETIC_MEDICAL_CLAIM",
+      "IMPLICIT_METAPHOR_OR_TYPO",
+      "KOL_OR_UNAUTHORIZED_PUBLISHER"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "short_video_script"
+    ],
+    "keywords": [
+      "益生菌",
+      "口腔益生菌",
+      "保健食品",
+      "葉黃素",
+      "膠原蛋白",
+      "鈣片",
+      "管路",
+      "壞東西",
+      "紅變黑",
+      "補腎",
+      "健脾",
+      "清肺",
+      "疏肝",
+      "白袍",
+      "專利",
+      "私訊",
+      "群發"
+    ]
+  },
+  {
+    "id": "food-criteria-4-5",
+    "law_domain": "food_safety_act",
+    "law_name": "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則",
+    "article": "第 4 條、第 5 條",
+    "ruling_no": "全國法規資料庫 PCode=L0040140",
+    "title": "食品禁止宣稱疾病預防治療（醫療效能）與誇張改變器官功能",
+    "summary": "依認定準則第 4 條與第 5 條，涉及預防、改善、減輕、診斷或治療疾病或特定生理病理情形（如白內障、視網膜退化、飛蚊症、降眼壓、降三高、抗癌）屬醫療效能；宣稱改變特定器官組織功能或誇張視力改善屬不實、誇張或易生誤解。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040140",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2019-07-01",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0040140",
+    "penalty_range": "誇張處 4 萬–400 萬元；醫療效能處 60 萬–500 萬元",
+    "categories": [
+      "FOOD_COSMETIC_MEDICAL_CLAIM",
+      "IMPLICIT_METAPHOR_OR_TYPO"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "short_video_script"
+    ],
+    "keywords": [
+      "白內障",
+      "視網膜",
+      "飛蚊症",
+      "小蚊子",
+      "眼壓",
+      "視力",
+      "預防",
+      "改善視力",
+      "葉黃素",
+      "益生菌",
+      "降血壓",
+      "降血糖"
+    ]
+  },
+  {
+    "id": "food-whitelist-annex2",
+    "law_domain": "food_safety_act",
+    "law_name": "食品及相關產品標示宣傳廣告認定準則",
+    "article": "附件二（通常可使用詞句）",
+    "ruling_no": "全國法規資料庫 PCode=L0040140 附件二",
+    "title": "一般食品通常可使用詞句與合法促銷邊界（嚴禁套用於醫療廣告）",
+    "summary": "一般食品得視成分與特性使用「營養補給」、「健康維持」、「調節生理機能」、「滋補強身」、「改變細菌叢生態」等未涉醫療效能之詞句；且食安法未禁止一般食品合法標示團購價差，須與醫療法第 61 條嚴格隔離。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0040140",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2019-07-01",
+    "superseded_by": null,
+    "status": "active",
+    "is_permissive_reference": true,
+    "effective_note": "已核實全國法規資料庫 PCode=L0040140（限 food_safety_act 法域）",
+    "penalty_range": "合規容許參考範圍（限一般食品）",
+    "categories": [
+      "FOOD_COSMETIC_MEDICAL_CLAIM"
+    ],
+    "applies_to_roles": [
+      "kol_or_agency",
+      "clinic_official"
+    ],
+    "applies_to_channels": [
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "short_video_script"
+    ],
+    "keywords": [
+      "營養補給",
+      "健康維持",
+      "調節生理機能",
+      "團購",
+      "葉黃素",
+      "益生菌"
+    ]
+  }
+]

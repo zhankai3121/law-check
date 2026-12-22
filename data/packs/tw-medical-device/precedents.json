@@ -1,0 +1,130 @@
+[
+  {
+    "case_id": "府訴三字第1116083635號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_device_act",
+    "applicable_articles": [
+      "醫療器材管理法第46條",
+      "醫療器材管理法第65條第1項"
+    ],
+    "cited_rulings": [
+      "醫療器材管理法第46條非醫療器材不得為醫療效能之標示或宣傳"
+    ],
+    "decision_date": "2022-08-19",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "ecommerce_website",
+    "sub_category": "non_device_medical_claim",
+    "offending_verbatim": [
+      "於網站刊登非屬醫療器材之產品廣告，宣傳詞句涉及醫療效能"
+    ],
+    "visual_or_context_cues": [
+      "一般美容或居家儀器宣稱具醫療效能"
+    ],
+    "violation_patterns": [
+      "非醫療器材宣稱醫療效能",
+      "未領有醫療器材許可證卻為醫療效能宣傳"
+    ],
+    "violation_category": "TFDA_OFF_LABEL",
+    "defense_rejected_reason": "非屬合法醫療器材之產品於網站宣傳詞句涉及醫療效能，違反醫療器材管理法第 46 條，經北市衛生局依第 65 條第 1 項裁處新臺幣 60 萬元罰鍰，復核維持後提起訴願亦遭駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 600000,
+    "safe_rewrite_guidance": "未取得衛福部醫材許可證之產品不得使用任何診斷、治療、改善疾病或改變組織結構之醫療效能詞彙，亦不可僅憑角落加註「非醫療儀器」免責。",
+    "keywords": [
+      "醫療效能",
+      "非醫療器材",
+      "儀器",
+      "美容儀",
+      "第46條",
+      "第65條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1116082344號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_device_act",
+    "applicable_articles": [
+      "醫療器材管理法第41條第2項",
+      "醫療器材管理法第65條第2項第3款"
+    ],
+    "cited_rulings": [
+      "醫療器材廣告不得變更原核准事項"
+    ],
+    "decision_date": "2022-06-27",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "online_medical_device_ad",
+    "sub_category": "altered_approved_device_ad",
+    "offending_verbatim": [
+      "醫療器材廣告刊播內容與原核定內容不符，擅自變更原核准事項"
+    ],
+    "visual_or_context_cues": [
+      "自行修改醫材核准文案、字卡或適應症宣稱"
+    ],
+    "violation_patterns": [
+      "醫材廣告擅自變更原核准內容",
+      "超出中文仿單或核定廣告範圍宣稱"
+    ],
+    "violation_category": "TFDA_OFF_LABEL",
+    "defense_rejected_reason": "醫療器材廣告採事前核准制，依醫療器材管理法第 41 條第 2 項刊播期間不得擅自變更原核准事項；原處分機關依第 65 條第 2 項第 3 款裁處新臺幣 20 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 200000,
+    "safe_rewrite_guidance": "醫材廣告須嚴格依 TFDA 核准中文品名、核准仿單適應症及事前核定版本刊播，絕不可自行加字、改寫或自創吸睛療程俗稱。",
+    "keywords": [
+      "醫療器材",
+      "仿單",
+      "核准內容",
+      "廣告變更",
+      "自創名詞",
+      "第41條",
+      "第65條"
+    ]
+  },
+  {
+    "case_id": "府訴二字第1136083882號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_device_act",
+    "applicable_articles": [
+      "醫療器材管理法"
+    ],
+    "cited_rulings": [
+      "醫療器材商登記事項變更與合規管理義務"
+    ],
+    "decision_date": "2024-09-06",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "medical_device_business",
+    "sub_category": "device_dealer_compliance",
+    "offending_verbatim": [
+      "醫療器材商登記事項變更未依限辦理變更登記，經復核維持裁處"
+    ],
+    "visual_or_context_cues": [
+      "醫材商資格與許可證登記事項合規查核"
+    ],
+    "violation_patterns": [
+      "醫療器材商法定義務未依限辦理",
+      "醫材許可證及商號登記狀態管理疏漏"
+    ],
+    "violation_category": "MISSING_DISCLOSURE",
+    "defense_rejected_reason": "醫療器材商依法負有登記事項異動申報與許可證管理義務，經臺北市政府衛生局裁處及復核維持後，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依醫療器材管理法裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "刊登醫療器材資訊前應確認醫療器材商資格、許可證字號效期及登記事項均為現行有效。",
+    "keywords": [
+      "醫療器材商",
+      "許可證",
+      "衛部醫器",
+      "變更登記"
+    ]
+  }
+]

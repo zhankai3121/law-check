@@ -1,0 +1,245 @@
+{
+  "synced_at": "2026-12-13T13:38:12.758Z",
+  "pack_id": "tw-medical-device",
+  "law_domain": "medical_device_act",
+  "dataset_info_id": 157,
+  "dataset_name": "食藥署 Open Data：違規醫療器材廣告資料集（InfoId=157）",
+  "source_url": "https://data.fda.gov.tw/frontsite/data/DataAction.do?method=doDetail&infoId=157",
+  "total_raw_records": 5978,
+  "confirmed_violation_records": 3750,
+  "latest_record_date": "2026-11-17",
+  "top_agencies": [
+    {
+      "label": "桃園市政府衛生局",
+      "count": 483
+    },
+    {
+      "label": "彰化縣衛生局",
+      "count": 447
+    },
+    {
+      "label": "新竹縣衛生局",
+      "count": 388
+    },
+    {
+      "label": "臺北市政府衛生局",
+      "count": 336
+    },
+    {
+      "label": "高雄市政府衛生局",
+      "count": 322
+    },
+    {
+      "label": "臺中市政府衛生局",
+      "count": 264
+    }
+  ],
+  "top_media_channels": [
+    {
+      "label": "網路",
+      "count": 3004
+    },
+    {
+      "label": "電視",
+      "count": 654
+    },
+    {
+      "label": "平面媒體",
+      "count": 42
+    },
+    {
+      "label": "其他",
+      "count": 39
+    },
+    {
+      "label": "廣播電台",
+      "count": 7
+    }
+  ],
+  "top_cited_articles": [
+    {
+      "label": "藥事法第27條",
+      "count": 860
+    },
+    {
+      "label": "醫療器材管理法第13條",
+      "count": 389
+    },
+    {
+      "label": "醫療器材管理法第13條;",
+      "count": 322
+    },
+    {
+      "label": "藥事法第66條第1項",
+      "count": 134
+    },
+    {
+      "label": "藥事法第66條第2項",
+      "count": 110
+    },
+    {
+      "label": "醫療器材管理法第41條第1項",
+      "count": 84
+    },
+    {
+      "label": "醫療器材管理法第41條第2項",
+      "count": 53
+    },
+    {
+      "label": "醫療器材管理法第41條第1項;",
+      "count": 50
+    }
+  ],
+  "recent_samples": [
+    {
+      "product": "夜療醫細胞能量高效養護涼感忍者外套",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-17",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "世新",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量智能散熱養生褲超值組",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-17",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "世新",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量刷毛厚版特規神褲",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-16",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "三大有線電視股份有限公司",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量冠軍棉柔修復POLO",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-16",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量高效養護散熱美型短褲",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-16",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "世新、郭威廷、齊燕斌、",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量智能修復背心、休閒褲、POLO、美型褲",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-16",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "世新",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "DR.NIGHT細胞能量循環美型褲",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-13",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量連帽中層修復保暖衣",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-13",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "睡美能一氧化氮護踝組織修護襪",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-13",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "矜蘭妃真真石墨烯旗艦版護腰能量褲",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-11",
+      "article": "醫療器材管理法第25條;",
+      "detail": "醫療器材未申請查驗登記",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "【2000度】近視眼鏡 高度數2000度 TR90超輕彈性塑膠鏡框 抗藍光鏡片 高清視野閱讀商務居家辦公濾藍光近視眼鏡",
+      "agency": "嘉義市衛生局",
+      "date_iso": "2026-11-11",
+      "article": "醫療器材管理法第13條;",
+      "detail": "無照醫療器材商",
+      "media_type": "網路",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量疏通休閒修復外套",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-10",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量智能修復長腿褲2入",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-09",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量高效養護修復被",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-09",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "吉隆有線電視",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "夜療醫細胞能量莫代爾親膚高強修復衣",
+      "agency": "基隆市衛生局",
+      "date_iso": "2026-11-09",
+      "article": "醫療器材管理法第46條;",
+      "detail": "廣告內容宣稱療效",
+      "media_type": "電視",
+      "media_name": "吉隆有線電視",
+      "disposition": "處分結案"
+    }
+  ]
+}

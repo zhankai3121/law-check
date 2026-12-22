@@ -1,0 +1,44 @@
+[
+  {
+    "id": "cosmetic-act-10",
+    "law_domain": "cosmetic_act",
+    "law_name": "化粧品衛生安全管理法",
+    "article": "第 10 條第 1 項、第 2 項",
+    "ruling_no": "化粧品衛生安全管理法 PCode=L0030013／認定準則 PCode=L0030099",
+    "title": "化粧品（含牙膏／漱口水／保養品）禁止虛偽誇大或宣稱醫療效能",
+    "summary": "一般牙膏、漱口水與術後保養品屬化粧品範疇，依第 10 條（PCode=L0030013）及認定準則（PCode=L0030099），廣告不得虛偽或誇大（如改變生理機能、組織再生），亦不得為醫療效能之標示、宣傳或廣告（如治療牙周病、根治牙齦流血、消炎殺菌）。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0030013",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "effective_from": "2019-07-01",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已透過全國法規資料庫實測核實 PCode=L0030013（化粧品衛生安全管理法）及 L0030099（認定準則）",
+    "penalty_range": "虛偽誇大處 4 萬–20 萬元；宣稱醫療效能處 60 萬–500 萬元",
+    "categories": [
+      "FOOD_COSMETIC_MEDICAL_CLAIM"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "short_video_script"
+    ],
+    "keywords": [
+      "牙膏",
+      "漱口水",
+      "潔牙慕斯",
+      "保養品",
+      "精華液",
+      "治療牙周病",
+      "消除牙齦發炎",
+      "牙齦再生"
+    ]
+  }
+]

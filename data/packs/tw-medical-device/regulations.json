@@ -1,0 +1,46 @@
+[
+  {
+    "id": "md-act-40-41",
+    "law_domain": "medical_device_act",
+    "law_name": "醫療器材管理法",
+    "article": "第 40、41 條及第 65 條罰則",
+    "ruling_no": "醫療器材管理法（PCode=L0030106）",
+    "title": "醫療器材廣告事前核准與仿單適應症一致原則",
+    "summary": "醫療器材廣告應先申請核准並依核定內容刊播；醫療機構於官網或社群介紹特定醫療器材（如植體、隱形牙套、皮秒雷射、牙科雷射、美白藥劑）時，不得使用未經核准之自創誇大名稱，亦不得宣稱超出食藥署（TFDA）核准中文仿單適應症以外之醫療效能。",
+    "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=L0030106",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "effective_from": "2021-05-01",
+    "superseded_by": null,
+    "status": "active",
+    "effective_note": "已核實全國法規資料庫 PCode=L0030106",
+    "penalty_range": "新臺幣 20 萬元以上 500 萬元以下罰鍰",
+    "categories": [
+      "TFDA_OFF_LABEL"
+    ],
+    "applies_to_roles": [
+      "clinic_official",
+      "registered_dentist",
+      "kol_or_agency"
+    ],
+    "applies_to_channels": [
+      "clinic_website",
+      "social_organic",
+      "paid_ad",
+      "private_line_or_dm",
+      "google_business",
+      "short_video_script"
+    ],
+    "keywords": [
+      "仿單",
+      "許可證",
+      "適應症",
+      "醫材",
+      "TFDA",
+      "衛部醫器",
+      "植體",
+      "隱適美",
+      "皮秒"
+    ]
+  }
+]

@@ -1,0 +1,245 @@
+{
+  "synced_at": "2026-12-13T13:38:11.907Z",
+  "pack_id": "tw-food-supplement",
+  "law_domain": "food_safety_act",
+  "dataset_info_id": 22,
+  "dataset_name": "食藥署 Open Data：違規食品廣告資料集（InfoId=22）",
+  "source_url": "https://data.fda.gov.tw/frontsite/data/DataAction.do?method=doDetail&infoId=22",
+  "total_raw_records": 61446,
+  "confirmed_violation_records": 35956,
+  "latest_record_date": "2026-11-20",
+  "top_agencies": [
+    {
+      "label": "臺北市政府衛生局",
+      "count": 5384
+    },
+    {
+      "label": "高雄市政府衛生局",
+      "count": 4777
+    },
+    {
+      "label": "臺中市政府衛生局",
+      "count": 4442
+    },
+    {
+      "label": "臺南市政府衛生局",
+      "count": 4016
+    },
+    {
+      "label": "新北市政府衛生局",
+      "count": 3443
+    },
+    {
+      "label": "桃園市政府衛生局",
+      "count": 2862
+    }
+  ],
+  "top_media_channels": [
+    {
+      "label": "網路",
+      "count": 18971
+    },
+    {
+      "label": "電視",
+      "count": 12381
+    },
+    {
+      "label": "廣播電台",
+      "count": 2393
+    },
+    {
+      "label": "其他",
+      "count": 1195
+    },
+    {
+      "label": "平面媒體",
+      "count": 975
+    }
+  ],
+  "top_cited_articles": [
+    {
+      "label": "食品安全衛生管理法第28條第1項",
+      "count": 15304
+    },
+    {
+      "label": "食品安全衛生管理法第28條第1項;",
+      "count": 3054
+    },
+    {
+      "label": "食品衛生管理法第28條第1項",
+      "count": 3037
+    },
+    {
+      "label": "健康食品管理法第14-1條",
+      "count": 376
+    },
+    {
+      "label": "食品安全衛生管理法第28條第2項",
+      "count": 248
+    },
+    {
+      "label": "健康食品管理法第14條第1項",
+      "count": 158
+    },
+    {
+      "label": "食品安全衛生管理法第28條第2項;",
+      "count": 154
+    },
+    {
+      "label": "食品安全衛生管理法第28條第1項行政罰法第8條暨第18條",
+      "count": 69
+    }
+  ],
+  "recent_samples": [
+    {
+      "product": "日本MEDFine晶亮速攻葉黃素驚爆組",
+      "agency": "嘉義縣衛生局",
+      "date_iso": "2026-11-20",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "佳聯有線電視、陳真",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "蓉憶記膠囊",
+      "agency": "宜蘭縣政府衛生局",
+      "date_iso": "2026-11-20",
+      "article": "健康食品管理法第14條第1項;",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Dr.future 長泰專利黑瑪卡能量狂暴組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "新台北有線電視",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future長泰EXO超未來秘密強效組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "大豐有線電視股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.苗靶凍生技展熱銷紅藜果膠順暢組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "愛伊健康奧地利VIS百國專利500x視活素",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future長泰暢消晶凍奇蹟組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "南桃園有線電視",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.愛伊紅型微藻管路通暢組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.愛伊專利NMN賦活膠囊",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "新台北有線電視股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future專利ASUN活股關鍵EX強效組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "南桃園有線電視",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future長泰深海寶藏角鯊原精組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "南桃園有線電視",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "DR.愛伊專利NMN賦活膠囊",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "吉隆有線電視",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "長泰專利優視明眸清晰加分組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "名城事業股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future 長泰EXO滋養元氣能量組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "名城事業股份有限公司",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "Dr.future長泰專利NADH+熱銷好評組",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-19",
+      "article": "",
+      "detail": "",
+      "media_type": "電視",
+      "media_name": "名城事業股份有限公司",
+      "disposition": "相關案件已處分"
+    }
+  ]
+}

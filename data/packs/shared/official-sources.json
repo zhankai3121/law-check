@@ -1,0 +1,171 @@
+[
+  {
+    "id": "src-tfda-illegalad",
+    "agency": "衛福部食藥署",
+    "name": "違規食品、藥物、化粧品廣告民眾查詢系統",
+    "category": "penalty_list",
+    "url": "https://pmds.fda.gov.tw/illegalad/",
+    "law_domains": [
+      "food_safety_act",
+      "medical_device_act",
+      "cosmetic_act"
+    ],
+    "format": "網頁互動查詢",
+    "description": "跨縣市整合之食藥粧違規廣告紀錄與「食藥膨風廣告專區」，可查產品名、違規宣稱與處分來源。"
+  },
+  {
+    "id": "src-tfda-opendata",
+    "agency": "政府資料開放平臺 / 食藥署",
+    "name": "醫材許可證(68)／仿單(70)與違規廣告 Open Data API",
+    "category": "open_data",
+    "url": "https://data.gov.tw/",
+    "law_domains": [
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "JSON / CSV / XML API（每週同步）",
+    "description": "提供醫材許可證、仿單外盒圖檔、違規食品與違規醫療器材廣告資料集，供每週排程自動化同步。"
+  },
+  {
+    "id": "src-taipei-health",
+    "agency": "臺北市政府衛生局",
+    "name": "違規廣告專區月報",
+    "category": "penalty_list",
+    "url": "https://health.gov.taipei/",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "每月統計公告（PDF / 網頁）",
+    "description": "每月定期公告藥品、醫材、一般商品與食品處罰案件統計表，反映全台執法密度最高地區的查緝重點。"
+  },
+  {
+    "id": "src-kaohsiung-health",
+    "agency": "高雄市政府衛生局",
+    "name": "醫政違規案例專區",
+    "category": "penalty_list",
+    "url": "https://health.kcg.gov.tw/",
+    "law_domains": [
+      "medical_care_act"
+    ],
+    "format": "公開案例清單",
+    "description": "少數直接公開《醫療法》第 61、84、86 條診所醫療廣告具體違規事實與裁處依據的地方資料庫。"
+  },
+  {
+    "id": "src-taipei-appeals",
+    "agency": "臺北市政府法務局",
+    "name": "臺北市法規查詢系統—訴願決定書",
+    "category": "appeal_court",
+    "url": "https://laws.gov.taipei/",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "全文網頁／PDF（含金量最高）",
+    "description": "收錄大量《醫療法》第 84、85、86 條實務訴願案，完整呈現原廣告逐字稿、診所答辯理由、引用函釋字號與撤銷／駁回判斷。"
+  },
+  {
+    "id": "src-mohw-appeals",
+    "agency": "衛生福利部",
+    "name": "衛福部訴願決定書查詢系統",
+    "category": "appeal_court",
+    "url": "https://service.mohw.gov.tw/AppealSearch/",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "全文檢索網頁",
+    "description": "收錄不服中央或食藥署相關處分之訴願決定書，支援以特定法條與爭議關鍵詞精準檢索。"
+  },
+  {
+    "id": "src-ey-appeals",
+    "agency": "行政院",
+    "name": "行政院訴願決定查詢系統",
+    "category": "appeal_court",
+    "url": "https://appeal.ey.gov.tw/Search/Search01",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "109年起提供 PDF / 可篩選撤銷或駁回",
+    "description": "可按決定結果篩選「駁回」與「撤銷」案例，建立違規負面教材與行政明確性答辯邊界。"
+  },
+  {
+    "id": "src-judicial-court",
+    "agency": "司法院",
+    "name": "法學資料檢索系統—裁判書查詢",
+    "category": "appeal_court",
+    "url": "https://judgment.judicial.gov.tw/",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "全文裁判書檢索（支援 & 且 / + 或）",
+    "description": "收錄高等與最高行政法院判決（建議用「更多條件查詢」＋邏輯符號檢索，如「醫療法第86條&廣告」或「食安法第28條&醫療效能」），直看「主文」與「本院之判斷／得心證之理由」，萃取累犯裁罰基準、過失責任與一行為不二罰邊界。"
+  },
+  {
+    "id": "src-fda-food-guidance-2026",
+    "agency": "衛福部食藥署",
+    "name": "食品廣告合規輔導指引（2026 年 5 月 FDA 企字第 1151201169 號）",
+    "category": "rulings_guidance",
+    "url": "https://www.fda.gov.tw/",
+    "law_domains": [
+      "food_safety_act"
+    ],
+    "format": "官方輔導指引手冊",
+    "description": "明列高風險影射詞（管路、壞東西、紅變黑）、禁用中藥效能詞、白袍見證風險、14 項健康食品不當延伸與私訊／封閉群組廣告界定。"
+  },
+  {
+    "id": "src-tfda-md-license",
+    "agency": "衛福部食藥署",
+    "name": "西藥、醫療器材許可證與中文仿單查詢系統",
+    "category": "rulings_guidance",
+    "url": "https://lmspiq.fda.gov.tw/web/",
+    "law_domains": [
+      "medical_device_act"
+    ],
+    "format": "即時查詢系統",
+    "description": "核對牙科植體、隱形牙套、美白藥劑、牙科雷射與醫美儀器最新核准中文仿單適應症與第一等級醫材詞句例示。"
+  },
+  {
+    "id": "src-mohw-law",
+    "agency": "衛生福利部",
+    "name": "衛生福利部主管法規查詢系統（法規與行政函釋專區）",
+    "category": "rulings_guidance",
+    "url": "https://mohwlaw.mohw.gov.tw/",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "官方即時法規與函釋查詢系統",
+    "description": "衛福部官方主管法規資料庫，收錄醫療法、再生醫療法、醫材法、食安法、化粧品法及「函釋／解釋令」專區（查詢時須核對是否現行有效、未廢止），同時作為全國法規資料庫維護期間之官方查證備援。"
+  },
+  {
+    "id": "src-ly-law",
+    "agency": "立法院",
+    "name": "立法院法律系統（立法理由・法條沿革・異動理由查詢）",
+    "category": "rulings_guidance",
+    "url": "https://lis.ly.gov.tw/lglawc/lglawkm",
+    "law_domains": [
+      "medical_care_act",
+      "medical_device_act",
+      "food_safety_act",
+      "cosmetic_act"
+    ],
+    "format": "立法沿革與修法理由全文",
+    "description": "查詢《醫療法》2026 第 84 條修法、《再生醫療法》等條文之「法條沿革」、「異動條文及理由」與「立法歷程」，還原立法者原意以落實目的解釋。"
+  }
+]

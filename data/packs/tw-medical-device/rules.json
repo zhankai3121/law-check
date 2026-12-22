@@ -1,0 +1,108 @@
+[
+  {
+    "id": "rule-dental-offlabel-veneer",
+    "name": "美學貼片高風險誇大或疑似失實宣稱",
+    "law_domain": "medical_device_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "醫療器材管理法第 40 條／醫療法第 86 條",
+    "category": "TFDA_OFF_LABEL",
+    "severity": "YELLOW",
+    "patterns": [
+      "免磨牙貼片",
+      "完全不磨牙",
+      "明星美齒",
+      "名模微笑",
+      "網美貼片",
+      "No-prep Veneer",
+      "No-prep Veneers",
+      "No Prep Veneer",
+      "Zero-prep Veneer"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療器材管理法第 40 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "多數陶瓷貼片仍需適量修磨琺瑯質以確保邊緣密合與牙周健康；以「免磨牙」或「名模／網美同款」誇飾宣傳易遭認定誤導病患。",
+    "safe_alternatives": [
+      "將「{hit}」改為「由牙醫師評估齒列排列與琺瑯質條件，依臨床需求採保守修磨原則規劃陶瓷貼片，實際外觀與修磨量因人而異」。"
+    ]
+  },
+  {
+    "id": "rule-dental-offlabel-ortho",
+    "name": "齒顎矯正疑似仿單越界（改臉型／保證不拔牙）",
+    "law_domain": "medical_device_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "醫療器材管理法第 40 條／TFDA 牙科矯正仿單規範",
+    "category": "TFDA_OFF_LABEL",
+    "severity": "YELLOW",
+    "patterns": [
+      "矯正瘦小臉",
+      "矯正變瓜子臉",
+      "不用開刀改臉型",
+      "保證不拔牙",
+      "V-line",
+      "V-shaped face",
+      "No Extraction Guaranteed"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療器材管理法第 40 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "牙科矯正醫材核准適應症為齒列排列與咬合矯正，宣稱「瘦小臉、變瓜子臉、保證不拔牙」恐超出仿單範圍或誤導骨性問題患者。",
+    "safe_alternatives": [
+      "將「{hit}」改為「齒顎矯正主要目標在於改善齒列排列與咬合功能，是否需拔牙及臉型比例變化因個人骨骼條件而異，須經影像分析評估」。"
+    ]
+  },
+  {
+    "id": "rule-dental-offlabel-implant",
+    "name": "植牙與全口重建疑似過度簡化或誇大宣稱",
+    "law_domain": "medical_device_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "醫療器材管理法第 40 條／TFDA 骨內植體仿單規範",
+    "category": "TFDA_OFF_LABEL",
+    "severity": "YELLOW",
+    "patterns": [
+      "一日全口永久假牙",
+      "當天啃骨頭",
+      "無痛微創零傷口"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療器材管理法第 40 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "全口重建手術當日裝戴多為過渡性臨時假牙，且微創植牙仍屬外科手術存在傷口與骨整合風險，不可過度簡化宣稱。",
+    "safe_alternatives": [
+      "將「{hit}」改為「經 3D 電腦斷層評估骨量與初期穩定度合適者，醫師可評估手術當日裝戴過渡性臨時假牙，待骨整合完成後再製作正式假牙，術後仍須遵循軟質飲食醫囑」。"
+    ]
+  },
+  {
+    "id": "rule-dental-offlabel-whitening",
+    "name": "牙齒美白宣稱超出藥劑特性與仿單範圍",
+    "law_domain": "medical_device_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "醫療器材管理法第 40 條",
+    "category": "TFDA_OFF_LABEL",
+    "severity": "YELLOW",
+    "patterns": [
+      "一次白8階",
+      "永久潔白",
+      "不反黃"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療器材管理法第 40 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "牙齒美白效果因原生齒色與變色成因而異，且會隨飲食逐漸回色，宣稱保證色階或永久不反黃與臨床事實不符。",
+    "safe_alternatives": [
+      "將「{hit}」改為「診間美白處置可協助改善外源性染色，實際亮白程度與維持時間因個人齒質與飲食習慣而異，並可能伴隨短暫牙齒敏感」。"
+    ]
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "case_id": "府訴三字第1106101923號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "cosmetic_act",
+    "applicable_articles": [
+      "化粧品衛生安全管理法第10條第1項",
+      "化粧品衛生安全管理法第10條第2項",
+      "化粧品衛生安全管理法第20條第1項"
+    ],
+    "cited_rulings": [
+      "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則"
+    ],
+    "decision_date": "2021-07-15",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "company_website",
+    "sub_category": "cosmetic_medical_efficacy_claim",
+    "offending_verbatim": [
+      "公司網站刊登化粧品廣告，整體內容涉及醫療效能與誇大"
+    ],
+    "visual_or_context_cues": [
+      "保養品／口腔清潔化粧品宣稱醫療效能"
+    ],
+    "violation_patterns": [
+      "化粧品宣稱醫療效能",
+      "違反化粧品法第10條第2項處 60 萬元以上罰鍰"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "化粧品僅能用於潤澤、清潔或修飾外表，整體廣告內容涉及醫療效能與誇大，違反化粧品衛生安全管理法第 10 條第 1、2 項，北市衛生局依第 20 條第 1 項裁處新臺幣 60 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 600000,
+    "safe_rewrite_guidance": "刪除消炎、殺菌、治療牙周病、生髮、促進細胞再生等改變生理機能或醫療效能詞彙，改為「清潔口腔、滋潤肌膚、維持肌膚健康狀態」等表層保養用語。",
+    "keywords": [
+      "化粧品",
+      "保養品",
+      "醫療效能",
+      "消炎",
+      "治療牙周病",
+      "再生",
+      "第10條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1106105684號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "cosmetic_act",
+    "applicable_articles": [
+      "化粧品衛生安全管理法第10條第1項",
+      "化粧品衛生安全管理法第20條第1項"
+    ],
+    "cited_rulings": [
+      "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則"
+    ],
+    "decision_date": "2021-11-09",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "ecommerce_website",
+    "sub_category": "cosmetic_multi_item_exaggeration",
+    "offending_verbatim": [
+      "網站刊登多件化粧品廣告內容涉及虛偽誇大"
+    ],
+    "visual_or_context_cues": [
+      "多品項保養品商品頁誇大生理功效"
+    ],
+    "violation_patterns": [
+      "多件化粧品虛偽誇大廣告",
+      "依裁罰基準按件累加罰鍰"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "網站刊登多件涉及誇大之化粧品廣告，違反化粧品衛生安全管理法第 10 條第 1 項，原處分機關依裁罰基準第 1 次 4 萬元並按增加件數累加裁處新臺幣 10 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 100000,
+    "safe_rewrite_guidance": "逐頁盤點保養品、牙膏、漱口水商品頁，將「除皺、抗痘消炎、促進膠原增生」改為「撫平細紋、溫和潔淨、保濕修護」。",
+    "keywords": [
+      "誇大",
+      "除皺",
+      "抗痘",
+      "膠原增生",
+      "精華液",
+      "牙膏",
+      "漱口水"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1116082177號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "cosmetic_act",
+    "applicable_articles": [
+      "化粧品衛生安全管理法第10條第1項",
+      "化粧品衛生安全管理法第20條第1項"
+    ],
+    "cited_rulings": [
+      "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則"
+    ],
+    "decision_date": "2022-06-27",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "facebook_social",
+    "sub_category": "cosmetic_facebook_exaggeration",
+    "offending_verbatim": [
+      "於臉書刊登化粧品廣告內容涉及誇大"
+    ],
+    "visual_or_context_cues": [
+      "FB 社群貼文誇大保養品功效"
+    ],
+    "violation_patterns": [
+      "社群平台刊登誇大化粧品廣告"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "個人或業者於 Facebook 刊登涉及誇大之化粧品宣傳文案，違反化粧品衛生安全管理法第 10 條第 1 項，北市衛生局依第 20 條第 1 項裁處新臺幣 4 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 40000,
+    "safe_rewrite_guidance": "FB／IG 貼文與限動皆受化粧品法規範，限用保濕、潤澤、潔淨、修飾等表層修飾與清潔描述。",
+    "keywords": [
+      "臉書",
+      "Facebook",
+      "化粧品",
+      "保養品",
+      "誇大"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1096100464號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "cosmetic_act",
+    "applicable_articles": [
+      "化粧品衛生安全管理法第10條第1項",
+      "化粧品衛生安全管理法第20條第1項"
+    ],
+    "cited_rulings": [
+      "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則"
+    ],
+    "decision_date": "2020-02-27",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "online_cosmetic_ad",
+    "sub_category": "cosmetic_exaggeration_online",
+    "offending_verbatim": [
+      "於網路刊登化粧品廣告內容涉及誇大"
+    ],
+    "visual_or_context_cues": [
+      "網路商品頁化粧品廣告誇大"
+    ],
+    "violation_patterns": [
+      "化粧品虛偽誇大廣告"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "廣告文案客觀上足以使消費者誤認產品具備超出化粧品本質之功效，違反化粧品衛生安全管理法第 10 條第 1 項，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依化粧品衛生安全管理法第 20 條第 1 項（4 萬–20 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "避免宣稱改變皮膚或口腔深層生理結構，維持表層清潔與保濕舒緩定位。",
+    "keywords": [
+      "化粧品",
+      "誇大",
+      "牙齦再生",
+      "生髮",
+      "第10條"
+    ]
+  }
+]

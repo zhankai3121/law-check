@@ -1,0 +1,21 @@
+{
+  "id": "tw-medical-device",
+  "name": "台灣醫材與 TFDA 仿單對照包",
+  "short_name": "醫材仿單包",
+  "version": "2026.12.2",
+  "law_domain": "medical_device_act",
+  "tier": "T0",
+  "status": "active",
+  "pricing_hint": "牙科／醫美核心標配包（含 TFDA 資料集 68 許可證同步）",
+  "verified_at": "2026-12-13",
+  "target_customers": [
+    "植牙／矯正專科診所",
+    "醫美光電診所",
+    "醫材代理商"
+  ],
+  "statutes_summary": [
+    "《醫療器材管理法》第 40、41、65 條",
+    "TFDA 牙科／醫美 33 項常用醫材中文仿單與許可證庫"
+  ],
+  "description": "比對牙科植體、隱形矯正、貼片、水雷射、皮秒雷射等 TFDA 核准中文品名與適應症，抓出自創俗稱、仿單越界與缺漏副作用警語。"
+}

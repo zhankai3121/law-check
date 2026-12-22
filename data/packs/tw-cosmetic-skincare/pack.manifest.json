@@ -1,0 +1,21 @@
+{
+  "id": "tw-cosmetic-skincare",
+  "name": "台灣化粧品與術後保養合規包",
+  "short_name": "化粧品保養包",
+  "version": "2026.12.1",
+  "law_domain": "cosmetic_act",
+  "tier": "T0",
+  "status": "active",
+  "pricing_hint": "醫美／美妝品牌／術後保養加購包",
+  "verified_at": "2026-12-13",
+  "target_customers": [
+    "美妝保養電商",
+    "牙膏／漱口水品牌",
+    "醫美術後保養線"
+  ],
+  "statutes_summary": [
+    "《化粧品衛生安全管理法》第 10、20 條",
+    "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則"
+  ],
+  "description": "區分表層清潔保濕與違法生理機能／醫療效能宣稱（如牙齦再生、消炎止痛、治療牙周病），與診所一般口腔衛教嚴格隔離。"
+}

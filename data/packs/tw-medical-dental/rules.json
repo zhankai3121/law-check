@@ -1,0 +1,625 @@
+[
+  {
+    "id": "rule-promo-installment",
+    "name": "禁止宣傳分期付款與優惠付款方式",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛署醫字第 0940203047 號公告",
+    "category": "PROMOTION_INDUCEMENT",
+    "severity": "RED",
+    "patterns": [
+      "零利率",
+      "0利率",
+      "無息分期",
+      "無卡分期",
+      "信用卡分期",
+      "刷卡分期",
+      "分期付款",
+      "分期0利率",
+      "分期0元",
+      "輕鬆分期",
+      "低自備款",
+      "低月付",
+      "月付",
+      "頭期款只要",
+      "治療完成再繳費",
+      "0% APR",
+      "0% interest",
+      "0% installment",
+      "zero interest",
+      "no interest financing",
+      "installment plan",
+      "monthly payment"
+    ],
+    "regex_patterns": [
+      "0%\\s*(?:apr|interest|installment|financing|分期|利率)"
+    ],
+    "legal_articles": [
+      "醫療法第 61 條第 1 項",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元（累犯加重）",
+    "explanation": "衛福部（衛署醫字第 0940203047 號）明文禁止醫療機構公開宣傳「分期付款、無息貸款、無卡分期、月付○○元」等優惠付款方式招攬病人，是牙醫植牙與矯正文案最常被同業截圖檢舉的頭號紅線。",
+    "safe_alternatives": [
+      "刪除「{hit}」及所有分期期數、利率或月付金額字眼，改為「本院自費療程皆於術前提供完整治療計畫與透明收費說明，歡迎預約由醫師一對一評估」。"
+    ]
+  },
+  {
+    "id": "rule-promo-free-service",
+    "name": "禁止以免費諮詢、免費檢查或免費評估招攬病人",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛署醫字第 0940203047 號公告",
+    "category": "PROMOTION_INDUCEMENT",
+    "severity": "RED",
+    "patterns": [
+      "免費諮詢",
+      "免費評估",
+      "免費醫師評估",
+      "免費檢查",
+      "免費口掃",
+      "免費拍X光",
+      "免掛號費",
+      "free consultation",
+      "free consult",
+      "free checkup",
+      "free check-up",
+      "free exam",
+      "free scan",
+      "free x-ray",
+      "free assessment",
+      "free evaluation",
+      "FREE諮詢",
+      "FREE評估",
+      "FREE檢查",
+      "FREE口掃"
+    ],
+    "regex_patterns": [
+      "free\\s*(?:consultation|consult|check-?up|exam|assessment|evaluation|scan|x-?ray|諮詢|評估|檢查|口掃)"
+    ],
+    "legal_articles": [
+      "醫療法第 61 條第 1 項",
+      "醫療法第 86 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "醫療機構不得以「免費諮詢、免費檢查、免掛號費」等免費醫療服務作為誘因招徠就醫，實務上極易遭衛生局依第 61 條認定不正當招攬。",
+    "safe_alternatives": [
+      "將「{hit}」改為「歡迎預約門診進行完整初診檢查與治療規劃評估（相關檢查與自費收費標準依衛生局核定與本院公告為主）」。"
+    ]
+  },
+  {
+    "id": "rule-promo-discount-coupon",
+    "name": "禁止節慶特價、折扣、團購與買一送一",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛署醫字第 0940203047 號公告",
+    "category": "PROMOTION_INDUCEMENT",
+    "severity": "RED",
+    "patterns": [
+      "買一送一",
+      "買二送一",
+      "限時優惠",
+      "優惠中",
+      "優惠活動",
+      "優惠方案",
+      "年終優惠",
+      "早鳥優惠",
+      "週年慶優惠",
+      "母親節優惠",
+      "父親節優惠",
+      "開學季優惠",
+      "折價券",
+      "現金折抵",
+      "兩人同行",
+      "團購價",
+      "特價",
+      "下殺",
+      "折扣",
+      "體驗價",
+      "BOGO",
+      "Buy 1 Get 1",
+      "Buy One Get One",
+      "Special Offer",
+      "VIP Offer",
+      "Limited Offer",
+      "Early Bird",
+      "Flash Sale",
+      "Promo Code",
+      "Discount",
+      "Voucher",
+      "Coupon",
+      "Cashback",
+      "Trial Price"
+    ],
+    "regex_patterns": [
+      "[1-9]\\d?%\\s*off",
+      "buy\\s*(?:1|one|2|two)\\s*get\\s*(?:1|one)",
+      "(?:[1-9](?:\\.[1-9])?|[1-9][0-9]|[一二三四五六七八九])\\s*折(?![扣骨疊斷射損舊])"
+    ],
+    "legal_articles": [
+      "醫療法第 61 條第 1 項",
+      "醫療法第 86 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "醫療業務禁止比照電商手法以「特價、限時優惠、折扣、團購、買一送一或體驗價」促銷招攬病人。",
+    "safe_alternatives": [
+      "移除「{hit}」等促銷折扣字眼，改以客觀口腔衛教主題或透明自費療程介紹切入，不公開強調價格優惠或限時活動。"
+    ]
+  },
+  {
+    "id": "rule-promo-gifts",
+    "name": "禁止打卡、評論或就醫贈送禮品與療程",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛署醫字第 0940203047 號公告",
+    "category": "PROMOTION_INDUCEMENT",
+    "severity": "RED",
+    "patterns": [
+      "打卡送",
+      "評論送",
+      "五星評論送",
+      "送電動牙刷",
+      "送潔牙組",
+      "看牙送",
+      "預約就送",
+      "術後再送",
+      "再送價值",
+      "送保濕導入",
+      "Free Gift",
+      "Giveaway",
+      "Freebie"
+    ],
+    "legal_articles": [
+      "醫療法第 61 條第 1 項",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "衛福部明文禁止以就醫、預約、打卡或留評論即贈送禮品（如電動牙刷、潔牙旅行組）之方式招攬病人。",
+    "safe_alternatives": [
+      "刪除「{hit}」等贈品誘因敘述，避免將口腔清潔用品或禮品作為預約、就診或打卡之對價條件。"
+    ]
+  },
+  {
+    "id": "rule-superlative-ranking",
+    "name": "禁止最高級排名與唯一性誇飾用語",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "RED",
+    "patterns": [
+      "第一台",
+      "全台北第一",
+      "全台第一",
+      "全國第一",
+      "全國首創",
+      "全台唯一",
+      "唯一授權",
+      "最權威",
+      "最頂級",
+      "最強",
+      "最專業",
+      "冠軍團隊",
+      "首屈一指",
+      "No.1",
+      "No. 1",
+      "Top 1",
+      "World's Best",
+      "The Best",
+      "Best Dental Clinic",
+      "Best Clinic",
+      "The Only",
+      "First in Taiwan"
+    ],
+    "regex_patterns": [
+      "(?<![a-z0-9#])(?:#\\s*1|no\\.?\\s*1|top\\s*1)(?![a-z0-9])"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "醫療廣告禁止使用無法客觀驗證之最高級排名或唯一性宣稱（如第一、唯一、最權威、最強），極易遭同業檢舉構成不正當宣傳。",
+    "safe_alternatives": [
+      "刪除「{hit}」等最高級排名詞彙，改為客觀列舉事實（例如：「醫師具備部定專科醫師資格與多年臨床經驗」或具體說明院內配備之設備名稱）。"
+    ]
+  },
+  {
+    "id": "rule-superlative-permanence",
+    "name": "禁止宣稱永久保固、用一輩子或一勞永逸",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "RED",
+    "patterns": [
+      "一勞永逸",
+      "永久保固",
+      "終身保固",
+      "永不脫落",
+      "用一輩子",
+      "Lifetime Warranty",
+      "Lifetime Guarantee",
+      "Permanent Result",
+      "Permanent Results",
+      "Lasts Forever",
+      "Once and For All"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "牙科療程（植牙、牙周、貼片、假牙）之長期穩定性皆取決於個人體質、咬合習慣與後續潔牙維護，禁止以「一勞永逸、永久保固、用一輩子」等絕對化字眼保證永久效果。",
+    "safe_alternatives": [
+      "將「{hit}」改為「療程後配合良好口腔清潔習慣與每半年定期回診追蹤，有助維持長期穩定的口腔健康與使用狀態」。"
+    ]
+  },
+  {
+    "id": "rule-superlative-guarantee",
+    "name": "禁止百分百成功、零風險或保證根治療效",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "RED",
+    "patterns": [
+      "百分之百",
+      "100%成功",
+      "百分百成功",
+      "零失敗",
+      "0失敗",
+      "零風險",
+      "0風險",
+      "保證見效",
+      "保證成功",
+      "徹底根治",
+      "徹底根除",
+      "完全根治",
+      "永不復發",
+      "100% Safe",
+      "100% Success",
+      "100% Guaranteed",
+      "100% Effective",
+      "Zero Risk",
+      "Risk-free",
+      "Risk Free",
+      "Zero Failure",
+      "Guaranteed Result",
+      "Guaranteed Results",
+      "Money-back Guarantee"
+    ],
+    "regex_patterns": [
+      "100%\\s*(?:safe|success|guaranteed|effective|安全|成功|保證)"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元（誇張虛偽情節重大可處停業）",
+    "explanation": "任何醫療處置皆具個別差異與潛在風險，禁止使用「100%成功、零風險、保證見效、徹底根治、永不復發」等絕對化療效保證用語。",
+    "safe_alternatives": [
+      "將「{hit}」改為客觀描述療程目標與限制（例如：「經醫師完整影像評估與擬定個人化治療計畫，以協助改善症狀並降低復發風險，實際預後因個人條件而異」）。"
+    ]
+  },
+  {
+    "id": "rule-superlative-painless",
+    "name": "禁止保證絕對無痛或零疼痛",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "RED",
+    "patterns": [
+      "保證不痛",
+      "完全無痛",
+      "絕對無痛",
+      "零疼痛",
+      "100% Painless",
+      "Completely Painless",
+      "Zero Pain",
+      "Pain-free",
+      "Pain Free",
+      "No Pain"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療法第 103 條"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "疼痛感受因個人體質、發炎程度與處置範圍而異，禁止宣稱「完全無痛、保證不痛、零疼痛」等絕對化承諾。",
+    "safe_alternatives": [
+      "將「{hit}」改為「搭配適當局部麻醉、微創術式規劃或舒眠鎮靜評估，協助降低療程中的不適感」。"
+    ]
+  },
+  {
+    "id": "rule-medical-typo-homophone",
+    "name": "醫療廣告諧音、錯別字規避偵測",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令／整體表現認定原則",
+    "category": "IMPLICIT_METAPHOR_OR_TYPO",
+    "severity": "RED",
+    "patterns": [
+      "零利綠",
+      "0利綠",
+      "無疼植牙",
+      "免摩牙",
+      "抗衰佬",
+      "回椿",
+      "外秘體",
+      "分期0利",
+      "保固一被子",
+      "免費資詢"
+    ],
+    "legal_articles": [
+      "醫療法第 61 條",
+      "醫療法第 86 條第 7 款"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元（採諧音錯字規避仍依整體表現開罰）",
+    "explanation": "主管機關審查係採品名、文字、圖像與語音之「整體表現」認定；刻意使用錯別字、同音字或諧音規避審查（如「零利綠」「無疼」「免摩牙」「外秘體」），實務上仍直接開罰。",
+    "safe_alternatives": [
+      "刪除諧音規避詞「{hit}」，改以合法客觀之醫療衛教語句重新撰寫，切勿以錯別字僥倖規避法規。"
+    ]
+  },
+  {
+    "id": "rule-ba-photo-text",
+    "name": "提及術前術後對比照或案例前後變化",
+    "law_domain": "medical_care_act",
+    "rule_type": "conditional",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "BEFORE_AFTER_IMAGE",
+    "severity": "YELLOW",
+    "patterns": [
+      "術前術後",
+      "前後對比",
+      "對比照",
+      "Before/After",
+      "Before & After",
+      "Before and After",
+      "BA照",
+      "B/A照",
+      "B&A",
+      "B/A",
+      "矯正前後",
+      "貼片前後",
+      "美白前後",
+      "案例對比"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款",
+      "醫療機構網際網路資訊管理辦法"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "術前術後比較影像屬條件式容許：僅限用於院內診療說明或診所官網完整衛教文章（且須取得當事人書面同意並揭露完整風險），禁止直接作為 FB/IG 廣告素材拉客。",
+    "safe_alternatives": [
+      "針對「{hit}」：付費廣告與社群貼文建議改用「牙科衛教示意圖／3D 動畫模型」取代真實案例對比照；若放置於官網完整衛教專欄，務必取得書面同意並於鄰近位置補齊適應症、禁忌症與副作用警語。"
+    ]
+  },
+  {
+    "id": "rule-kol-testimonial",
+    "name": "網紅體驗、病患心得推薦或假借他人宣傳風險",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "2026 年醫療法第 84 條修法／衛部醫字第 1051667434 號令",
+    "category": "KOL_OR_UNAUTHORIZED_PUBLISHER",
+    "severity": "RED",
+    "patterns": [
+      "網紅推薦",
+      "KOL推薦",
+      "部落客推薦",
+      "團主推薦",
+      "明星指定",
+      "藝人指定",
+      "業配",
+      "合作邀約",
+      "體驗心得分享",
+      "大推這家診所",
+      "私訊領取優惠碼",
+      "報我的名字",
+      "粉絲專屬",
+      "網紅身穿白色醫師袍",
+      "穿白色醫師袍",
+      "網紅穿白袍"
+    ],
+    "legal_articles": [
+      "醫療法第 84 條（2026 修法）",
+      "醫療法第 86 條第 1 款"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元",
+    "explanation": "2026 年修法僅開放「執業登記醫師本人」為其所屬診所刊登廣告，網紅、KOL、藝人與一般商業帳號仍不得為醫療廣告；診所官方帳號轉貼 KOL 推薦或下廣告極易觸法。",
+    "safe_alternatives": [
+      "移除「{hit}」等假借他人推薦或業配導流內容，改由本院執業登記牙醫師親自撰寫衛教說明或分享診療理念。"
+    ]
+  },
+  {
+    "id": "rule-regenerative-medicine-2026",
+    "name": "2026 再生醫療法極高危詞彙（外泌體／幹細胞／回春）",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "再生醫療法（2026 年施行）",
+    "category": "REGENERATIVE_MEDICINE",
+    "severity": "RED",
+    "patterns": [
+      "外泌體",
+      "Exosome",
+      "Exosomes",
+      "幹細胞",
+      "Stem Cell",
+      "Stem Cells",
+      "牙髓幹細胞",
+      "細胞治療",
+      "Cell Therapy",
+      "再生醫療",
+      "幹細胞補骨",
+      "牙齦回春",
+      "抗衰老療程",
+      "凍齡回春",
+      "幹細胞再生",
+      "Anti-aging",
+      "Anti Aging",
+      "Rejuvenation"
+    ],
+    "legal_articles": [
+      "再生醫療法（2026 施行）",
+      "醫療法第 86 條"
+    ],
+    "penalty_hint": "醫療機構最高 20 萬–200 萬元；非醫療機構最高 2,000 萬元",
+    "explanation": "2026 年《再生醫療法》上路後，未經衛福部核准及事前廣告預審，嚴禁宣稱外泌體、幹細胞或再生醫療療效。牙科若使用 PRF/CGF 亦不可包裝成「幹細胞再生療程」。",
+    "safe_alternatives": [
+      "立即移除「{hit}」等再生醫療高危宣稱；若提及牙科外科使用自體血小板濃縮敷料（PRF/CGF），僅可客觀說明為「協助傷口覆蓋之自體血液輔助處置」，不可宣稱細胞再生療效。"
+    ]
+  },
+  {
+    "id": "rule-soft-painless-strict",
+    "name": "高嚴格度灰區詞：「無痛」（台北市衛生局高風險）",
+    "law_domain": "medical_care_act",
+    "rule_type": "conditional",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "YELLOW",
+    "strict_only": true,
+    "patterns": [
+      "無痛",
+      "Painless"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元（台北市衛生局認定較嚴格）",
+    "explanation": "在台北市等執法尺度較嚴格的縣市，單獨使用「無痛」（如無痛植牙、無痛看牙）容易被認定為誇大或隱瞞疼痛風險。",
+    "safe_alternatives": [
+      "將「{hit}」改為「注重舒適度管理，並搭配適當局部麻醉或舒眠評估以減輕療程不適感」。"
+    ]
+  },
+  {
+    "id": "rule-soft-hype-strict",
+    "name": "高嚴格度灰區誇飾形容詞（台北市衛生局高風險）",
+    "law_domain": "medical_care_act",
+    "rule_type": "conditional",
+    "status": "active",
+    "ruling_no": "衛部醫字第 1051667434 號令",
+    "category": "EXAGGERATION_SUPERLATIVE",
+    "severity": "YELLOW",
+    "strict_only": true,
+    "patterns": [
+      "快速矯正",
+      "極速",
+      "神奇",
+      "驚人效果",
+      "完美咬合",
+      "完美微笑",
+      "頂級設備",
+      "神醫",
+      "權威醫師",
+      "口碑爆棚",
+      "CP值最高",
+      "輕鬆變美",
+      "Miracle",
+      "Magic",
+      "Instant Result",
+      "Instant Results",
+      "Perfect Smile",
+      "Hollywood Smile",
+      "Fastest"
+    ],
+    "legal_articles": [
+      "醫療法第 86 條第 7 款"
+    ],
+    "penalty_hint": "NT$ 5 萬 – 25 萬元（台北市衛生局認定較嚴格）",
+    "explanation": "在台北市等執法較嚴格的縣市，主觀誇飾詞（如快速、極速、神奇、完美、頂級、神醫、CP值最高）容易被認定屬聳動或誇大醫療效能。",
+    "safe_alternatives": [
+      "將「{hit}」等主觀誇飾詞改為客觀中性描述（例如直接說明設備規格、療程原理或醫師專科背景，避免過度承諾效果與速度）。"
+    ]
+  },
+  {
+    "id": "rule-unlicensed-clinical-staff",
+    "name": "非醫師人員越界執行口腔醫療／放射行為（《醫師法》第 28 條刑事紅線）",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "全國法規資料庫 PCode=L0020001 第 28 條／醫事放射師法",
+    "category": "UNLICENSED_MEDICAL_PRACTICE",
+    "severity": "RED",
+    "patterns": [
+      "牙助拍X光",
+      "牙助照X光",
+      "牙助口掃",
+      "牙助印模",
+      "牙助取模",
+      "牙助洗牙",
+      "牙助拆線",
+      "牙助冷光美白",
+      "諮詢師口掃",
+      "諮詢師印模",
+      "諮詢師拍X光",
+      "諮詢師冷光美白",
+      "美容師冷光美白",
+      "美容師牙齒美白",
+      "美齒師冷光美白",
+      "美齒師牙齒美白",
+      "美牙師冷光美白",
+      "美牙師牙齒美白"
+    ],
+    "regex_patterns": [
+      "(?:牙助|牙醫助理|跟診助理|諮詢師|美學諮詢師|美容師|美齒師|美牙師)[^，,。！？!?；;\n]{0,24}?(?:拍\\s*X\\s*光|照\\s*X\\s*光|操作\\s*X\\s*光|拍\\s*X-?ray|照\\s*X-?ray|口掃|口腔掃描|3D\\s*scan|intraoral\\s*scan|iTero\\s*(?:3D\\s*)?scan|印模|取模|冷光美白|塗美白|噴砂美白|牙齒美白|whitening|洗牙|拔牙|拆線|上麻藥|打麻藥)",
+      "(?:牙助|牙醫助理|跟診助理|諮詢師|美學諮詢師|美容師|美齒師|美牙師)[^。！？!?；;\n]{0,6}[，,]\\s*(?:直接|親自|幫您|幫你|為您|為你|替您|替你|就能幫|即可幫|現場幫|立即幫)[^，,。！？!?；;\n]{0,16}?(?:拍\\s*X\\s*光|照\\s*X\\s*光|操作\\s*X\\s*光|拍\\s*X-?ray|口掃|口腔掃描|3D\\s*scan|iTero\\s*(?:3D\\s*)?scan|印模|取模|冷光美白|牙齒美白|洗牙|拔牙|拆線|上麻藥|打麻藥)",
+      "\\b(?:dental\\s+assistant|treatment\\s+coordinator|beautician|esthetician|aesthetician)\\b[^.,;!?\\n]{0,40}?\\b(?:takes?\\s+x-?rays?|x-?rays?|intraoral\\s+scans?|3d\\s+scans?|impressions?|teeth\\s+whitening|scaling|extraction|anesthesia)\\b"
+    ],
+    "legal_articles": [
+      "醫師法第 28 條（刑事責任）",
+      "醫事放射師法"
+    ],
+    "penalty_hint": "刑事 6 個月以上 5 年以下有期徒刑，得併科 NT$ 30 萬 – 150 萬元罰金",
+    "explanation": "文案提及由未具牙醫師或放射師資格之人員（牙助、諮詢師、美容師、美齒師）親自執行口內醫療業務（印模、3D 口掃、冷光美白、洗牙、拆線）或無照拍攝 X 光，已逾越合法跟診輔助範圍，公開發布極易成為同業檢舉觸犯《醫師法》第 28 條密醫罪之刑事證據。",
+    "safe_alternatives": [
+      "立即刪除「{hit}」等由非醫師親自操作之描述；明確區分院內分工——所有口內檢查、印模、3D 口掃、冷光美白與醫療處置均由執業牙醫師親自執行，牙助與諮詢師僅負責預約說明、衛教引導、器械消毒準備與跟診協助。"
+    ]
+  },
+  {
+    "id": "rule-unlicensed-dental-technician",
+    "name": "牙體技術師／駐院技師逾越口腔外範圍進行口內操作（《牙體技術師法》第 16 條＋《醫師法》第 28 條）",
+    "law_domain": "medical_care_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "全國法規資料庫 PCode=L0020150 第 12、16、31 條／醫師法第 28 條",
+    "category": "UNLICENSED_MEDICAL_PRACTICE",
+    "severity": "RED",
+    "patterns": [
+      "牙技師印模",
+      "牙技師取模",
+      "牙技師口內試戴",
+      "牙技師口內試裝",
+      "牙技師口內調整",
+      "牙技師調整假牙",
+      "牙技師調咬合"
+    ],
+    "regex_patterns": [
+      "(?:牙技師|牙體技術師|駐院技師|齒模師)[^，,。！？!?；;\n]{0,24}?(?:口內印模|口內取模|口內試戴|口內試裝|口內調整|口內修磨|咬合採模|幫[^，,。！？!?；;\n]{0,6}(?:印模|取模|試戴|試裝|調整假牙|調咬合|修磨假牙)|為[^，,。！？!?；;\n]{0,6}(?:印模|取模|試戴|試裝|調整假牙|調咬合|修磨假牙)|調整假牙|調咬合)",
+      "(?:牙技師|牙體技術師|駐院技師|齒模師)[^。！？!?；;\n]{0,6}[，,]\\s*(?:直接|親自|幫您|幫你|為您|為你|替您|替你|現場幫)[^，,。！？!?；;\n]{0,16}?(?:口內印模|口內取模|口內試戴|口內試裝|口內調整|調整假牙|調咬合|印模|取模)",
+      "\\b(?:dental\\s+(?:lab\\s+)?technician|lab\\s+tech)\\b[^.,;!?\\n]{0,40}?\\b(?:intraoral|in[-\\s]mouth|takes?\\s+impressions?|fits?\\s+dentures?|adjusts?\\s+dentures?\\s+in[-\\s]mouth|bite\\s+adjustment)\\b"
+    ],
+    "legal_articles": [
+      "牙體技術師法第 12 條、第 16 條、第 31 條",
+      "醫師法第 28 條（刑事責任）"
+    ],
+    "penalty_hint": "依牙體技術師法第 31 條處 2 萬–10 萬元罰鍰及停業／廢照；涉醫療業務另觸犯醫師法第 28 條（6 月–5 年有期徒刑，得併科 30 萬–150 萬元罰金）",
+    "explanation": "依《牙體技術師法》第 12 條及第 16 條，牙體技術師僅得於「口腔外」依牙醫師書面指示從事牙冠、假牙之製作、修理或加工，明文禁止於口腔內執行印模、咬合採模、試裝、裝置或調整假牙；違者除依第 31 條處罰鍰、停業或廢照外，並涉犯《醫師法》第 28 條密醫罪。",
+    "safe_alternatives": [
+      "立即刪除「{hit}」等由牙技師進入口腔內操作之描述；改為說明「所有口內印模、試戴與咬合調整均由執業牙醫師親自執行，合作牙體技術師僅依醫師處方於口腔外技工所製作與加工假牙」。"
+    ]
+  }
+]

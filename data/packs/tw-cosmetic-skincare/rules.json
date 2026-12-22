@@ -1,0 +1,39 @@
+[
+  {
+    "id": "rule-cosmetic-medical-claim",
+    "name": "牙膏／漱口水／保養品宣稱醫療效能或組織再生",
+    "law_domain": "cosmetic_act",
+    "rule_type": "blacklist",
+    "status": "active",
+    "ruling_no": "化粧品標示宣傳廣告涉及虛偽誇大或醫療效能認定準則",
+    "category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "severity": "RED",
+    "patterns": [
+      "治療牙周病",
+      "根治牙周病",
+      "治療牙齦炎",
+      "根治牙齦流血",
+      "牙齦再生",
+      "修護牙齦組織再生",
+      "殺死口腔病毒",
+      "消炎止痛牙膏",
+      "Cure Periodontitis",
+      "Treat Periodontitis",
+      "Gum Regeneration",
+      "Regenerate Gums",
+      "Anti-inflammatory",
+      "Antibacterial",
+      "Antiviral",
+      "Medical Grade",
+      "Heal Gums"
+    ],
+    "legal_articles": [
+      "化粧品衛生安全管理法第 10 條第 1、2 項"
+    ],
+    "penalty_hint": "虛偽誇大 4 萬–20 萬元；醫療效能 60 萬–500 萬元",
+    "explanation": "牙膏、漱口水與一般術後保養品屬化粧品，嚴禁宣稱治療疾病、殺滅病原體或改變生理機能（如牙齦再生、治療牙周病）。",
+    "safe_alternatives": [
+      "將「{hit}」改為「配合正確刷牙習慣，有助於清潔牙齒、去除牙菌斑、保持口氣清新與維持牙齦健康；若有口腔疾病請就醫治療」。"
+    ]
+  }
+]

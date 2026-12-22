@@ -1,0 +1,405 @@
+[
+  {
+    "case_id": "府訴二字第1136087899號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第61條第1項",
+      "醫療法第103條",
+      "醫療法第115條"
+    ],
+    "cited_rulings": [
+      "衛署醫字第0940203047號公告"
+    ],
+    "decision_date": "2024",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "media_channel": "clinic_website",
+    "sub_category": "clinic_installment_promotion",
+    "offending_verbatim": [
+      "診所官網及療程項目刊載「無卡分期」、「信用卡分期」等優惠付款方式資訊"
+    ],
+    "visual_or_context_cues": [
+      "官網公開刊登分期付款方案"
+    ],
+    "violation_patterns": [
+      "優惠付款方式招攬病人",
+      "信用卡分期／無卡分期"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "依 94 年 3 月 17 日衛署醫字第 0940203047 號公告，宣傳優惠付款方式（含無息貸款、分期付款、無卡分期等）明文屬醫療法第 61 條第 1 項禁止之不正當招攬方法，北市衛生局依法裁處，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依醫療法第 103 條（5 萬–25 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "移除官網與社群之所有信用卡分期、無卡分期、0 利率及月付金額字眼，僅保留院內初診一對一透明收費說明。",
+    "keywords": [
+      "分期",
+      "無卡分期",
+      "信用卡分期",
+      "零利率",
+      "0利率",
+      "月付",
+      "第61條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1126080318號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第86條第7款",
+      "醫療法第103條第1項",
+      "醫療法第115條第1項"
+    ],
+    "cited_rulings": [
+      "衛部醫字第1051667434號令"
+    ],
+    "decision_date": "2023-03-17",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "social_media_and_website",
+    "sub_category": "dental_veneer_promotion",
+    "offending_verbatim": [
+      "年終狂歡貼片8折",
+      "陶瓷貼片優惠中"
+    ],
+    "visual_or_context_cues": [
+      "牙科陶瓷貼片折扣促銷宣傳"
+    ],
+    "violation_patterns": [
+      "意圖促銷之醫療廣告宣傳",
+      "牙科陶瓷貼片打折優惠"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "診所於網路刊登「年終狂歡貼片8折」、「陶瓷貼片優惠中」等具促銷意圖之價格與優惠詞句，依衛部醫字第 1051667434 號令屬醫療法第 86 條第 7 款禁止之不正當方式宣傳，北市衛生局裁處負責醫師新臺幣 5 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 50000,
+    "safe_rewrite_guidance": "刪除「8折」、「優惠中」、「年終狂歡」等促銷詞句，改以客觀說明陶瓷貼片適應症、磨牙量評估與術後保養須知。",
+    "keywords": [
+      "貼片",
+      "陶瓷貼片",
+      "8折",
+      "折扣",
+      "優惠",
+      "促銷",
+      "第86條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1086102601號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第86條第7款",
+      "醫療法第103條第1項",
+      "醫療法第115條第1項"
+    ],
+    "cited_rulings": [
+      "衛部醫字第1051667434號令"
+    ],
+    "decision_date": "2019-05-14",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "clinic_website_and_social",
+    "sub_category": "repeat_exaggeration_medical_ad",
+    "offending_verbatim": [
+      "多次違規刊登難以積極證明為真實或不合規之誇大醫療廣告內容"
+    ],
+    "visual_or_context_cues": [
+      "累犯加重裁處至法定上限 25 萬元"
+    ],
+    "violation_patterns": [
+      "無法積極證明真實之誇大醫療效能",
+      "累犯依統一裁罰基準加重裁罰"
+    ],
+    "violation_category": "EXAGGERATION_SUPERLATIVE",
+    "defense_rejected_reason": "診所負責醫師多次違規刊登難以積極證明為真實或不合規之醫療廣告，經北市衛生局依醫療法第 86 條第 7 款、第 103 條及統一裁罰基準裁處新臺幣 25 萬元罰鍰，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 250000,
+    "safe_rewrite_guidance": "移除所有「第一、唯一、無痛、永久、保證、100%」等難以客觀舉證之誇張形容詞，並建立全院上架前覆核流程避免累犯加重至停業風險。",
+    "keywords": [
+      "誇大",
+      "無痛",
+      "永久",
+      "一勞永逸",
+      "第一",
+      "唯一",
+      "保證",
+      "累犯",
+      "第86條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1072091791號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第86條第7款",
+      "醫療法第103條第1項第1款",
+      "醫療法第115條第1項"
+    ],
+    "cited_rulings": [
+      "衛部醫字第1051667434號令"
+    ],
+    "decision_date": "2018-11-20",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "clinic_website",
+    "sub_category": "aesthetic_festival_promotion",
+    "offending_verbatim": [
+      "診所網站刊登電波拉皮、音波拉皮療程價格及母親節優惠活動"
+    ],
+    "visual_or_context_cues": [
+      "節慶限時優惠方案與療程價格招攬"
+    ],
+    "violation_patterns": [
+      "母親節優惠促銷招攬",
+      "醫美儀器療程價格促銷"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "診所於官網刊登電波拉皮、音波拉皮價格及母親節優惠活動，具商業促銷招徠病人意圖，違反醫療法第 86 條第 7 款，北市衛生局裁處負責醫師新臺幣 5 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 50000,
+    "safe_rewrite_guidance": "移除「母親節優惠」、「週年慶特惠」等節慶促銷字眼，僅以核准醫材中文品名客觀說明療程原理、適應症與可能副作用。",
+    "keywords": [
+      "母親節",
+      "優惠活動",
+      "電波拉皮",
+      "音波拉皮",
+      "限時優惠",
+      "特價",
+      "第86條"
+    ]
+  },
+  {
+    "case_id": "府訴二字第10209152500號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第61條第1項",
+      "醫療法第103條第1項第1款",
+      "醫療法第115條第1項"
+    ],
+    "cited_rulings": [
+      "衛署醫字第0940203047號公告"
+    ],
+    "decision_date": "2013-10-18",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "social_media_and_website",
+    "sub_category": "clinic_raffle_gift_solicitation",
+    "offending_verbatim": [
+      "診所於網路刊登母親節專案活動、診所名稱及抽獎等優惠資訊"
+    ],
+    "visual_or_context_cues": [
+      "網路抽獎、禮品與節慶專案招攬"
+    ],
+    "violation_patterns": [
+      "公開宣稱就醫贈送禮品或抽獎",
+      "慶祝活動贈送兌換券招攬病人"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "依 94 年衛署醫字第 0940203047 號公告，公開宣稱就醫贈送禮品、折扣、彩券、抽獎或免費兌換券皆屬不正當招攬病人；透過網際網路傳播已達招徠目的，處負責醫師新臺幣 5 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 50000,
+    "safe_rewrite_guidance": "全面移除抽獎、打卡送好禮、免費兌換券與專案贈品文字，改由專業衛教主題切入。",
+    "keywords": [
+      "抽獎",
+      "送禮",
+      "贈送",
+      "兌換券",
+      "母親節專案",
+      "打卡送",
+      "第61條"
+    ]
+  },
+  {
+    "case_id": "府訴一字第10509107900號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第61條第1項",
+      "醫療法第103條"
+    ],
+    "cited_rulings": [
+      "衛署醫字第0940203047號公告"
+    ],
+    "decision_date": "2016",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "private_line_group_and_social",
+    "sub_category": "line_social_coupon_solicitation",
+    "offending_verbatim": [
+      "透過網路、LINE 或社群軟體宣傳醫療優惠、折扣或兌換券招攬病人"
+    ],
+    "visual_or_context_cues": [
+      "LINE 官方帳號／社群私訊發送優惠券"
+    ],
+    "violation_patterns": [
+      "社群或通訊軟體發送優惠折扣／兌換券",
+      "非公開群組仍構成醫療招攬"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "於網路、LINE 或社群軟體向不特定或多數人發送優惠折扣與兌換券，實務上仍屬對外招徠病人之不正當方法，違反醫療法第 61 條第 1 項，訴願駁回維持裁罰。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依醫療法第 103 條（5 萬–25 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "LINE 群發與官方帳號推播比照公開廣告審查，不可夾帶折扣碼、免費兌換券或團購優惠。",
+    "keywords": [
+      "LINE",
+      "群組",
+      "私訊",
+      "兌換券",
+      "優惠",
+      "折扣",
+      "第61條"
+    ]
+  },
+  {
+    "case_id": "府訴字第09584969100號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第84條",
+      "醫療法第87條第1項",
+      "醫療法第104條"
+    ],
+    "cited_rulings": [
+      "醫療法第84條非醫療機構不得為醫療廣告"
+    ],
+    "decision_date": "2006-10-27",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "internet_non_clinic",
+    "sub_category": "non_clinic_unauthorized_medical_ad",
+    "offending_verbatim": [
+      "非醫療機構於網路刊登含有治療系統及特定診所聯絡方式等內容之醫療廣告"
+    ],
+    "visual_or_context_cues": [
+      "非醫療機構／第三方帳號導流至特定診所"
+    ],
+    "violation_patterns": [
+      "非醫療機構違法刊登醫療廣告",
+      "暗示或影射醫療業務視為醫療廣告"
+    ],
+    "violation_category": "KOL_OR_UNAUTHORIZED_PUBLISHER",
+    "defense_rejected_reason": "依醫療法第 84 條及第 87 條第 1 項，非醫療機構（含一般公司、代操帳號或網紅 KOL）不得刊登招徠醫療服務或附帶特定診所聯絡導流資訊之醫療廣告，北市衛生局依第 104 條裁處新臺幣 5 萬元罰鍰，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 50000,
+    "safe_rewrite_guidance": "僅得由醫療機構或執業登記於該機構之醫師本人（2026 修法後）發布醫療廣告；網紅 KOL 與行銷公司不得以自身帳號刊登醫療療程廣告或預約導流。",
+    "keywords": [
+      "網紅",
+      "KOL",
+      "業配",
+      "非醫療機構",
+      "體驗分享",
+      "第84條",
+      "第104條"
+    ]
+  },
+  {
+    "case_id": "府訴字第10109097400號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "醫療法第61條第1項",
+      "醫療法第103條"
+    ],
+    "cited_rulings": [
+      "衛署醫字第0940203047號公告"
+    ],
+    "decision_date": "2012",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-12",
+    "media_channel": "website_and_flyer",
+    "sub_category": "clinic_discount_promotion",
+    "offending_verbatim": [
+      "透過網路或宣傳文宣刊載優惠方案、折扣或分期付款方式招攬病人"
+    ],
+    "visual_or_context_cues": [
+      "促銷折扣與優惠付款宣傳"
+    ],
+    "violation_patterns": [
+      "優惠折扣招攬",
+      "不正當方法招攬病人"
+    ],
+    "violation_category": "PROMOTION_INDUCEMENT",
+    "defense_rejected_reason": "原處分機關查證事證明確，認定以優惠方案、折扣或分期付款招攬病人已違反醫療法第 61 條第 1 項及衛署醫字第 0940203047 號公告，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依醫療法第 103 條（5 萬–25 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "刪除所有限時優惠、折扣、買一送一、贈品與促銷活動文字，改以客觀醫療衛教與正規門診預約引導。",
+    "keywords": [
+      "優惠",
+      "折扣",
+      "買一送一",
+      "特價",
+      "贈送",
+      "免費諮詢",
+      "第61條"
+    ]
+  },
+  {
+    "case_id": "TEMPLATE-REVOKED-CLARITY",
+    "source_type": "appeal_decision",
+    "source_url": "https://appeal.ey.gov.tw/Search/Search01",
+    "jurisdiction": "【撤銷邊界範例模板・待補真實案號】",
+    "law_domain": "medical_care_act",
+    "applicable_articles": [
+      "行政程序法第5條",
+      "醫療法第86條第7款"
+    ],
+    "cited_rulings": [
+      "行政處分明確性原則"
+    ],
+    "decision_date": "待補",
+    "status": "active",
+    "verification_status": "template_unverified",
+    "media_channel": "clinic_website",
+    "sub_category": "boundary_reference",
+    "offending_verbatim": [
+      "（範例結構）原處分未具體指摘網頁中何段文字違規，違反行政處分明確性原則遭撤銷之類型"
+    ],
+    "visual_or_context_cues": [
+      "客觀衛教文章"
+    ],
+    "violation_patterns": [
+      "原處分明確性瑕疵"
+    ],
+    "violation_category": "EXAGGERATION_SUPERLATIVE",
+    "defense_rejected_reason": "【未核實範例模板，系統不會作為線上引文證據】可從行政院訴願決定查詢（appeal.ey.gov.tw）篩選「撤銷」案件後以 ETL 匯入真實案號。",
+    "outcome": "revoked_clarity_defect",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "撤銷案無罰鍰",
+    "safe_rewrite_guidance": "維持客觀醫療衛教語氣並依網際網路辦法第 3、4、6、7 條補齊義務即可降低爭議。",
+    "keywords": [
+      "明確性原則",
+      "撤銷",
+      "衛教"
+    ]
+  }
+]

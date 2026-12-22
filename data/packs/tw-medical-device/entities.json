@@ -1,0 +1,1005 @@
+[
+  {
+    "id": "aesthetic-picosecond-laser",
+    "law_domain": "medical_device_act",
+    "category": "醫美光電雷射儀器（皮秒雷射）",
+    "official_name_zh": "皮秒雷射系統（第二等級光電醫療器材，實際中文品名與許可證字號依院內機型仿單核對）",
+    "official_name_en": "Picosecond Laser System",
+    "tfda_classification": "第二等級醫療器材（衛部醫器輸字系列，實際字號請至 TFDA 許可證系統核對）",
+    "tfda_search_keyword": "皮秒",
+    "market_aliases": [
+      "皮秒雷射",
+      "皮秒",
+      "超皮秒",
+      "蜂巢皮秒",
+      "蜂巢超皮秒",
+      "探索皮秒",
+      "PicoSure",
+      "PicoWay"
+    ],
+    "approved_indications": [
+      "移除刺青及良性色素病變；搭配特定聚焦透鏡依機型核准仿單適用於痘疤與皺紋之臨床處置"
+    ],
+    "prohibited_off_label_claims": [
+      "施打一次 7 天徹底根除深層肝斑、保證永不反黑",
+      "自創未核准療程俗稱（如「蜂巢超皮秒掃黑」）取代核准中文品名",
+      "完全無痛、零恢復期、一勞永逸除斑"
+    ],
+    "contraindications": [
+      "懷孕期間、光敏感體質或近期服用光敏感藥物者",
+      "治療區域有開放性傷口、急性發炎或活動性皮膚感染者"
+    ],
+    "side_effects": [
+      "術後可能出現暫時性紅腫、溫熱感、局部微結痂或暫時性色素沉澱（反黑）"
+    ],
+    "standard_disclosure": "【光電雷射衛教警語】皮秒雷射屬醫療器材處置，實際品名與核准適應症依各機型衛福部中文仿單為準。懷孕、光敏感體質或治療區感染者不建議施作；術後可能有暫時性紅腫、微結痂或色素沉澱等反應，實際療程次數與效果因個人膚況而異，須由醫師面診評估。"
+  },
+  {
+    "id": "dental-invisalign",
+    "law_domain": "medical_device_act",
+    "category": "隱形矯正系統",
+    "official_name_zh": "隱適美數位隱形矯正系統（第二等級牙科矯正裝置）",
+    "official_name_en": "Invisalign System",
+    "tfda_classification": "第二等級醫療器材（衛部醫器輸字系列）",
+    "tfda_search_keyword": "Invisalign",
+    "market_aliases": [
+      "隱適美",
+      "Invisalign",
+      "隱適美隱形牙套"
+    ],
+    "approved_indications": [
+      "用於恆齒或混合齒列患者之牙齒排列不整齊、齒列擁擠、牙縫過大及特定咬合不正之輔助齒顎矯正治療"
+    ],
+    "prohibited_off_label_claims": [
+      "保證不拔牙即可完全改善嚴重骨性暴牙或戽斗",
+      "瘦小臉、改變臉型輪廓、免正顎手術變瓜子臉",
+      "快速矯正、3個月保證整齊、零疼痛"
+    ],
+    "contraindications": [
+      "活動性牙周病或未治療之嚴重蛀牙尚未控制者",
+      "極端骨性顎骨異常需搭配正顎手術者",
+      "無法每日規律配戴達醫囑時數（通常為 20–22 小時）者"
+    ],
+    "side_effects": [
+      "配戴初期可能出現牙齒痠軟、壓迫感或輕微口腔黏膜摩擦",
+      "矯正過程可能伴隨牙根吸收、牙齦退縮、黑三角或清潔不佳導致蛀牙脫鈣"
+    ],
+    "standard_disclosure": "【隱形矯正衛教警語】隱形矯正屬醫療行為，實際適用性、療程時間與是否需搭配拔牙或骨釘，須經牙醫師臨床檢查與影像評估後決定；矯正效果因個人齒槽骨條件與每日配戴配合度而異，療程中可能有牙齒痠軟、牙根吸收、牙齦退縮等風險。"
+  },
+  {
+    "id": "dental-sov",
+    "law_domain": "medical_device_act",
+    "category": "隱形矯正系統",
+    "official_name_zh": "舒服美數位隱形矯正系統（台灣製造隱形牙套）",
+    "official_name_en": "SOV Digital Orthodontics",
+    "tfda_classification": "第二等級牙科矯正裝置醫療器材（衛部醫器製字系列）",
+    "tfda_search_keyword": "舒服美",
+    "market_aliases": [
+      "SOV",
+      "舒服美",
+      "SOV舒服美",
+      "SMILUX",
+      "樂齒微矯正"
+    ],
+    "approved_indications": [
+      "用於齒列排列不整、輕中度擁擠、齒間縫隙或特定咬合異常之數位隱形齒顎矯正"
+    ],
+    "prohibited_off_label_claims": [
+      "保證半年完成全口複雜矯正、免拔牙改骨性臉型、零失敗"
+    ],
+    "contraindications": [
+      "嚴重未控制之牙周病、嚴重蛀牙或需正顎手術之骨性異常者"
+    ],
+    "side_effects": [
+      "牙齒移動痠軟、黏膜摩擦、牙根吸收、牙齦退縮或未配戴維持器造成復發"
+    ],
+    "standard_disclosure": "【數位隱形矯正警語】舒服美／微矯正系統之適用範圍與療程期程須由牙醫師依口掃與 X 光影像評估，重度骨性咬合問題不一定適用輕矯正；療程中可能出現牙齒痠軟、脫鈣或牙根吸收等風險，完成後須配戴維持器。"
+  },
+  {
+    "id": "dental-spark",
+    "law_domain": "medical_device_act",
+    "category": "隱形矯正系統",
+    "official_name_zh": "精靈透明矯正系統（Ormco Spark Clear Aligners）",
+    "official_name_en": "Spark Clear Aligner System",
+    "tfda_classification": "第二等級牙科矯正裝置醫療器材",
+    "tfda_search_keyword": "Spark",
+    "market_aliases": [
+      "Spark",
+      "Spark隱形牙套",
+      "精靈牙套",
+      "奧美科透明牙套"
+    ],
+    "approved_indications": [
+      "用於恆齒列牙齒排列不整齊與咬合不正之齒顎矯正治療"
+    ],
+    "prohibited_off_label_claims": [
+      "絕對不染色、比他牌快一倍完成、保證不拔牙瘦小臉"
+    ],
+    "contraindications": [
+      "未治療之活動性牙周病、嚴重蛀牙或無法配合每日配戴時數者"
+    ],
+    "side_effects": [
+      "牙齒痠軟、牙齦邊緣刺激、牙根吸收、口腔清潔不易引起之脫鈣蛀牙"
+    ],
+    "standard_disclosure": "【隱形矯正警語】透明矯正系統須由具臨床經驗之牙醫師評估咬合與齒槽骨條件後規劃，實際矯正時間與效果因個人骨質與配戴自律度而異，療程期間仍存在牙齒敏感、牙根吸收與復發風險。"
+  },
+  {
+    "id": "dental-angelalign",
+    "law_domain": "medical_device_act",
+    "category": "隱形矯正系統",
+    "official_name_zh": "時代天使數位隱形矯正系統",
+    "official_name_en": "Angelalign Clear Aligner",
+    "tfda_classification": "第二等級牙科矯正裝置醫療器材",
+    "tfda_search_keyword": "時代天使",
+    "market_aliases": [
+      "時代天使",
+      "Angelalign",
+      "冠軍版隱形牙套"
+    ],
+    "approved_indications": [
+      "用於齒列擁擠、牙縫過大及特定咬合不正之輔助齒顎矯正"
+    ],
+    "prohibited_off_label_claims": [
+      "保證免拔牙、快速導正骨性暴牙、100% 依模擬圖完美呈現"
+    ],
+    "contraindications": [
+      "活動性牙周病、嚴重蛀牙未處理或極端骨性異常者"
+    ],
+    "side_effects": [
+      "牙齒痠痛、黏膜不適、牙根吸收、黑三角與清潔不良導致牙周發炎"
+    ],
+    "standard_disclosure": "【隱形矯正警語】數位模擬僅供治療規劃參考，實際牙齒移動速度與最終排列受個人齒槽骨反應與每日配戴時數影響，須定期由牙醫師追蹤調整。"
+  },
+  {
+    "id": "dental-zenyum",
+    "law_domain": "medical_device_act",
+    "category": "隱形矯正系統",
+    "official_name_zh": "綻雅透明牙套系統",
+    "official_name_en": "Zenyum Clear Aligners",
+    "tfda_classification": "第二等級牙科矯正裝置醫療器材",
+    "tfda_search_keyword": "Zenyum",
+    "market_aliases": [
+      "Zenyum",
+      "綻雅",
+      "綻雅隱形牙套"
+    ],
+    "approved_indications": [
+      "用於經牙醫師評估合適之輕中度齒列排列調整"
+    ],
+    "prohibited_off_label_claims": [
+      "免看醫師自助矯正、最便宜保證整齊、限時折扣碼優惠"
+    ],
+    "contraindications": [
+      "複雜咬合異常、骨性暴牙戽斗或未治療之牙周病／蛀牙患者"
+    ],
+    "side_effects": [
+      "牙齒痠軟、咬合適應期不適、牙根吸收或未依醫囑回診造成咬合偏移"
+    ],
+    "standard_disclosure": "【隱形矯正警語】所有齒顎矯正均屬醫療行為，須由合作診所牙醫師親自檢查口腔、拍攝 X 光並評估適用性，療程期間亦須配合醫師回診追蹤，效果因個人條件而異。"
+  },
+  {
+    "id": "dental-implant-straumann",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "士卓曼人工牙根植體系統",
+    "official_name_en": "Straumann Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材（衛部醫器輸字系列）",
+    "tfda_search_keyword": "Straumann",
+    "market_aliases": [
+      "士卓曼",
+      "Straumann",
+      "瑞士植體",
+      "BLT植體",
+      "BLX植體",
+      "親水植體",
+      "SLActive",
+      "ITI植體"
+    ],
+    "approved_indications": [
+      "植入上下顎齒槽骨內作為人工牙根，用以支撐單顆假牙、固定式牙橋或活動式義齒，以恢復缺牙區咀嚼功能"
+    ],
+    "prohibited_off_label_claims": [
+      "終身保固、永久不壞、用一輩子不會掉",
+      "百分百成功、零失敗率、完全無痛植牙",
+      "當天植牙當天大口啃骨頭、保證兩週骨整合完成"
+    ],
+    "contraindications": [
+      "未受控制之嚴重糖尿病、嚴重凝血功能異常或免疫低下患者",
+      "近期頭頸部曾接受高劑量放射線治療或使用特定雙磷酸鹽類藥物者",
+      "嚴重未控制之牙周病、重度吸菸或嚴重夜間磨牙未防護者"
+    ],
+    "side_effects": [
+      "術後可能出現局部腫脹、瘀青、疼痛或輕微滲血",
+      "少數案例可能發生傷口感染、骨整合失敗、鼻竇穿孔或下齒槽神經麻木",
+      "長期清潔維護不佳可能導致植體周圍炎"
+    ],
+    "standard_disclosure": "【植牙風險揭露】人工植牙屬侵入性外科手術，須經 3D 電腦斷層（CBCT）與全身健康評估後方可進行。術後可能有腫脹、出血、感染、神經麻木、骨整合失敗或植體周圍炎等風險，使用壽命取決於個人口腔清潔習慣與定期回診維護。"
+  },
+  {
+    "id": "dental-implant-nobel",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "諾保科人工牙根植體系統",
+    "official_name_en": "Nobel Biocare Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材（衛部醫器輸字系列）",
+    "tfda_search_keyword": "Nobel",
+    "market_aliases": [
+      "諾保科",
+      "Nobel",
+      "Nobel Biocare",
+      "瑞典植體",
+      "All-on-4",
+      "All-on-6",
+      "一日全口重建",
+      "全口速定植牙"
+    ],
+    "approved_indications": [
+      "植入齒槽骨內作為人工牙根，支援單顆、多顆或全口固定／活動義齒重建"
+    ],
+    "prohibited_off_label_claims": [
+      "一日完成全口永久假牙（未說明當日多為臨時假牙）",
+      "免補骨保證一次搞定、終身免回診、百年品牌零失敗",
+      "世界第一植體、全球唯一專利保證成功"
+    ],
+    "contraindications": [
+      "嚴重全身性系統疾病未控制者、顎骨條件不符傾斜植體解剖需求者、頭頸部放療史未經專科評估者"
+    ],
+    "side_effects": [
+      "術後腫脹、瘀青與不適感較明顯，可能發生骨整合失敗、假牙斷裂、發音適應期不適或植體周圍炎"
+    ],
+    "standard_disclosure": "【全口重建衛教警語】All-on-4／全口植牙重建屬高複雜度手術，當日裝戴多為過渡性臨時假牙，實際是否適合立即受力須由醫師依骨質密度與初期穩定度評估。任何手術均有感染、神經損傷及骨整合失敗風險，術後須嚴格配合清潔與回診。"
+  },
+  {
+    "id": "dental-implant-osstem",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "奧齒泰人工牙根植體系統",
+    "official_name_en": "Osstem Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材（衛部醫器輸字系列）",
+    "tfda_search_keyword": "Osstem",
+    "market_aliases": [
+      "奧齒泰",
+      "Osstem",
+      "韓國奧齒泰",
+      "奧齒泰植體"
+    ],
+    "approved_indications": [
+      "作為缺牙區人工牙根植入齒槽骨中，用以支撐義齒恢復咀嚼與咬合功能"
+    ],
+    "prohibited_off_label_claims": [
+      "高CP值便宜植牙特價、植一顆送一顆、無痛微創零傷口",
+      "3D導航百分百精準零風險、植牙終身保固"
+    ],
+    "contraindications": [
+      "未控制之系統性疾病、嚴重骨質流失未經補骨評估、活動性牙周病或重度抽菸者"
+    ],
+    "side_effects": [
+      "術後腫脹、疼痛、出血、傷口感染、骨整合失敗或植體周圍炎"
+    ],
+    "standard_disclosure": "【植牙衛教警語】人工植牙（含微創與數位導引植牙）仍屬外科手術，並非所有缺牙患者皆適用微創術式，須依 3D 電腦斷層評估骨量與神經位置。術後存在感染、出血、骨整合失敗等風險，實際療效因個人體質與術後照護而異。"
+  },
+  {
+    "id": "dental-implant-hiossen",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "海迅人工牙根植體系統",
+    "official_name_en": "Hiossen Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "Hiossen",
+    "market_aliases": [
+      "Hiossen",
+      "海迅",
+      "海迅植體",
+      "美系海迅"
+    ],
+    "approved_indications": [
+      "植入上下顎齒槽骨內作為人工牙根，用於單顆或多顆缺牙義齒重建"
+    ],
+    "prohibited_off_label_claims": [
+      "保證立即載重零失敗、永久保固、低價促銷植牙方案"
+    ],
+    "contraindications": [
+      "嚴重未控制糖尿病、凝血障礙、嚴重骨量不足未補骨或重度吸菸者"
+    ],
+    "side_effects": [
+      "術後局部腫脹出血、傷口感染、骨整合失敗或植體周圍炎"
+    ],
+    "standard_disclosure": "【植牙衛教警語】人工植牙須經完整口腔檢查與 3D 影像診斷，骨整合時間與長期預後因個人骨質條件、全身健康與清潔維護而異，術後須定期回診檢查。"
+  },
+  {
+    "id": "dental-implant-megagen",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "美格真人工牙根植體系統",
+    "official_name_en": "MegaGen Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "MegaGen",
+    "market_aliases": [
+      "MegaGen",
+      "美格真",
+      "AnyRidge",
+      "AnyOne植體",
+      "美格真植體"
+    ],
+    "approved_indications": [
+      "作為人工牙根植入缺牙區齒槽骨以支撐義齒修復咀嚼功能"
+    ],
+    "prohibited_off_label_claims": [
+      "免補骨保證立即植牙、百分百初期穩定零失敗"
+    ],
+    "contraindications": [
+      "急性感染區、嚴重全身性疾病未控制、嚴重牙周病或吸菸習慣未調整者"
+    ],
+    "side_effects": [
+      "術後疼痛腫脹、傷口裂開、感染、神經麻木或骨整合失敗"
+    ],
+    "standard_disclosure": "【植牙衛教警語】是否適用即拔即種或需搭配補骨手術，須由牙醫師透過 3D 電腦斷層判斷骨量與解剖結構，任何植牙手術皆存在感染與骨整合失敗風險。"
+  },
+  {
+    "id": "dental-implant-dentium",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "登騰人工牙根植體系統",
+    "official_name_en": "Dentium Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "Dentium",
+    "market_aliases": [
+      "Dentium",
+      "登騰",
+      "登騰植體",
+      "SuperLine"
+    ],
+    "approved_indications": [
+      "用於缺牙患者之骨內人工牙根植入與義齒支撐重建"
+    ],
+    "prohibited_off_label_claims": [
+      "平價植牙特價專案、終身免費保固、完全無痛保證成功"
+    ],
+    "contraindications": [
+      "系統性疾病控制不良、凝血異常、未控制牙周病或重度吸菸者"
+    ],
+    "side_effects": [
+      "術後腫脹滲血、感染、骨整合不良或植體周圍發炎"
+    ],
+    "standard_disclosure": "【植牙衛教警語】植體品牌選擇應由牙醫師依缺牙位置、骨質條件與咬合受力綜合評估，術後須落實口腔清潔並定期回診維護。"
+  },
+  {
+    "id": "dental-implant-zimmer",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "捷邁邦美人工牙根植體系統",
+    "official_name_en": "Zimmer Biomet Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "Zimmer",
+    "market_aliases": [
+      "Zimmer",
+      "捷邁",
+      "捷邁植體",
+      "Zimmer Biomet",
+      "3i植體",
+      "Tapered Screw-Vent"
+    ],
+    "approved_indications": [
+      "植入上下顎齒槽骨內作為人工牙根以支撐假牙修復咀嚼功能"
+    ],
+    "prohibited_off_label_claims": [
+      "美國第一保證不脫落、永久使用免回診"
+    ],
+    "contraindications": [
+      "嚴重全身性疾病未控制、口腔放療史、嚴重磨牙未防護或骨質條件極差者"
+    ],
+    "side_effects": [
+      "局部腫脹疼痛、傷口感染、神經受損、骨整合失敗或植體周圍炎"
+    ],
+    "standard_disclosure": "【植牙衛教警語】人工植牙屬侵入性手術，術前須經完整影像與病史評估，術後仍有感染與骨整合失敗等風險，預後依個人體質與口腔衛生而異。"
+  },
+  {
+    "id": "dental-implant-biohorizons",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "百好人工牙根植體系統",
+    "official_name_en": "BioHorizons Dental Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "BioHorizons",
+    "market_aliases": [
+      "BioHorizons",
+      "百好",
+      "百好植體",
+      "Laser-Lok"
+    ],
+    "approved_indications": [
+      "植入齒槽骨中作為單顆、多顆或全口缺牙之人工牙根支撐"
+    ],
+    "prohibited_off_label_claims": [
+      "保證牙齦永不萎縮、零植體周圍炎、終身保固"
+    ],
+    "contraindications": [
+      "未控制糖尿病、嚴重牙周病未治療、凝血異常或重度吸菸者"
+    ],
+    "side_effects": [
+      "術後腫脹不適、感染、骨吸收、神經麻木或植體鬆動脫落"
+    ],
+    "standard_disclosure": "【植牙衛教警語】任何植體表面處理設計均無法取代良好的日常潔牙與定期牙周維護，術後仍須由牙醫師長期追蹤牙齦與齒槽骨狀況。"
+  },
+  {
+    "id": "dental-implant-ankylos",
+    "law_domain": "medical_device_act",
+    "category": "人工牙根（植體）",
+    "official_name_zh": "德國費亞丹／登士柏西諾德人工牙根系統",
+    "official_name_en": "Ankylos / Dentsply Sirona Implant System",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材",
+    "tfda_search_keyword": "Ankylos",
+    "market_aliases": [
+      "Ankylos",
+      "費亞丹",
+      "Astra Tech",
+      "德國植體",
+      "登士柏植體",
+      "Xive"
+    ],
+    "approved_indications": [
+      "植入齒槽骨內作為人工牙根，恢復缺牙區咬合與咀嚼功能"
+    ],
+    "prohibited_off_label_claims": [
+      "德國工藝永不鬆脫、百分百骨整合、保證用一輩子"
+    ],
+    "contraindications": [
+      "嚴重全身性系統疾病控制不佳、重度抽菸或活動性牙周感染者"
+    ],
+    "side_effects": [
+      "術後腫脹、瘀青、感染、骨整合失敗或植體周圍炎"
+    ],
+    "standard_disclosure": "【植牙衛教警語】人工植牙之療程時間與預後視個人齒槽骨密度、咬合力道與術後清潔保養而定，須經牙醫師完整評估。"
+  },
+  {
+    "id": "dental-scanner-itero",
+    "law_domain": "medical_device_act",
+    "category": "數位口內掃描儀",
+    "official_name_zh": "iTero 數位口內掃描系統",
+    "official_name_en": "iTero Intraoral Scanner",
+    "tfda_classification": "第一／第二等級牙科數位取模光學掃描醫療器材",
+    "tfda_search_keyword": "iTero",
+    "market_aliases": [
+      "iTero",
+      "iTero口掃",
+      "iTero 5D",
+      "數位口掃機",
+      "口內掃描儀"
+    ],
+    "approved_indications": [
+      "用於口腔牙齒與軟組織之 3D 數位光學取模，輔助矯正與贗復治療規劃"
+    ],
+    "prohibited_off_label_claims": [
+      "免費口掃體驗、3分鐘精準預測100%矯正最終結果、取代全部 X 光診斷"
+    ],
+    "contraindications": [
+      "口內掃描無法取代 X 光片或 3D 電腦斷層（CBCT）對牙根與齒槽骨內部之診斷"
+    ],
+    "side_effects": [
+      "屬於非侵入性光學掃描，少數咽喉反射敏感者可能於掃描後牙時感輕微不適"
+    ],
+    "standard_disclosure": "【數位口掃衛教警語】3D 口內掃描模擬畫面僅供初步溝通與治療參考，實際矯正或假牙治療計畫須搭配 X 光影像與牙醫師臨床診斷決定。"
+  },
+  {
+    "id": "dental-scanner-3shape",
+    "law_domain": "medical_device_act",
+    "category": "數位口內掃描儀",
+    "official_name_zh": "3Shape TRIOS 數位口內掃描儀",
+    "official_name_en": "3Shape TRIOS Intraoral Scanner",
+    "tfda_classification": "第一／第二等級牙科光學數位取模醫療器材",
+    "tfda_search_keyword": "TRIOS",
+    "market_aliases": [
+      "3Shape",
+      "TRIOS",
+      "3Shape口掃",
+      "TRIOS口掃機"
+    ],
+    "approved_indications": [
+      "擷取牙齒與口腔軟組織 3D 數位模型，供假牙贗復、植牙導板與矯正設計使用"
+    ],
+    "prohibited_off_label_claims": [
+      "免費數位取模、零誤差百分百密合保證"
+    ],
+    "contraindications": [
+      "深層牙齦下邊緣或出血明顯區域仍可能需由醫師視情況搭配傳統印模輔助"
+    ],
+    "side_effects": [
+      "非侵入性光學取模，張口困難或咽喉敏感者可能有短暫不適"
+    ],
+    "standard_disclosure": "【數位取模警語】數位口掃為輔助取模設備，實際假牙密合度與療程結果仍取決於牙醫師修形設計、技工製作及臨床試戴調整。"
+  },
+  {
+    "id": "dental-cadcam-cerec",
+    "law_domain": "medical_device_act",
+    "category": "數位齒雕／一日全瓷冠 CAD/CAM 系統",
+    "official_name_zh": "CEREC 數位牙科 CAD/CAM 瓷塊研磨修復系統",
+    "official_name_en": "CEREC CAD/CAM Dental System",
+    "tfda_classification": "第一／第二等級牙科數位設計研磨與陶瓷修復材料",
+    "tfda_search_keyword": "CEREC",
+    "market_aliases": [
+      "CEREC",
+      "3D齒雕",
+      "一日假牙",
+      "一日全瓷冠",
+      "數位齒雕",
+      "陶瓷嵌體",
+      "全瓷嵌體"
+    ],
+    "approved_indications": [
+      "用於蛀牙缺損修補、陶瓷嵌體（Inlay/Onlay）、全瓷冠與陶瓷貼片之數位設計與製作"
+    ],
+    "prohibited_off_label_claims": [
+      "保證一小時完成永久不裂、永不二次蛀牙、終身保固"
+    ],
+    "contraindications": [
+      "深部牙髓發炎尚未根管治療者、牙齦嚴重發炎出血或嚴重磨牙未配戴咬合板保護者"
+    ],
+    "side_effects": [
+      "修磨後可能短暫敏感，咬食硬物仍有陶瓷崩裂、脫落或邊緣清潔不良導致二次蛀牙之風險"
+    ],
+    "standard_disclosure": "【數位齒雕／一日假牙警語】是否適合單日完成陶瓷修復須視牙齒缺損深度、牙髓健康與咬合狀況而定；陶瓷修復體仍存在崩裂、脫落與二次蛀牙風險，須避免啃咬過硬食物並定期回診。"
+  },
+  {
+    "id": "dental-ems-gbt",
+    "law_domain": "medical_device_act",
+    "category": "牙周噴砂與超音波潔牙設備",
+    "official_name_zh": "EMS 牙科噴砂與超音波潔牙系統（AIRFLOW）",
+    "official_name_en": "EMS AIRFLOW / PIEZON Dental System",
+    "tfda_classification": "第二等級牙科潔牙與噴砂醫療器材",
+    "tfda_search_keyword": "AIRFLOW",
+    "market_aliases": [
+      "EMS",
+      "EMS噴砂",
+      "GBT",
+      "導引式生物膜療法",
+      "瑞士噴砂",
+      "AIRFLOW",
+      "無痛洗牙"
+    ],
+    "approved_indications": [
+      "輔助清除牙齒表面牙菌斑、生物膜、外源性茶漬菸垢及牙結石"
+    ],
+    "prohibited_off_label_claims": [
+      "完全無痛洗牙、一次噴砂根治重度牙周病、洗完像冷光美白白好幾階"
+    ],
+    "contraindications": [
+      "嚴重呼吸道疾病（如嚴重氣喘、慢性阻塞性肺病）患者須由醫師評估是否適用氣動噴砂；中重度牙周囊袋仍需完整牙周治療"
+    ],
+    "side_effects": [
+      "術後可能有短暫牙齦輕微滲血、牙齒對冷熱敏感或牙縫因結石移除顯得較大"
+    ],
+    "standard_disclosure": "【噴砂潔牙警語】牙科噴砂主要清除外源性染色與牙菌斑生物膜，無法改變牙齒原生底色，亦不能取代中重度牙周病之完整清創治療；術後可能有短暫敏感或輕微出血。"
+  },
+  {
+    "id": "dental-laser-litetouch",
+    "law_domain": "medical_device_act",
+    "category": "牙科鉺雅鉻水雷射儀器",
+    "official_name_zh": "LiteTouch 鉺雅鉻牙科雷射系統",
+    "official_name_en": "LiteTouch Er:YAG Dental Laser",
+    "tfda_classification": "第二等級牙科雷射醫療器材",
+    "tfda_search_keyword": "LiteTouch",
+    "market_aliases": [
+      "LiteTouch",
+      "鉺雅鉻雷射",
+      "無光纖水雷射",
+      "雷射補牙"
+    ],
+    "approved_indications": [
+      "依核准仿單用於口腔硬組織（如齲齒輔助移除）與軟組織之切割及輔助治療"
+    ],
+    "prohibited_off_label_claims": [
+      "完全免鑽牙免打麻藥、100%無痛殺菌、一次根治牙周病"
+    ],
+    "contraindications": [
+      "複雜或深部鄰接面蛀牙及重度骨缺損牙周病仍需搭配傳統器械或手術處置"
+    ],
+    "side_effects": [
+      "局部短暫敏感、輕微滲血或腫脹"
+    ],
+    "standard_disclosure": "【牙科雷射警語】鉺雅鉻雷射屬臨床輔助治療儀器，是否需搭配局部麻醉或傳統牙科器械，須由牙醫師依臨床狀況判斷，無法保證完全無痛或免除所有傳統處置。"
+  },
+  {
+    "id": "dental-cbct",
+    "law_domain": "medical_device_act",
+    "category": "牙科 3D 錐狀束電腦斷層（CBCT）",
+    "official_name_zh": "牙科錐狀束電腦斷層掃描儀（CBCT）",
+    "official_name_en": "Dental Cone Beam Computed Tomography (CBCT)",
+    "tfda_classification": "第二等級牙科放射診斷影像醫療器材",
+    "tfda_search_keyword": "電腦斷層",
+    "market_aliases": [
+      "CBCT",
+      "3D電腦斷層",
+      "牙科電腦斷層",
+      "錐狀束電腦斷層",
+      "全口3D掃描"
+    ],
+    "approved_indications": [
+      "提供牙齒、齒槽骨、鼻竇與下齒槽神經之 3D 斷層診斷影像，輔助植牙、根管、智齒拔除與矯正評估"
+    ],
+    "prohibited_off_label_claims": [
+      "免費拍攝3D電腦斷層、零輻射、百分百避免手術併發症"
+    ],
+    "contraindications": [
+      "懷孕婦女非必要應避免接受游離輻射檢查，拍攝前須由牙醫師評估臨床適應症"
+    ],
+    "side_effects": [
+      "含低劑量醫療游離輻射，須依合理抑低原則（ALARA）由醫師評估必要時拍攝"
+    ],
+    "standard_disclosure": "【影像檢查警語】牙科 3D 電腦斷層（CBCT）屬醫療放射檢查設備，須經牙醫師評估具臨床診斷必要後方可拍攝，懷孕或可能懷孕者請務必提前告知醫師。"
+  },
+  {
+    "id": "dental-bps-denture",
+    "law_domain": "medical_device_act",
+    "category": "高階活動假牙（BPS 生物功能性義齒）",
+    "official_name_zh": "BPS 生物功能性吸附式活動義齒系統",
+    "official_name_en": "BPS Biofunctional Prosthetic System",
+    "tfda_classification": "第二等級牙科義齒基底樹脂與人工牙材料",
+    "tfda_search_keyword": "義齒",
+    "market_aliases": [
+      "BPS",
+      "BPS吸附式假牙",
+      "吸附式活動假牙",
+      "生物功能性假牙",
+      "高階活動假牙"
+    ],
+    "approved_indications": [
+      "用於全口或部分缺牙患者之可撤式活動義齒製作，輔助恢復咀嚼、發音與外觀支撐"
+    ],
+    "prohibited_off_label_claims": [
+      "吸住絕不脫落、咬合力跟真牙一樣、免植牙一勞永逸、大口啃芭樂"
+    ],
+    "contraindications": [
+      "齒槽骨脊極度萎縮或口腔黏膜嚴重病變者，吸附穩定度可能明顯受限"
+    ],
+    "side_effects": [
+      "初期配戴易有異物感、發音適應期或局部黏膜壓痛破皮，須多次回診修整；齒槽骨隨年齡仍會吸收導致假牙變鬆需墊底調整"
+    ],
+    "standard_disclosure": "【活動假牙衛教警語】吸附式活動假牙之密合與穩定度受個人齒槽骨脊高度與口腔黏膜條件影響，仍無法完全等同自然牙或植牙咬合力；配戴初期常需數次回診調整壓痛點。"
+  },
+  {
+    "id": "dental-tscan-splint",
+    "law_domain": "medical_device_act",
+    "category": "數位咬合分析與咬合板（顳顎關節／磨牙防護）",
+    "official_name_zh": "數位咬合分析儀與牙科咬合板裝置",
+    "official_name_en": "T-Scan Digital Occlusal Analysis / Occlusal Splint",
+    "tfda_classification": "第一／第二等級牙科咬合分析與保護裝置",
+    "tfda_search_keyword": "咬合板",
+    "market_aliases": [
+      "T-Scan",
+      "數位咬合分析",
+      "咬合板",
+      "夜間磨牙咬合板",
+      "顳顎關節治療"
+    ],
+    "approved_indications": [
+      "用於咬合力分布數位分析，以及夜間磨牙齒質保護與顳顎關節症狀之輔助保守處置"
+    ],
+    "prohibited_off_label_claims": [
+      "戴上立即根治偏頭痛、永久治癒顳顎關節症候群、改變臉型瘦咬肌"
+    ],
+    "contraindications": [
+      "急性關節盤嚴重移位或器質性病變須由專科醫師進一步影像檢查評估"
+    ],
+    "side_effects": [
+      "初期配戴可能流口水增加、牙齒輕微緊繃，若未定期回診追蹤調整可能造成咬合改變"
+    ],
+    "standard_disclosure": "【咬合板衛教警語】咬合板屬保守輔助醫療裝置，主要協助分散夜間磨牙受力與舒緩肌肉緊繃，實際症狀改善程度因病因複雜度而異，須配合牙醫師定期回診調整。"
+  },
+  {
+    "id": "dental-ceramic-veneer",
+    "law_domain": "medical_device_act",
+    "category": "美學贗復（陶瓷貼片／全瓷冠）",
+    "official_name_zh": "牙科用二矽酸鋰陶瓷塊／氧化鋯全瓷修復材料",
+    "official_name_en": "Lithium Disilicate / Zirconia Dental Ceramic",
+    "tfda_classification": "第二等級牙科贗復材料醫療器材",
+    "tfda_search_keyword": "氧化鋯",
+    "market_aliases": [
+      "陶瓷貼片",
+      "全瓷貼片",
+      "美齒貼片",
+      "一日貼片",
+      "超薄貼片",
+      "免磨牙貼片",
+      "全瓷冠",
+      "全鋯冠",
+      "微笑曲線",
+      "明星美齒"
+    ],
+    "approved_indications": [
+      "用於牙齒形態修補、變色牙遮色、輕微牙縫或齒列微調及缺損牙齒之固定式贗復修復"
+    ],
+    "prohibited_off_label_claims": [
+      "完全免磨牙不傷真牙",
+      "永久不變色、永不脫落、終身保固",
+      "網美名模同款、一秒變明星、保證完美微笑"
+    ],
+    "contraindications": [
+      "嚴重夜間磨牙或緊咬習慣且未配戴咬合板保護者",
+      "嚴重咬合不正、深咬或牙齒結構剩餘量過少者",
+      "未控制之牙周病或蛀牙患者"
+    ],
+    "side_effects": [
+      "修磨牙齒後可能出現暫時性牙齒敏感或少數牙髓發炎風險",
+      "咬食過硬食物可能導致陶瓷崩裂或脫落"
+    ],
+    "standard_disclosure": "【美學贗復警語】陶瓷貼片與全瓷冠屬於不可逆之牙科贗復療程（多數情況須進行必要之牙齒修磨），實際適合與否須由牙醫師評估咬合與齒質條件。術後可能有牙齒敏感、陶瓷崩裂、脫落或牙齦發炎等風險，並須避免啃咬過硬食物。"
+  },
+  {
+    "id": "dental-whitening",
+    "law_domain": "medical_device_act",
+    "category": "牙齒美白藥劑與光固化／冷光設備",
+    "official_name_zh": "牙科診間過氧化氫美白凝膠／居家美白藥劑",
+    "official_name_en": "In-Office / Take-Home Dental Bleaching Gel",
+    "tfda_classification": "第二等級醫療器材（含特定濃度過氧化氫或過氧化碳醯胺成分）",
+    "tfda_search_keyword": "牙齒美白",
+    "market_aliases": [
+      "冷光美白",
+      "雷射美白",
+      "噴砂美白",
+      "居家美白",
+      "Zoom美白",
+      "牙齒亮白",
+      "美白牙托"
+    ],
+    "approved_indications": [
+      "用於自然牙齒因外源性染色（如茶、咖啡、菸漬）或部分內源性變色所進行之牙齒漂白處理"
+    ],
+    "prohibited_off_label_claims": [
+      "一次白8個色階、保證變白、永久潔白不反黃",
+      "零敏感、完全不傷琺瑯質、連假牙貼片一起變白",
+      "團購美白特價、閨蜜同行買一送一"
+    ],
+    "contraindications": [
+      "孕婦、哺乳期婦女及未成年青少年",
+      "嚴重牙齒敏感、未填補之蛀牙、牙齒裂痕或急性牙周病患者"
+    ],
+    "side_effects": [
+      "療程中或術後 24–72 小時可能出現短暫牙齒敏感痠痛與牙齦暫時性刺激",
+      "美白效果會隨飲食習慣逐漸回色，非永久性"
+    ],
+    "standard_disclosure": "【牙齒美白警語】診間冷光美白與居家美白藥劑均屬牙科醫療處置，美白程度因個人原生齒色與變色原因而異，且對假牙與樹脂補牙無效。常見副作用為短暫牙齒敏感與牙齦刺激，孕婦、哺乳婦女及未治療蛀牙者不建議施作。"
+  },
+  {
+    "id": "dental-waterlase",
+    "law_domain": "medical_device_act",
+    "category": "牙科雷射儀器",
+    "official_name_zh": "鉺鉻釔鋁石榴石牙科水雷射／二極體牙科雷射系統",
+    "official_name_en": "Er,Cr:YSGG Waterlase / Dental Diode Laser",
+    "tfda_classification": "第二等級牙科雷射醫療器材",
+    "tfda_search_keyword": "牙科雷射",
+    "market_aliases": [
+      "水雷射",
+      "Waterlase",
+      "二極體雷射",
+      "雷射牙周",
+      "牙齦美白",
+      "雷射修牙齦",
+      "微笑露齦雷射"
+    ],
+    "approved_indications": [
+      "依機型核准仿單用於口腔軟組織（如牙齦修整、牙周囊袋輔助去汙）及／或硬組織之切割與輔助治療"
+    ],
+    "prohibited_off_label_claims": [
+      "完全無痛、免打麻藥、一次根治嚴重牙周病、免翻瓣保證再生牙周骨",
+      "零流血、零恢復期、100%殺菌永不復發"
+    ],
+    "contraindications": [
+      "重度牙周骨缺損個案仍可能需傳統翻瓣或再生手術，非單靠雷射即可完全取代"
+    ],
+    "side_effects": [
+      "術後仍可能有局部輕微滲血、腫脹、牙齒對冷熱敏感或牙齦外觀退縮"
+    ],
+    "standard_disclosure": "【牙科雷射警語】牙科雷射為牙周及口腔軟硬組織之輔助治療儀器，是否需搭配麻醉或傳統牙周清創手術，須由牙醫師依臨床狀況判斷。療程後仍可能有局部敏感、輕微腫脹或牙齦退縮風險，且須配合長期口腔清潔維護。"
+  },
+  {
+    "id": "dental-bone-graft-prf",
+    "law_domain": "medical_device_act",
+    "category": "補骨材料／再生膜／自體濃縮血小板",
+    "official_name_zh": "牙科用骨填補材（骨粉）／膠原蛋白再生膜／自體血小板濃縮離心應用",
+    "official_name_en": "Dental Bone Graft / Collagen Membrane / PRF-CGF",
+    "tfda_classification": "第二／第三等級醫材（骨粉與再生膜）；自體血小板應用不得宣稱違反再生醫療法之細胞治療療效",
+    "tfda_search_keyword": "骨填補",
+    "market_aliases": [
+      "補骨粉",
+      "骨粉",
+      "再生膜",
+      "補骨手術",
+      "鼻竇增高術",
+      "PRF",
+      "CGF",
+      "PRP",
+      "生長因子補骨",
+      "牙髓幹細胞"
+    ],
+    "approved_indications": [
+      "骨粉與再生膜用於齒槽骨缺損之空間維持與引導骨組織修復；自體血小板離心敷料僅作外科傷口輔助"
+    ],
+    "prohibited_off_label_claims": [
+      "宣稱 PRF/CGF/PRP 為「幹細胞再生療程」、「外泌體牙周回春」、「保證骨頭長回原本高度」"
+    ],
+    "contraindications": [
+      "急性感染區、嚴重未控制糖尿病、重度吸菸者或對動物來源異種骨材具過敏／飲食禁忌者"
+    ],
+    "side_effects": [
+      "術後腫脹瘀青、縫線裂開、骨粉顆粒外漏、局部感染或鼻竇黏膜穿孔風險"
+    ],
+    "standard_disclosure": "【補骨手術警語】齒槽骨增補與再生膜置放屬外科手術，骨整合與癒合時間因個人體質、缺損大小與吸菸習慣而異，術後可能有腫脹、瘀青、感染、傷口裂開或補骨吸收不如預期等風險。切勿將自體血小板輔助應用誤解為再生醫療細胞治療。"
+  },
+  {
+    "id": "dental-sedation",
+    "law_domain": "medical_device_act",
+    "category": "舒眠牙醫（TCI 標靶控制靜脈鎮靜）",
+    "official_name_zh": "標靶控制輸液幫浦（TCI）搭配靜脈鎮靜麻醉處置",
+    "official_name_en": "Target-Controlled Infusion (TCI) Dental Sedation",
+    "tfda_classification": "第二等級輸液幫浦醫材＋靜脈鎮靜醫療處置（須由合格麻醉專科醫師評估與監測）",
+    "tfda_search_keyword": "輸液幫浦",
+    "market_aliases": [
+      "舒眠牙醫",
+      "舒眠植牙",
+      "舒眠治療",
+      "TCI舒眠",
+      "無痛看牙",
+      "睡一覺就好"
+    ],
+    "approved_indications": [
+      "輔助高度看牙恐懼、咽喉反射敏感或長時程牙科手術患者於淺中度鎮靜狀態下接受治療"
+    ],
+    "prohibited_off_label_claims": [
+      "完全無風險、像睡午覺一樣零副作用、絕對安全無痛"
+    ],
+    "contraindications": [
+      "嚴重心肺功能不全、重度睡眠呼吸中止症、懷孕、藥物過敏或術前未依規禁食者"
+    ],
+    "side_effects": [
+      "少數患者可能出現呼吸抑制、血壓波動、術後頭暈、噁心或短暫記憶模糊；術後當日不可自行駕駛"
+    ],
+    "standard_disclosure": "【舒眠鎮靜警語】舒眠牙科屬靜脈鎮靜醫療處置，術前須由醫師完整評估心肺與病史並嚴格配合禁食規定，療程中須監測生命徵象。鎮靜過程仍存在呼吸抑制、血壓變化、藥物過敏及術後頭暈等風險，術後當日請由親友陪同返家。"
+  },
+  {
+    "id": "dental-micro-endo",
+    "law_domain": "medical_device_act",
+    "category": "牙科顯微鏡（顯微根管治療）",
+    "official_name_zh": "牙科手術顯微鏡",
+    "official_name_en": "Dental Operating Microscope",
+    "tfda_classification": "第一等級醫療器材（輔助光學放大照明設備）",
+    "tfda_search_keyword": "顯微鏡",
+    "market_aliases": [
+      "顯微根管",
+      "顯微抽神經",
+      "牙科顯微鏡",
+      "活髓保存",
+      "根管再治療"
+    ],
+    "approved_indications": [
+      "提供高倍率光學放大與同軸照明，輔助牙醫師辨識細微根管、鈣化根管、裂齒或移除斷裂器械"
+    ],
+    "prohibited_off_label_claims": [
+      "保證救回每一顆壞牙、免拔牙百分百成功、做完永不復發"
+    ],
+    "contraindications": [
+      "嚴重垂直牙根縱裂、剩餘齒質嚴重不足或牙周支持組織喪失過多者仍可能無法保留自然牙"
+    ],
+    "side_effects": [
+      "療程可能需分次進行，期間或術後可能出現短暫咬合痠痛、腫脹或根管穿孔風險"
+    ],
+    "standard_disclosure": "【顯微根管警語】牙科顯微鏡為高倍率輔助設備，可提升視野清晰度，但自然牙能否成功保留仍取決於牙根裂痕、感染範圍與剩餘齒質條件，無法保證百分之百成功，實際預後須由牙醫師臨床評估。"
+  },
+  {
+    "id": "dental-mrc-child",
+    "law_domain": "medical_device_act",
+    "category": "兒童口腔肌功能訓練器／早期矯正",
+    "official_name_zh": "口腔肌功能矯正裝置（如 MRC 等預成式矽膠牙套）",
+    "official_name_en": "Myofunctional Orthodontic Appliance (MRC)",
+    "tfda_classification": "第一／第二等級牙科矯正輔助裝置",
+    "tfda_search_keyword": "MRC",
+    "market_aliases": [
+      "MRC",
+      "兒童矯正",
+      "肌功能矯正",
+      "兒童隱形牙套",
+      "口呼吸矯正",
+      "早期矯正"
+    ],
+    "approved_indications": [
+      "用於成長發育期兒童輔助改善不良口腔肌肉習慣（如口呼吸、異常吞嚥、吐舌）與早期齒列空間引導"
+    ],
+    "prohibited_off_label_claims": [
+      "保證長大不用戴牙套、保證變帥變美改變基因臉型、根治過敏性鼻炎或睡眠呼吸中止症"
+    ],
+    "contraindications": [
+      "呼吸道結構阻塞未經耳鼻喉科評估處理者，或孩童與家長無法每日配合配戴與肌功能訓練者"
+    ],
+    "side_effects": [
+      "初期配戴可能流口水增加、牙齒輕微痠軟或夜間脫落；換牙後仍可能需第二階段矯正"
+    ],
+    "standard_disclosure": "【兒童早期矯正警語】兒童肌功能矯正效果高度仰賴孩童與家長每日配合配戴及肌功能訓練，且每個孩子的顎骨發育速度與遺傳條件不同，無法保證未來完全免除第二階段矯正，若有鼻塞或口呼吸問題建議同步由耳鼻喉科評估。"
+  },
+  {
+    "id": "dental-fixed-ortho",
+    "law_domain": "medical_device_act",
+    "category": "固定式齒顎矯正裝置（自鎖式／傳統／戴蒙矯正）",
+    "official_name_zh": "牙科矯正托架（矯正器）與矯正弓絲",
+    "official_name_en": "Orthodontic Brackets and Archwires (e.g., Damon System)",
+    "tfda_classification": "第一／第二等級牙科矯正醫療器材",
+    "tfda_search_keyword": "矯正托架",
+    "market_aliases": [
+      "戴蒙矯正",
+      "Damon",
+      "自鎖式矯正",
+      "傳統矯正",
+      "金屬矯正",
+      "陶瓷矯正",
+      "骨釘矯正"
+    ],
+    "approved_indications": [
+      "用於牙齒排列不整、暴牙、戽斗、深咬、開咬或咬合不正之齒顎矯正治療"
+    ],
+    "prohibited_off_label_claims": [
+      "免拔牙保證、快速縮短一半時間、完全不刮嘴不痛、矯正完等於整形變瓜子臉"
+    ],
+    "contraindications": [
+      "未治療之活動性牙周病、嚴重蛀牙或無法配合口腔清潔維護者"
+    ],
+    "side_effects": [
+      "矯正初期與調整後可能牙齒痠軟、黏膜磨破、清潔不易導致白斑脫鈣或牙根吸收，完成後須配戴維持器"
+    ],
+    "standard_disclosure": "【齒顎矯正警語】齒顎矯正之療程時間、是否需拔牙或使用骨釘，須經齒顎矯正醫師完整蒐集資料與影像分析後擬定。療程中可能有牙齒痠軟、黏膜磨破、脫鈣蛀牙、牙根吸收等風險，矯正完成後須依醫囑配戴維持器以降低復發機率。"
+  },
+  {
+    "id": "dental-generic-implant",
+    "law_domain": "medical_device_act",
+    "category": "通用人工植牙療程（未指定單一植體品牌）",
+    "official_name_zh": "骨內人工牙根植體系統（通用類別・實際許可證依院內選用品牌為準）",
+    "official_name_en": "Dental Endosseous Implant (Generic)",
+    "tfda_classification": "第二／第三等級骨內植體醫療器材（依院內實際品牌核對 TFDA 許可證）",
+    "tfda_search_keyword": "",
+    "market_aliases": [
+      "人工植牙",
+      "微創植牙",
+      "3D導航植牙",
+      "全口植牙"
+    ],
+    "approved_indications": [
+      "作為缺牙區人工牙根植入齒槽骨中，用以支撐義齒恢復咀嚼與咬合功能"
+    ],
+    "prohibited_off_label_claims": [
+      "完全無痛微創零傷口、百分百成功、終身保固、當天啃骨頭"
+    ],
+    "contraindications": [
+      "嚴重未控制糖尿病、凝血障礙、頭頸部放療史或未控制牙周病患者"
+    ],
+    "side_effects": [
+      "術後腫脹、出血、感染、神經麻木、骨整合失敗或植體周圍炎"
+    ],
+    "standard_disclosure": "【人工植牙通用警語】人工植牙屬侵入性外科手術，並非所有缺牙患者皆適用微創術式，須依 3D 電腦斷層評估骨量與神經位置。術後存在感染、出血、骨整合失敗與植體周圍炎等風險，實際療效因個人體質與術後照護而異。"
+  },
+  {
+    "id": "dental-generic-clear-aligner",
+    "law_domain": "medical_device_act",
+    "category": "通用隱形／齒顎矯正療程（未指定單一品牌）",
+    "official_name_zh": "數位隱形牙套／齒顎矯正系統（通用類別・實際許可證依院內品牌為準）",
+    "official_name_en": "Clear Aligner / Orthodontic System (Generic)",
+    "tfda_classification": "第二等級牙科矯正裝置醫療器材（依院內實際品牌核對 TFDA 許可證）",
+    "tfda_search_keyword": "",
+    "market_aliases": [
+      "隱形矯正",
+      "透明牙套",
+      "隱形牙套",
+      "數位隱形矯正",
+      "齒顎矯正"
+    ],
+    "approved_indications": [
+      "用於牙齒排列不整齊、齒列擁擠、牙縫過大或特定咬合不正之齒顎矯正治療"
+    ],
+    "prohibited_off_label_claims": [
+      "保證不拔牙、矯正瘦小臉變瓜子臉、快速矯正保證整齊"
+    ],
+    "contraindications": [
+      "活動性牙周病、未治療嚴重蛀牙或極端骨性異常須正顎手術者"
+    ],
+    "side_effects": [
+      "牙齒痠軟、黏膜摩擦、牙根吸收、牙齦退縮、脫鈣蛀牙與未戴維持器復發風險"
+    ],
+    "standard_disclosure": "【齒顎矯正通用警語】齒顎矯正之適用性、療程時間與是否需拔牙或骨釘，須由牙醫師依影像分析評估；療程中可能有牙齒痠軟、牙根吸收、脫鈣蛀牙等風險，完成後須依醫囑配戴維持器。"
+  }
+]

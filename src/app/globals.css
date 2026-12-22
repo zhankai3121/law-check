@@ -1,0 +1,282 @@
+@import "tailwindcss";
+
+:root {
+  /* =========================================================================
+   * DentGuard TW — Two-Layer OKLCH Semantic Token System (COL-01..17 / SYS-03)
+   * Brand hue: Clinical Medical Teal (182–195), zero harsh #ffffff or pure black
+   * ========================================================================= */
+  --surface: oklch(0.978 0.005 190);
+  --surface-raised: oklch(0.996 0.002 190);
+  --surface-subtle: oklch(0.955 0.007 190);
+  --surface-hover: oklch(0.935 0.01 190);
+
+  --ink: oklch(0.21 0.015 215);
+  --ink-2: oklch(0.36 0.014 215);
+  --ink-muted: oklch(0.45 0.012 215); /* >= 4.8:1 on --surface-raised (COL-01) */
+  --on-accent: oklch(0.992 0.002 190); /* High-contrast ink on solid semantic fills */
+
+  --neutral-strong: oklch(0.24 0.016 215); /* Tinted deep slate, never pure #000 (COL-06) */
+  --neutral-strong-hover: oklch(0.30 0.016 215);
+  --neutral-muted-bg: oklch(0.39 0.015 215);
+  --neutral-on-dark-muted: oklch(0.84 0.01 195);
+  --neutral-on-dark-warn: oklch(0.86 0.11 82);
+
+  --rule: oklch(0.875 0.01 195);
+  --rule-strong: oklch(0.64 0.014 195); /* >= 3:1 control border contrast on raised & subtle surfaces (COL-01) */
+
+  --accent: oklch(0.44 0.092 182); /* >= 5.2:1 with --on-accent */
+  --accent-hover: oklch(0.38 0.092 182);
+  --accent-soft: oklch(0.952 0.026 182);
+  --accent-rule: oklch(0.83 0.048 182);
+  --accent-ink: oklch(0.28 0.072 182);
+
+  /* Solid Semantic Compliance Tints & Badges (WCAG AA >= 4.5:1 on all pairings) */
+  --danger: oklch(0.48 0.18 24);
+  --danger-hover: oklch(0.42 0.18 24);
+  --danger-soft: oklch(0.962 0.022 22);
+  --danger-rule: oklch(0.82 0.072 22);
+  --danger-ink: oklch(0.36 0.13 24);
+
+  --warning: oklch(0.47 0.13 58); /* Deep amber-ochre >= 4.9:1 with --on-accent (COL-01) */
+  --warning-hover: oklch(0.41 0.13 58);
+  --warning-soft: oklch(0.968 0.032 84);
+  --warning-rule: oklch(0.82 0.09 80);
+  --warning-ink: oklch(0.35 0.095 62);
+
+  --success: oklch(0.44 0.125 158);
+  --success-soft: oklch(0.958 0.028 158);
+  --success-rule: oklch(0.82 0.064 158);
+  --success-ink: oklch(0.30 0.085 158);
+
+  --info: oklch(0.44 0.11 238);
+  --info-soft: oklch(0.96 0.024 235);
+  --info-rule: oklch(0.83 0.058 235);
+  --info-ink: oklch(0.31 0.082 238);
+
+  --review: oklch(0.44 0.13 300);
+  --review-soft: oklch(0.962 0.024 300);
+  --review-rule: oklch(0.83 0.062 300);
+  --review-ink: oklch(0.33 0.105 300);
+
+  /* Inline Highlight & Code Preview Surfaces */
+  --highlight-red-bg: oklch(0.935 0.044 22);
+  --highlight-red-line: oklch(0.50 0.19 24);
+  --highlight-amber-bg: oklch(0.945 0.062 84);
+  --highlight-amber-line: oklch(0.54 0.14 66);
+  --code-surface: oklch(0.19 0.015 215);
+  --code-ink: oklch(0.84 0.11 160);
+
+  /* Semantic Z-Index Scale (LAY-13) */
+  --z-sticky: 20;
+  --z-dropdown: 30;
+  --z-modal-backdrop: 40;
+  --z-modal: 50;
+  --z-toast: 60;
+  --z-skip: 100;
+
+  /* Restrained Motion Tokens (MOT-03) */
+  --ease-out: cubic-bezier(0.25, 1, 0.5, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+}
+
+@layer base {
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  html[data-font-scale="normal"] {
+    font-size: 16px;
+  }
+  html[data-font-scale="large"] {
+    font-size: 18px;
+  }
+  html[data-font-scale="xlarge"] {
+    font-size: 20px;
+  }
+
+  body {
+    background-color: var(--surface);
+    color: var(--ink);
+    font-family: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", -apple-system, BlinkMacSystemFont, sans-serif;
+    line-height: 1.65;
+  }
+
+  /* TYP-12: Prevent orphan headings and ragged paragraphs */
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li {
+    text-wrap: pretty;
+  }
+
+  /* COL-01: Ensure placeholder contrast >= 4.5:1 */
+  input::placeholder,
+  textarea::placeholder {
+    color: var(--ink-muted);
+    opacity: 1;
+  }
+
+  /* INT-03: Consistent high-contrast keyboard focus ring */
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+
+  button:not(:disabled):active {
+    transform: translateY(1px);
+  }
+}
+
+/* A11Y-04: Keyboard Skip-to-Content Link */
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: max(1rem, env(safe-area-inset-left));
+  z-index: var(--z-skip);
+  border-radius: 0.75rem;
+  background-color: var(--accent);
+  color: var(--on-accent);
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: top var(--dur-fast) var(--ease-out);
+}
+.skip-link:focus {
+  top: 0.75rem;
+}
+
+/* RSP-07: Safe-area aware horizontal container padding */
+.safe-px {
+  padding-left: max(0.75rem, env(safe-area-inset-left));
+  padding-right: max(0.75rem, env(safe-area-inset-right));
+}
+@media (min-width: 640px) {
+  .safe-px {
+    padding-left: max(1.5rem, env(safe-area-inset-left));
+    padding-right: max(1.5rem, env(safe-area-inset-right));
+  }
+}
+
+/* LAY-23: Border-defined raised surface (no muddying drop shadow) */
+.surface-card {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--rule);
+}
+
+.surface-subtle {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--rule);
+}
+
+/* COL-01 / INT-01 / INT-03 / INT-06: Unified accessible form controls */
+.form-control {
+  background-color: var(--surface-raised);
+  border: 1px solid var(--rule-strong);
+  color: var(--ink);
+  transition:
+    border-color var(--dur-fast) var(--ease-out),
+    background-color var(--dur-fast) var(--ease-out);
+}
+.form-control:hover:not(:disabled) {
+  border-color: var(--accent);
+}
+.form-control:focus {
+  border-color: var(--accent);
+  outline: 2px solid color-mix(in oklch, var(--accent) 26%, transparent);
+  outline-offset: 0;
+}
+.form-control[aria-invalid="true"] {
+  border-color: var(--danger);
+  background-color: var(--danger-soft);
+}
+.form-control[aria-invalid="true"]:focus {
+  outline: 2px solid color-mix(in oklch, var(--danger) 28%, transparent);
+}
+.form-control:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* INT-09: Structured Skeleton Loader */
+@keyframes dentguard-skeleton-pulse {
+  0%,
+  100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 0.95;
+  }
+}
+.skeleton-block {
+  background-color: var(--surface-hover);
+  border-radius: 0.5rem;
+  animation: dentguard-skeleton-pulse 1.5s var(--ease-out) infinite;
+}
+
+/* TYP-01: Optimal CJK reading measure (~38–44 Chinese characters) */
+.prose-measure {
+  max-width: 44em;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* MOT-06: Respect reduced motion gently without nuking focus/state feedback */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.08s !important;
+    animation-duration: 0.08s !important;
+    animation-iteration-count: 1 !important;
+  }
+  button:not(:disabled):active {
+    transform: none;
+  }
+  .skeleton-block {
+    animation: none;
+    opacity: 0.75;
+  }
+}
+
+@media print {
+  * {
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  html {
+    font-size: 14px !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-expand-all {
+    display: block !important;
+  }
+  body {
+    background: #ffffff !important;
+    color: #0f172a !important;
+  }
+  .print-break-avoid {
+    break-inside: avoid;
+  }
+}

@@ -1,0 +1,12 @@
+import { handlePacksGet } from "../../src/lib/api-handlers";
+import { setCloudflareRuntimeEnv } from "../../src/lib/runtime-utils";
+
+interface PagesContext {
+  request: Request;
+  env: Record<string, unknown>;
+}
+
+export async function onRequestGet(context: PagesContext): Promise<Response> {
+  setCloudflareRuntimeEnv(context.env);
+  return handlePacksGet("cloudflare_pages_local_kb", context.request);
+}

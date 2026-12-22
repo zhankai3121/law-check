@@ -1,0 +1,45 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.*
+
+# next.js
+/.next/
+/out/
+
+# production
+/build
+
+# misc
+.DS_Store
+*.pem
+*.key
+*.p12
+*.pfx
+*.secret
+
+# debug
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env & local secrets (keep only .env.example)
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# runtime history & eval report data
+data/audit-history.json
+data/eval-report.json
+/.wrangler/
+/.cf-api-stash/
+
+# internal commercial proposals (keep local, do not push publicly)
+docs/dentguard-tw-proposal-report.html
+docs/modular-platform-and-commercialization-ideas.md
+
+# typescript
+*.tsbuildinfo
+next-env.d.ts

@@ -1,0 +1,245 @@
+{
+  "synced_at": "2026-12-13T13:38:14.992Z",
+  "pack_id": "tw-cosmetic-skincare",
+  "law_domain": "cosmetic_act",
+  "dataset_info_id": 158,
+  "dataset_name": "食藥署 Open Data：違規化粧品廣告資料集（InfoId=158）",
+  "source_url": "https://data.fda.gov.tw/frontsite/data/DataAction.do?method=doDetail&infoId=158",
+  "total_raw_records": 30562,
+  "confirmed_violation_records": 23476,
+  "latest_record_date": "2026-11-24",
+  "top_agencies": [
+    {
+      "label": "臺北市政府衛生局",
+      "count": 8873
+    },
+    {
+      "label": "臺中市政府衛生局",
+      "count": 2800
+    },
+    {
+      "label": "高雄市政府衛生局",
+      "count": 2667
+    },
+    {
+      "label": "新北市政府衛生局",
+      "count": 1854
+    },
+    {
+      "label": "桃園市政府衛生局",
+      "count": 1197
+    },
+    {
+      "label": "臺南市政府衛生局",
+      "count": 930
+    }
+  ],
+  "top_media_channels": [
+    {
+      "label": "網路",
+      "count": 10731
+    },
+    {
+      "label": "電視",
+      "count": 7637
+    },
+    {
+      "label": "平面媒體",
+      "count": 4838
+    },
+    {
+      "label": "其他",
+      "count": 197
+    },
+    {
+      "label": "廣播電台",
+      "count": 68
+    }
+  ],
+  "top_cited_articles": [
+    {
+      "label": "化粧品衛生管理條例第24條第1項",
+      "count": 6783
+    },
+    {
+      "label": "化粧品衛生安全管理法第10條",
+      "count": 3414
+    },
+    {
+      "label": "化粧品衛生管理條例第24條第2項",
+      "count": 1446
+    },
+    {
+      "label": "化粧品衛生安全管理法第10條;",
+      "count": 1025
+    },
+    {
+      "label": "化粧品衛生管理條例第24條第1項化粧品衛生管理條例第24條第2項",
+      "count": 357
+    },
+    {
+      "label": "化粧品衛生安全管理法第10條化粧品衛生安全管理法第20條",
+      "count": 240
+    },
+    {
+      "label": "化粧品衛生安全管理法第10條;化粧品衛生安全管理法第20條;",
+      "count": 95
+    },
+    {
+      "label": "化粧品衛生管理條例第24條第2項化粧品衛生管理條例第24條第1項",
+      "count": 74
+    }
+  ],
+  "recent_samples": [
+    {
+      "product": "LIFETREE-肉芽平整EX高效滴劑",
+      "agency": "嘉義縣衛生局",
+      "date_iso": "2026-11-24",
+      "article": "",
+      "detail": "廣告內容誇大不實",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "相關案件已處分"
+    },
+    {
+      "product": "妮維雅L630P秒小金管",
+      "agency": "臺北市政府衛生局",
+      "date_iso": "2026-11-19",
+      "article": "化粧品衛生安全管理法第10條;",
+      "detail": "廣告內容誇大不實",
+      "media_type": "網路",
+      "media_name": "joannelin__",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Bonnie House植泌胜肽活膚抗老蜜露",
+      "agency": "苗栗縣衛生局",
+      "date_iso": "2026-11-17",
+      "article": "化粧品衛生安全管理法第10條化粧品衛生安全管理法第20條",
+      "detail": "廣告內容誇大不實",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Bonnie House有機高山薰衣草精油舒活組",
+      "agency": "苗栗縣衛生局",
+      "date_iso": "2026-11-17",
+      "article": "化粧品衛生安全管理法第10條化粧品衛生安全管理法第20條",
+      "detail": "廣告內容誇大不實",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Bonnie House澳洲百年禦創修護精油膏",
+      "agency": "苗栗縣衛生局",
+      "date_iso": "2026-11-17",
+      "article": "化粧品衛生安全管理法第10條化粧品衛生安全管理法第20條",
+      "detail": "廣告內容誇大不實",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "眼霜抗皺緊緻抗老淡化黑眼圈細紋眼袋提拉保濕",
+      "agency": "新北市政府衛生局",
+      "date_iso": "2026-11-17",
+      "article": "化粧品衛生安全管理法第10條;",
+      "detail": "廣告違規",
+      "media_type": "網路",
+      "media_name": "momo購物網",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Swissvita薇佳超波肽外泌體藻針精華乳PRO2ml*8pcs(撫平細紋細緻毛孔抗老化)",
+      "agency": "臺中市政府衛生局",
+      "date_iso": "2026-11-13",
+      "article": "化粧品衛生安全管理法第10條;",
+      "detail": "廣告內容宣稱誇大療效",
+      "media_type": "網路",
+      "media_name": "momo",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "水光繃帶面膜女人我最大推薦",
+      "agency": "花蓮縣衛生局",
+      "date_iso": "2026-11-12",
+      "article": "",
+      "detail": "廣告內容誇大不實",
+      "media_type": "網路",
+      "media_name": "賣貨便",
+      "disposition": ""
+    },
+    {
+      "product": "立美特 頭皮養護/滋養強健髮根/頭皮養護組合",
+      "agency": "高雄市政府衛生局",
+      "date_iso": "2026-11-12",
+      "article": "化粧品衛生安全管理法第10條",
+      "detail": "廣告內容誇大不實",
+      "media_type": "網路",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "PRO+超級3A煥膚緊緻精華、PRO+超級2C美白淡斑精華",
+      "agency": "臺北市政府衛生局",
+      "date_iso": "2026-11-11",
+      "article": "化粧品衛生安全管理法第10條;",
+      "detail": "廣告內容誇大不實",
+      "media_type": "網路",
+      "media_name": "MIRAE未來美",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "🧸現貨 發票 澳洲 Noosa Basics 天然有機低敏全系列體香滾珠 50ml 無鋁 2028/05",
+      "agency": "新北市政府衛生局",
+      "date_iso": "2026-11-11",
+      "article": "化粧品衛生安全管理法第10條",
+      "detail": "廣告違規",
+      "media_type": "網路",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "【多入折扣】植萃淨痘精華液",
+      "agency": "臺中市政府衛生局",
+      "date_iso": "2026-11-10",
+      "article": "化粧品衛生安全管理法第10條",
+      "detail": "廣告內容宣稱誇大療效",
+      "media_type": "網路",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "Dr.future外泌黃金噬黑拉提精華絕版檔",
+      "agency": "雲林縣衛生局",
+      "date_iso": "2026-11-10",
+      "article": "化粧品衛生安全管理法第10條",
+      "detail": "廣告內容宣稱誇大療效",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "髮根甦活",
+      "agency": "臺北市政府衛生局",
+      "date_iso": "2026-11-10",
+      "article": "化粧品衛生安全管理法第10條;",
+      "detail": "廣告內容誇大不實",
+      "media_type": "網路",
+      "media_name": "dayoneorganic",
+      "disposition": "處分結案"
+    },
+    {
+      "product": "JAS無痛美白高純度藻針霜特殺",
+      "agency": "臺北市政府衛生局",
+      "date_iso": "2026-11-10",
+      "article": "",
+      "detail": "廣告內容誇大不實",
+      "media_type": "電視",
+      "media_name": "",
+      "disposition": "相關案件已處分"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "tw-food-supplement",
+  "name": "台灣保健食品與團購合規包",
+  "short_name": "食安保健包",
+  "version": "2026.12.1",
+  "law_domain": "food_safety_act",
+  "tier": "T0",
+  "status": "active",
+  "pricing_hint": "電商／團購主／診所周邊加購包",
+  "verified_at": "2026-12-13",
+  "target_customers": [
+    "保健食品品牌",
+    "團購主／MCN",
+    "販售口腔益生菌之診所"
+  ],
+  "statutes_summary": [
+    "《食品安全衛生管理法》第 28、45 條",
+    "2026.05 食藥署《食品廣告合規輔導指引》（FDA 企字第 1151201169 號）",
+    "健康食品 14 項保健功效白名單對照"
+  ],
+  "description": "攔截食品宣稱醫療效能、中藥材效能詞、白袍背書與隱喻影射（管路、壞東西、紅變黑），同時保護合法團購折扣不被醫療法誤殺。"
+}

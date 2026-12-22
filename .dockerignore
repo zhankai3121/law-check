@@ -1,0 +1,22 @@
+# 嚴格排除私密金鑰與建置暫存，禁止任何密鑰進入 Docker Build Context
+.env
+.env.*
+!.env.example
+
+node_modules
+.next
+out
+.wrangler
+.git
+.gitignore
+.agents
+docs
+functions
+README.md
+PRODUCT.md
+DESIGN_SYSTEM.md
+wrangler.jsonc
+data/audit-history.json
+data/eval-report.json
+*.log
+*.tsbuildinfo

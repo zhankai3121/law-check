@@ -1,0 +1,182 @@
+[
+  {
+    "case_id": "府訴二字第1136081240號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "food_safety_act",
+    "applicable_articles": [
+      "食品安全衛生管理法第28條第2項",
+      "食品安全衛生管理法第45條第1項"
+    ],
+    "cited_rulings": [
+      "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則"
+    ],
+    "decision_date": "2024-05-02",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "online_food_ad",
+    "sub_category": "food_medical_efficacy_claim",
+    "offending_verbatim": [
+      "食品廣告宣稱涉及改善疾病、減少發炎或預防特定病症等醫療效能詞句"
+    ],
+    "visual_or_context_cues": [
+      "一般保健食品宣稱醫療效能"
+    ],
+    "violation_patterns": [
+      "食品廣告宣稱醫療效能",
+      "違反食安法第28條第2項重罰級距"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "食品本質僅供營養補給與維持正常生理運作，不得宣稱治療、改善或預防疾病等醫療效能；違反食安法第 28 條第 2 項依第 45 條第 1 項處 60 萬至 500 萬元罰鍰，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依食安法第 45 條第 1 項（60 萬–500 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "全面移除任何疾病名稱、消炎、抗病菌與預防治療宣稱，改用附件二容許詞句（如營養補給、健康維持、調整體質）。",
+    "keywords": [
+      "醫療效能",
+      "發炎",
+      "預防",
+      "治療",
+      "白內障",
+      "攝護腺",
+      "第28條"
+    ]
+  },
+  {
+    "case_id": "府訴二字第1136081143號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "food_safety_act",
+    "applicable_articles": [
+      "食品安全衛生管理法第28條第2項",
+      "食品安全衛生管理法第45條第1項"
+    ],
+    "cited_rulings": [
+      "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則"
+    ],
+    "decision_date": "2024-05-01",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "online_food_ad",
+    "sub_category": "food_disease_claim_and_clinical_quote",
+    "offending_verbatim": [
+      "食品廣告引用臨床證實療效、輔助治療或抑制病菌等醫療效能宣稱"
+    ],
+    "visual_or_context_cues": [
+      "借用臨床實驗或抑制壞菌影射醫療效能"
+    ],
+    "violation_patterns": [
+      "引用臨床療效或輔助治療宣稱",
+      "抑制病菌／壞菌之醫療效能影射"
+    ],
+    "violation_category": "FOOD_COSMETIC_MEDICAL_CLAIM",
+    "defense_rejected_reason": "廣告整體表現使消費者聯想食品具預防疾病、抑制病菌或輔助治療之醫療效能，業者不得以引用上游資料或衛教轉載免責，訴願駁回維持原處分。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依食安法第 45 條第 1 項（60 萬–500 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "刪除臨床療效、輔助治療與抑制病菌用語，僅客觀呈現成分規格、食用方式與合法營養補給描述。",
+    "keywords": [
+      "臨床",
+      "輔助治療",
+      "壞菌",
+      "壞東西",
+      "抑制",
+      "癌症",
+      "第28條"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1136080438號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "food_safety_act",
+    "applicable_articles": [
+      "食品安全衛生管理法第28條第1項",
+      "食品安全衛生管理法第45條第1項"
+    ],
+    "cited_rulings": [
+      "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則"
+    ],
+    "decision_date": "2024-06-20",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "company_website_and_social",
+    "sub_category": "food_exaggerated_misleading_ad",
+    "offending_verbatim": [
+      "於網站或社群平台刊登食品廣告涉及誇張、易生誤解或特定生理改變宣稱"
+    ],
+    "visual_or_context_cues": [
+      "官網／社群食品廣告誇張易生誤解"
+    ],
+    "violation_patterns": [
+      "食品廣告誇張或易生誤解",
+      "違反食安法第28條第1項"
+    ],
+    "violation_category": "IMPLICIT_METAPHOR_OR_TYPO",
+    "defense_rejected_reason": "綜合文字與整體表現客觀上已超出食品通常可使用詞句範圍，易使消費者產生特定生理改變之誤解，違反食安法第 28 條第 1 項，維持北市衛生局裁處並駁回訴願。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依食安法第 45 條第 1 項（4 萬–400 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "對照認定準則附件二容許詞句改寫，並留意不可使用管路、紅變黑、排毒、補腎等隱喻或中藥材效能詞。",
+    "keywords": [
+      "誇張",
+      "易生誤解",
+      "排毒",
+      "管路",
+      "紅變黑",
+      "補腎",
+      "葉黃素",
+      "益生菌"
+    ]
+  },
+  {
+    "case_id": "府訴三字第1126080315號",
+    "source_type": "appeal_decision",
+    "source_url": "https://laws.gov.taipei/",
+    "jurisdiction": "臺北市政府訴願審議委員會",
+    "law_domain": "food_safety_act",
+    "applicable_articles": [
+      "食品安全衛生管理法第28條第1項",
+      "食品安全衛生管理法第45條第1項"
+    ],
+    "cited_rulings": [
+      "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則"
+    ],
+    "decision_date": "2023-03-28",
+    "status": "active",
+    "verification_status": "verified_official",
+    "verified_at": "2026-12-13",
+    "media_channel": "online_food_ad",
+    "sub_category": "food_body_change_and_detox_claim",
+    "offending_verbatim": [
+      "網路食品廣告宣稱「舒緩壓力」、「排除體內毒素」、「改變體態」等涉及生理機能或外觀改變詞句"
+    ],
+    "visual_or_context_cues": [
+      "宣稱排毒、改變體態或類醫美詞句"
+    ],
+    "violation_patterns": [
+      "宣稱排除體內毒素／改變體態",
+      "誇張易生誤解詞句"
+    ],
+    "violation_category": "IMPLICIT_METAPHOR_OR_TYPO",
+    "defense_rejected_reason": "宣稱「排除體內毒素」、「改變體態」等已涉及改變生理機能或外觀，非屬一般食品容許宣稱範疇，北市衛生局依食安法第 28 條第 1 項及第 45 條第 1 項裁處，訴願駁回。",
+    "outcome": "dismissed_upheld_fine",
+    "fine_amount_twd": 0,
+    "fine_amount_note": "依食安法第 45 條第 1 項（4 萬–400 萬元級距）裁處，確切金額請至臺北市法規查詢系統輸入案號查閱全文",
+    "safe_rewrite_guidance": "改以「幫助入睡、促進新陳代謝、使排便順暢、青春美麗」等認定準則附件二明文容許詞句表達，並保留合法價格與團購說明。",
+    "keywords": [
+      "排除體內毒素",
+      "排毒",
+      "改變體態",
+      "瘦身",
+      "美白針",
+      "舒緩壓力"
+    ]
+  }
+]

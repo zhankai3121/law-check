@@ -1,0 +1,195 @@
+{
+  "checked_at": "2026-12-13T13:37:56.667Z",
+  "source": "法務部全國法規資料庫（law.moj.gov.tw）",
+  "total_tracked": 9,
+  "amended_count": 0,
+  "error_count": 0,
+  "statutes": [
+    {
+      "pcode": "L0020001",
+      "law_name": "醫師法",
+      "law_domain": "medical_care_act",
+      "pack_ids": [
+        "tw-medical-dental"
+      ],
+      "regulation_ids": [
+        "physicians-act-28"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020001",
+      "official_title": "醫師法",
+      "official_modified_date": "民國 111 年 06 月 22 日",
+      "official_status": "現行",
+      "article_count": 69,
+      "content_sha256": "943e9c111e38b644d88acf14b1b38ca17bd66b2284941f2e76a97bf5867fa237",
+      "previous_modified_date": "民國 111 年 06 月 22 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:49.125Z"
+    },
+    {
+      "pcode": "L0020021",
+      "law_name": "醫療法",
+      "law_domain": "medical_care_act",
+      "pack_ids": [
+        "tw-medical-dental"
+      ],
+      "regulation_ids": [
+        "med-law-9-definition",
+        "med-law-61-0940203047",
+        "med-law-84-2026",
+        "med-law-85-1031660048",
+        "med-law-86-1051667434",
+        "med-law-103"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021",
+      "official_title": "醫療法",
+      "official_modified_date": "民國 115 年 09 月 23 日",
+      "official_status": "現行",
+      "article_count": 132,
+      "content_sha256": "e6cd229f3b3c866de5ab7344e15dff2729e5531106a63d915c2f069f3f2040eb",
+      "previous_modified_date": "民國 115 年 09 月 23 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:50.963Z"
+    },
+    {
+      "pcode": "L0020150",
+      "law_name": "牙體技術師法",
+      "law_domain": "medical_care_act",
+      "pack_ids": [
+        "tw-medical-dental"
+      ],
+      "regulation_ids": [
+        "dental-tech-act-12"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020150",
+      "official_title": "牙體技術師法",
+      "official_modified_date": "民國 109 年 01 月 15 日",
+      "official_status": "現行",
+      "article_count": 61,
+      "content_sha256": "693df0321dcba9d60bd0c3da3b759653a22d2f728673670068050d312b9767b7",
+      "previous_modified_date": "民國 109 年 01 月 15 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:52.278Z"
+    },
+    {
+      "pcode": "L0020165",
+      "law_name": "醫療機構網際網路資訊管理辦法",
+      "law_domain": "medical_care_act",
+      "pack_ids": [
+        "tw-medical-dental"
+      ],
+      "regulation_ids": [
+        "internet-info-mgmt-104"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020165",
+      "official_title": "醫療機構網際網路資訊管理辦法",
+      "official_modified_date": "民國 104 年 11 月 03 日",
+      "official_status": "現行",
+      "article_count": 8,
+      "content_sha256": "dd2915548c22ff47491437feb10b2ff919b65367e067be3fd0963dae8bfa0746",
+      "previous_modified_date": "民國 104 年 11 月 03 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:52.648Z"
+    },
+    {
+      "pcode": "L0020238",
+      "law_name": "再生醫療法",
+      "law_domain": "medical_care_act",
+      "pack_ids": [
+        "tw-medical-dental"
+      ],
+      "regulation_ids": [
+        "regen-med-2026"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020238",
+      "official_title": "再生醫療法",
+      "official_modified_date": "民國 113 年 06 月 19 日",
+      "official_status": "現行",
+      "article_count": 35,
+      "content_sha256": "7d2351f2ec00013ba4db28398a55ec2bc44dc778286ffa8c139ef67a71c62431",
+      "previous_modified_date": "民國 113 年 06 月 19 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:53.483Z"
+    },
+    {
+      "pcode": "L0030013",
+      "law_name": "化粧品衛生安全管理法",
+      "law_domain": "cosmetic_act",
+      "pack_ids": [
+        "tw-cosmetic-skincare"
+      ],
+      "regulation_ids": [
+        "cosmetic-act-10"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030013",
+      "official_title": "化粧品衛生安全管理法",
+      "official_modified_date": "民國 107 年 05 月 02 日",
+      "official_status": "現行",
+      "article_count": 32,
+      "content_sha256": "c1bf66a76209aaa5e99a78d261510878e4ac7b1b6c405bd05df0bb96ec72933d",
+      "previous_modified_date": null,
+      "sync_status": "initialized",
+      "checked_at": "2026-12-13T13:37:53.991Z"
+    },
+    {
+      "pcode": "L0030106",
+      "law_name": "醫療器材管理法",
+      "law_domain": "medical_device_act",
+      "pack_ids": [
+        "tw-medical-device"
+      ],
+      "regulation_ids": [
+        "md-act-40-41"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
+      "official_title": "醫療器材管理法",
+      "official_modified_date": "民國 109 年 01 月 15 日",
+      "official_status": "現行",
+      "article_count": 85,
+      "content_sha256": "764ef2655dae9d40fd366c495b7085a95fa06469c0093e4c831e56b1adae0781",
+      "previous_modified_date": "民國 109 年 01 月 15 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:55.273Z"
+    },
+    {
+      "pcode": "L0040001",
+      "law_name": "食品安全衛生管理法",
+      "law_domain": "food_safety_act",
+      "pack_ids": [
+        "tw-food-supplement"
+      ],
+      "regulation_ids": [
+        "food-act-28-1151201169"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001",
+      "official_title": "食品安全衛生管理法",
+      "official_modified_date": "民國 108 年 06 月 12 日",
+      "official_status": "現行",
+      "article_count": 70,
+      "content_sha256": "4d0ce9e79be2eb70ecbcaf98f94804a0055aaf9d5cde6a4b815982b9ae53f833",
+      "previous_modified_date": "民國 108 年 06 月 12 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:56.482Z"
+    },
+    {
+      "pcode": "L0040140",
+      "law_name": "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則",
+      "law_domain": "food_safety_act",
+      "pack_ids": [
+        "tw-food-supplement"
+      ],
+      "regulation_ids": [
+        "food-criteria-4-5",
+        "food-whitelist-annex2"
+      ],
+      "source_url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040140",
+      "official_title": "食品及相關產品標示宣傳廣告涉及不實誇張易生誤解或醫療效能認定準則",
+      "official_modified_date": "民國 113 年 05 月 08 日",
+      "official_status": "現行",
+      "article_count": 6,
+      "content_sha256": "5e67ba96412e6e5b1d4c2019a3eb47d0cbee9211cf2efcac4bd68c030dc92686",
+      "previous_modified_date": "民國 113 年 05 月 08 日",
+      "sync_status": "unchanged",
+      "checked_at": "2026-12-13T13:37:56.667Z"
+    }
+  ]
+}
